@@ -50,9 +50,9 @@ namespace AwningsAPI.Services.OutlookService
 
                 var eventSubject = !string.IsNullOrEmpty(dto.EventName)
                     ? dto.EventName
-                    : $"Showroom Visit - {dto.CustomerName}";
+                    : $"Site Survey - {dto.CustomerName}";
 
-                // Create the calendar event
+                // Create the calendar event (without attendees to prevent accept/decline buttons)
                 var newEvent = new Event
                 {
                     Subject = eventSubject,
@@ -75,18 +75,7 @@ namespace AwningsAPI.Services.OutlookService
                     {
                         DisplayName = _configuration["Showroom:Address"] ?? "Awnings Ireland Showroom"
                     },
-                    Attendees = new List<Attendee>
-                    {
-                        new Attendee
-                        {
-                            EmailAddress = new Microsoft.Graph.Models.EmailAddress
-                            {
-                                Address = dto.CustomerEmail,
-                                Name = dto.CustomerName
-                            },
-                            Type = AttendeeType.Required
-                        }
-                    },
+                    // Removed Attendees property to prevent Outlook from adding accept/decline buttons
                     IsReminderOn = true,
                     ReminderMinutesBeforeStart = 1440
                 };
@@ -398,7 +387,7 @@ namespace AwningsAPI.Services.OutlookService
 
                 var message = new Message
                 {
-                    Subject = $"Showroom Visit Invitation - {dto.Description}",
+                    Subject = $"Site Survey Invitation - {dto.Description}",
                     Body = new ItemBody
                     {
                         ContentType = BodyType.Html,
@@ -508,12 +497,12 @@ namespace AwningsAPI.Services.OutlookService
                 <body>
                     <div class='container'>
                         <div class='header'>
-                            <h1>Showroom Visit Invitation</h1>
-                        </div>
+                                <h1>Site Survey Invitation</h1>
+                            </div>
                         <div class='content'>
                             <p>Dear {dto.CustomerName},</p>
 
-                            <p>Thank you for your interest in our products. We're delighted to invite you to visit our showroom.</p>
+                            <p>Thank you for your interest in our products. We're delighted to schedule a site survey at your location.</p>
 
                             <div class='details'>
                                 <h3>Visit Details:</h3>
