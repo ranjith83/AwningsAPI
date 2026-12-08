@@ -30,14 +30,15 @@ namespace AwningsAPI.Dto.Customers
         public DateTime? UpdatedDate { get; set; }
         public int? UpdatedBy { get; set; }
 
-        public List<CustomerContactDto> Contacts { get; set; }
+        // Contacts are optional: a customer can be created with none.
+        public List<CustomerContactDto>? Contacts { get; set; }
     }
 
     public class CustomerContactDto
     {
-        public string FirstName { get; set; }
-        public string LastName { get; set; }
-        public string Phone { get; set; }
+        public string? FirstName { get; set; }
+        public string? LastName { get; set; }
+        public string? Phone { get; set; }
         public string? Email { get; set; }
     }
 }

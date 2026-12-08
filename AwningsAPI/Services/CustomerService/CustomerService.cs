@@ -2,6 +2,7 @@
 using AwningsAPI.Database;
 using AwningsAPI.Dto.Customers;
 using AwningsAPI.Dto.Eircode;
+using AwningsAPI.Exceptions;
 using AwningsAPI.Interfaces;
 using AwningsAPI.Model.Customers;
 using Microsoft.EntityFrameworkCore;
@@ -39,11 +40,15 @@ namespace AwningsAPI.Services.CustomerService
             return customers.Select(c =>
             {
                 var contact = c.CustomerContacts?.FirstOrDefault();
+                // Customers may have no contact: fall back to the customer's own name.
+                var contactName = $"{contact?.FirstName} {contact?.LastName}".Trim();
+                if (string.IsNullOrEmpty(contactName))
+                    contactName = $"{c.FirstName} {c.LastName}".Trim();
                 return new CustomerMainViewDto
                 {
                     CustomerId = c.CustomerId,
                     CompanyName = c.Name ?? string.Empty,
-                    ContactName = $"{contact?.FirstName} {contact?.LastName}".Trim(),
+                    ContactName = contactName,
                     ContactFirstName = c.FirstName ?? string.Empty,
                     ContactLastName = c.LastName ?? string.Empty,
                     ContactEmail = contact?.Email ?? string.Empty,
@@ -73,6 +78,7 @@ namespace AwningsAPI.Services.CustomerService
         public async Task<Customer> SaveCompanyWithContact(CompanyWithContactDto dto, string currentUser)
         {
             ValidateCustomerNameFields(dto.Residential, dto.FirstName, dto.LastName, dto.Name);
+            await EnsureEmailNotInUseAsync(dto.Email, excludeCustomerId: null);
 
             var customer = new Model.Customers.Customer
             {
@@ -98,15 +104,18 @@ namespace AwningsAPI.Services.CustomerService
                 AssignedSalespersonName = dto.AssignedSalespersonName,
                 DateCreated = DateTime.UtcNow,
                 CreatedBy = currentUser,
-                CustomerContacts = dto.Contacts.Select(c => new CustomerContact
-                {
-                    FirstName = c.FirstName,
-                    LastName = c.LastName,
-                    Phone = c.Phone,
-                    Email = c.Email,
-                    DateCreated = DateTime.UtcNow,
-                    CreatedBy = currentUser
-                }).ToList()
+                // Contacts are optional; blank entries are ignored.
+                CustomerContacts = (dto.Contacts ?? new List<CustomerContactDto>())
+                    .Where(c => c != null && HasAnyContactValue(c.FirstName, c.LastName, c.Phone, c.Email))
+                    .Select(c => new CustomerContact
+                    {
+                        FirstName = c.FirstName?.Trim() ?? string.Empty,
+                        LastName = c.LastName?.Trim() ?? string.Empty,
+                        Phone = NullIfBlank(c.Phone),
+                        Email = NullIfBlank(c.Email),
+                        DateCreated = DateTime.UtcNow,
+                        CreatedBy = currentUser
+                    }).ToList()
             };
 
             _context.Customers.Add(customer);
@@ -117,15 +126,18 @@ namespace AwningsAPI.Services.CustomerService
 
         public async Task<CustomerContact> SaveContactToCompany(ContactDto dto, string currentUser)
         {
+            if (!await _context.Customers.AnyAsync(c => c.CustomerId == dto.CompanyId))
+                throw new KeyNotFoundException($"Company with ID {dto.CompanyId} not found.");
+
             var customerContact = new CustomerContact
             {
                 CustomerId = dto.CompanyId,
-                FirstName = dto.FirstName,
-                LastName = dto.LastName,
-                Phone = dto.Phone,
-                Email = dto.Email,
+                FirstName = dto.FirstName?.Trim() ?? string.Empty,
+                LastName = dto.LastName?.Trim() ?? string.Empty,
+                Phone = NullIfBlank(dto.Phone),
+                Email = NullIfBlank(dto.Email),
                 DateOfBirth = dto.DateOfBirth,
-                Mobile = dto.Mobile,
+                Mobile = NullIfBlank(dto.Mobile),
                 DateCreated = DateTime.UtcNow,
                 CreatedBy = currentUser
             };
@@ -146,6 +158,11 @@ namespace AwningsAPI.Services.CustomerService
             {
                 throw new KeyNotFoundException($"Company with ID {CompanyId} not found.");
             }
+
+            // Only check when the email actually changes, so customers that already
+            // share an email (from before this rule) can still be edited.
+            if (!string.Equals(company.Email?.Trim(), dto.Email?.Trim(), StringComparison.OrdinalIgnoreCase))
+                await EnsureEmailNotInUseAsync(dto.Email, excludeCustomerId: CompanyId);
 
             company.Name = dto.Name;
             company.FirstName = dto.FirstName;
@@ -184,11 +201,11 @@ namespace AwningsAPI.Services.CustomerService
                 throw new KeyNotFoundException($"Contact with ID {contactId} not found.");
             }
 
-            contact.FirstName = dto.FirstName;
-            contact.LastName = dto.LastName;
-            contact.Email = dto.Email;
-            contact.Phone = dto.Phone;
-            contact.DateOfBirth = dto.DateOfBirth;
+            contact.FirstName = dto.FirstName?.Trim() ?? string.Empty;
+            contact.LastName = dto.LastName?.Trim() ?? string.Empty;
+            contact.Email = NullIfBlank(dto.Email);
+            contact.Phone = NullIfBlank(dto.Phone);
+            contact.DateOfBirth = dto.DateOfBirth ?? contact.DateOfBirth;
             contact.DateUpdated = DateTime.UtcNow;
             contact.UpdatedBy = currentUser;
 
@@ -211,6 +228,41 @@ namespace AwningsAPI.Services.CustomerService
             _logger.LogInformation("Customer {CustomerId} deleted by {User}", customerId, currentUser);
             return true;
         }
+
+        /// <summary>
+        /// Rejects an email that already belongs to another customer, either as the
+        /// customer's own email or a contact's email (the same rule used to match
+        /// incoming emails to customers). Comparison is trimmed and case-insensitive.
+        /// </summary>
+        private async Task EnsureEmailNotInUseAsync(string? email, int? excludeCustomerId)
+        {
+            if (string.IsNullOrWhiteSpace(email)) return;
+
+            var normalised = email.Trim().ToLower();
+
+            var existing = await _context.Customers
+                .AsNoTracking()
+                .Where(c => excludeCustomerId == null || c.CustomerId != excludeCustomerId)
+                .Where(c =>
+                    (c.Email != null && c.Email.Trim().ToLower() == normalised) ||
+                    c.CustomerContacts.Any(cc => cc.Email != null && cc.Email.Trim().ToLower() == normalised))
+                .Select(c => new { c.CustomerId, c.Name, c.FirstName, c.LastName })
+                .FirstOrDefaultAsync();
+
+            if (existing != null)
+            {
+                var displayName = !string.IsNullOrWhiteSpace(existing.Name)
+                    ? existing.Name
+                    : $"{existing.FirstName} {existing.LastName}".Trim();
+                throw new DuplicateCustomerEmailException(email.Trim(), existing.CustomerId, displayName);
+            }
+        }
+
+        private static bool HasAnyContactValue(params string?[] values) =>
+            values.Any(v => !string.IsNullOrWhiteSpace(v));
+
+        private static string? NullIfBlank(string? value) =>
+            string.IsNullOrWhiteSpace(value) ? null : value.Trim();
 
         private static void ValidateCustomerNameFields(bool? residential, string? firstName, string? lastName, string? name)
         {

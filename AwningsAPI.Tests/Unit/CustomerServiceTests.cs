@@ -213,7 +213,158 @@ public class CustomerServiceTests
         result.CustomerContacts.Should().BeEmpty();
     }
 
+    [Fact]
+    public async Task SaveCompanyWithContact_WithNullContacts_PersistsCustomerOnly()
+    {
+        using var ctx = DbContextFactory.Create();
+        var svc = Build(ctx);
+
+        var dto = new CompanyWithContactDto
+        {
+            Name     = "No Contacts Ltd",
+            Contacts = null,
+        };
+
+        var result = await svc.SaveCompanyWithContact(dto, "tester");
+
+        result.CustomerId.Should().BeGreaterThan(0);
+        result.CustomerContacts.Should().BeEmpty();
+    }
+
+    [Fact]
+    public async Task SaveCompanyWithContact_IgnoresBlankContactEntries()
+    {
+        using var ctx = DbContextFactory.Create();
+        var svc = Build(ctx);
+
+        var dto = new CompanyWithContactDto
+        {
+            Name = "Blank Contact Ltd",
+            Contacts = new List<CustomerContactDto>
+            {
+                new() { FirstName = " ", LastName = null, Phone = "", Email = null },
+                new() { FirstName = "Ann", LastName = null, Phone = null, Email = null },
+            },
+        };
+
+        var result = await svc.SaveCompanyWithContact(dto, "tester");
+
+        result.CustomerContacts.Should().ContainSingle();
+        var contact = result.CustomerContacts.Single();
+        contact.FirstName.Should().Be("Ann");
+        contact.LastName.Should().BeEmpty();
+        contact.Phone.Should().BeNull();
+    }
+
+    [Fact]
+    public async Task GetAllCustomersMainViewAsync_NoContact_FallsBackToCustomerName()
+    {
+        using var ctx = DbContextFactory.Create();
+        ctx.Customers.Add(new Customer
+        {
+            CustomerId = 1,
+            Name = "Jane Doe",
+            Residential = true,
+            FirstName = "Jane",
+            LastName = "Doe",
+            DateCreated = DateTime.UtcNow,
+            CreatedBy = "tester",
+            CustomerContacts = new List<CustomerContact>(),
+        });
+        await ctx.SaveChangesAsync();
+
+        var svc = Build(ctx);
+        var result = (await svc.GetAllCustomersMainViewAsync()).Single();
+
+        result.ContactName.Should().Be("Jane Doe");
+        result.ContactEmail.Should().BeEmpty();
+    }
+
+    // ── Duplicate email ───────────────────────────────────────────────────────
+
+    [Fact]
+    public async Task SaveCompanyWithContact_WhenEmailBelongsToCustomer_ThrowsDuplicate()
+    {
+        using var ctx = DbContextFactory.Create();
+        ctx.Customers.Add(MakeCustomer(1)); // Email = info1@test.com
+        await ctx.SaveChangesAsync();
+
+        var svc = Build(ctx);
+        var dto = new CompanyWithContactDto { Name = "Copy Ltd", Email = "  INFO1@test.com " };
+
+        await svc.Invoking(s => s.SaveCompanyWithContact(dto, "tester"))
+            .Should().ThrowAsync<AwningsAPI.Exceptions.DuplicateCustomerEmailException>();
+        ctx.Customers.Should().HaveCount(1);
+    }
+
+    [Fact]
+    public async Task SaveCompanyWithContact_WhenEmailBelongsToContact_ThrowsDuplicate()
+    {
+        using var ctx = DbContextFactory.Create();
+        ctx.Customers.Add(MakeCustomer(1)); // contact email = alice1@test.com
+        await ctx.SaveChangesAsync();
+
+        var svc = Build(ctx);
+        var dto = new CompanyWithContactDto { Name = "Alice Co", Email = "alice1@test.com" };
+
+        await svc.Invoking(s => s.SaveCompanyWithContact(dto, "tester"))
+            .Should().ThrowAsync<AwningsAPI.Exceptions.DuplicateCustomerEmailException>();
+    }
+
+    [Fact]
+    public async Task SaveCompanyWithContact_WithoutEmail_IsAllowedMoreThanOnce()
+    {
+        using var ctx = DbContextFactory.Create();
+        var svc = Build(ctx);
+
+        await svc.SaveCompanyWithContact(new CompanyWithContactDto { Name = "A Ltd" }, "tester");
+        await svc.SaveCompanyWithContact(new CompanyWithContactDto { Name = "B Ltd", Email = " " }, "tester");
+
+        ctx.Customers.Should().HaveCount(2);
+    }
+
+    [Fact]
+    public async Task UpdateCompany_ToAnotherCustomersEmail_ThrowsDuplicate()
+    {
+        using var ctx = DbContextFactory.Create();
+        ctx.Customers.AddRange(MakeCustomer(1, "First"), MakeCustomer(2, "Second"));
+        await ctx.SaveChangesAsync();
+
+        var svc = Build(ctx);
+        var dto = new CompanyDto { Name = "Second", Email = "info1@test.com" };
+
+        await svc.Invoking(s => s.UpdateCompany(2, dto, "tester"))
+            .Should().ThrowAsync<AwningsAPI.Exceptions.DuplicateCustomerEmailException>();
+    }
+
+    [Fact]
+    public async Task UpdateCompany_KeepingOwnEmail_Succeeds()
+    {
+        using var ctx = DbContextFactory.Create();
+        ctx.Customers.Add(MakeCustomer(1, "First"));
+        await ctx.SaveChangesAsync();
+
+        var svc = Build(ctx);
+        var dto = new CompanyDto { Name = "First Renamed", Email = "info1@test.com" };
+
+        var result = await svc.UpdateCompany(1, dto, "tester");
+
+        result.Name.Should().Be("First Renamed");
+    }
+
     // ── SaveContactToCompany ──────────────────────────────────────────────────
+
+    [Fact]
+    public async Task SaveContactToCompany_WhenCustomerMissing_ThrowsKeyNotFoundException()
+    {
+        using var ctx = DbContextFactory.Create();
+        var svc = Build(ctx);
+
+        var dto = new ContactDto { CompanyId = 0, FirstName = "Ghost" };
+
+        await svc.Invoking(s => s.SaveContactToCompany(dto, "tester"))
+            .Should().ThrowAsync<KeyNotFoundException>();
+    }
 
     [Fact]
     public async Task SaveContactToCompany_AddsContactWithAuditFields()

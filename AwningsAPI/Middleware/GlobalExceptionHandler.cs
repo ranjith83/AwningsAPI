@@ -29,6 +29,7 @@ namespace AwningsAPI.Middleware
             var (statusCode, title) = exception switch
             {
                 KeyNotFoundException     => (StatusCodes.Status404NotFound,            "Not Found"),
+                AwningsAPI.Exceptions.DuplicateCustomerEmailException => (StatusCodes.Status409Conflict, "Duplicate Email"),
                 UnauthorizedAccessException => (StatusCodes.Status401Unauthorized,     "Unauthorized"),
                 InvalidOperationException => (StatusCodes.Status400BadRequest,          "Bad Request"),
                 ArgumentException        => (StatusCodes.Status400BadRequest,           "Bad Request"),
