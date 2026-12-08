@@ -8,6 +8,10 @@ on:
         description: 'Deployment note (paste your commit message here)'
         required: false
         default: ''
+      run_migrations:
+        description: 'Run EF database migrations even if the last commit has no migration changes'
+        type: boolean
+        default: false
 
 jobs:
   build-and-test:
@@ -49,6 +53,10 @@ jobs:
         run: |
           CHANGED=$(git diff --name-only HEAD~1 HEAD -- 'AwningsAPI/Migrations/*.cs' | grep -v 'Designer' | grep -v 'Snapshot' | wc -l)
           echo "Migration files changed: $CHANGED"
+          if [ "${{ github.event.inputs.run_migrations }}" = "true" ]; then
+            echo "Migrations forced via manual run input"
+            CHANGED=1
+          fi
           echo "has_migrations=$( [ "$CHANGED" -gt 0 ] && echo 'true' || echo 'false' )" >> $GITHUB_OUTPUT
 
       - name: Log in to Azure
