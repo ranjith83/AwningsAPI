@@ -39,7 +39,6 @@
 
   <ItemGroup>
     <Folder Include="Dto\EmailTask\" />
-    <Folder Include="Migrations\" />
     <Folder Include="Model\EmailTask\" />
     <Folder Include="Model\Followup\" />
     <Folder Include="Services\FollowUpService\" />
