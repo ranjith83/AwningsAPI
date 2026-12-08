@@ -97,7 +97,7 @@ jobs:
 
       - name: Install EF Core tools
         if: steps.check-migrations.outputs.has_migrations == 'true'
-        run: dotnet tool install --global dotnet-ef
+        run: dotnet tool install --global dotnet-ef --version 9.0.10
 
       - name: Restore NuGet packages
         if: steps.check-migrations.outputs.has_migrations == 'true'
