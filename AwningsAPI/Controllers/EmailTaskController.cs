@@ -965,7 +965,9 @@ namespace AwningsAPI.Controllers
                     body: request.Body,
                     originalEmailGraphId: request.OriginalEmailGraphId,
                     attachments: attachments,
-                    currentUser: GetCurrentUserName());
+                    currentUser: GetCurrentUserName(),
+                    attachBrochure: request.AttachBrochure,
+                    productIds: request.ProductIds);
 
                 await _taskService.CompleteTaskOnReplySentAsync(taskId, request.Body, GetCurrentUserName());
 
@@ -1077,8 +1079,7 @@ namespace AwningsAPI.Controllers
             /// <summary>
             /// When true, brochure PDFs matching the supplied ProductIds are auto-attached
             /// from the Brochures folder (files named {productId}_{name}.pdf).
-            /// Callers that never attach brochures (e.g. initial enquiry) should pass false
-            /// so the intent is explicit and future changes stay safe.
+            /// Callers that don't want a brochure should pass false explicitly.
             /// </summary>
             public bool AttachBrochure { get; set; } = false;
 
@@ -1110,6 +1111,12 @@ namespace AwningsAPI.Controllers
 
             /// <summary>Optional file attachments encoded as base64.</summary>
             public List<EmailAttachmentDto>? Attachments { get; set; }
+
+            /// <summary>When true, brochure PDFs for ProductIds are attached (see SendDirectEmailRequest).</summary>
+            public bool AttachBrochure { get; set; } = false;
+
+            /// <summary>Product IDs whose brochures should be attached. Only used when AttachBrochure is true.</summary>
+            public List<int>? ProductIds { get; set; }
         }
 
         #endregion

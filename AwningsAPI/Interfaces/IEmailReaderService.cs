@@ -60,6 +60,8 @@ namespace AwningsAPI.Interfaces
             string body,
             string? originalEmailGraphId,
             IEnumerable<(string FileName, string Base64Content, string ContentType)>? attachments,
-            string currentUser);
+            string currentUser,
+            bool attachBrochure = false,
+            List<int>? productIds = null);
     }
 }

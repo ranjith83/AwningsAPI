@@ -349,21 +349,31 @@ namespace AwningsAPI.Services.Email
                     }
                 };
 
-                // Attach files when supplied
-                if (attachments != null)
+                var files = (attachments ?? Enumerable.Empty<(string FileName, string Base64Content, string ContentType)>())
+                    .Where(a => !string.IsNullOrWhiteSpace(a.Base64Content))
+                    .Select(a => (a.FileName, a.ContentType, Bytes: Convert.FromBase64String(a.Base64Content)))
+                    .ToList();
+
+                // Graph rejects sendMail/reply requests over ~4 MB, so inline attachments only
+                // work for small files. Brochures are 5–9 MB, so when the total is large we
+                // build a draft, upload each attachment (large ones via an upload session),
+                // then send the draft.
+                if (files.Sum(f => (long)f.Bytes.Length) > InlineAttachmentLimitBytes)
                 {
-                    message.Attachments = new List<Microsoft.Graph.Models.Attachment>();
-                    foreach (var (fileName, base64Content, contentType) in attachments)
+                    await SendWithUploadedAttachmentsAsync(mailboxEmail, message, replyToEmailId, files);
+                    _logger.LogInformation($"Sent email to {toEmail} with {files.Count} uploaded attachment(s)");
+                    return;
+                }
+
+                if (files.Count > 0)
+                {
+                    message.Attachments = files.Select(f => (Microsoft.Graph.Models.Attachment)new FileAttachment
                     {
-                        if (string.IsNullOrWhiteSpace(base64Content)) continue;
-                        message.Attachments.Add(new FileAttachment
-                        {
-                            Name = fileName,
-                            ContentType = contentType,
-                            ContentBytes = Convert.FromBase64String(base64Content)
-                        });
-                        _logger.LogInformation($"Attaching {fileName} ({contentType})");
-                    }
+                        Name = f.FileName,
+                        ContentType = f.ContentType,
+                        ContentBytes = f.Bytes
+                    }).ToList();
+                    foreach (var f in files) _logger.LogInformation($"Attaching {f.FileName} ({f.ContentType})");
                 }
 
                 if (!string.IsNullOrEmpty(replyToEmailId))
@@ -400,6 +410,86 @@ namespace AwningsAPI.Services.Email
             }
         }
 
+        // Total attachment size above which we switch from inline attachments to the
+        // draft + upload flow. Graph's request limit is 4 MB and base64 adds ~33%.
+        private const long InlineAttachmentLimitBytes = 2_500_000;
+
+        // Files at or above this size must use an upload session (Graph limit: 3 MB).
+        private const long UploadSessionThresholdBytes = 3 * 1024 * 1024;
+
+        private async Task SendWithUploadedAttachmentsAsync(
+            string mailboxEmail,
+            Message message,
+            string? replyToEmailId,
+            List<(string FileName, string ContentType, byte[] Bytes)> files)
+        {
+            var mailbox = _graphClient.Users[mailboxEmail];
+
+            Message? draft;
+            if (!string.IsNullOrEmpty(replyToEmailId))
+            {
+                draft = await mailbox.Messages[replyToEmailId].CreateReply
+                    .PostAsync(new Microsoft.Graph.Users.Item.Messages.Item.CreateReply.CreateReplyPostRequestBody
+                    {
+                        Message = message
+                    });
+            }
+            else
+            {
+                draft = await mailbox.Messages.PostAsync(message);
+            }
+
+            var draftId = draft?.Id ?? throw new InvalidOperationException("Graph did not return a draft message id");
+
+            try
+            {
+                foreach (var (fileName, contentType, bytes) in files)
+                {
+                    if (bytes.Length < UploadSessionThresholdBytes)
+                    {
+                        await mailbox.Messages[draftId].Attachments.PostAsync(new FileAttachment
+                        {
+                            Name = fileName,
+                            ContentType = contentType,
+                            ContentBytes = bytes
+                        });
+                    }
+                    else
+                    {
+                        var session = await mailbox.Messages[draftId].Attachments.CreateUploadSession
+                            .PostAsync(new Microsoft.Graph.Users.Item.Messages.Item.Attachments.CreateUploadSession.CreateUploadSessionPostRequestBody
+                            {
+                                AttachmentItem = new AttachmentItem
+                                {
+                                    AttachmentType = AttachmentType.File,
+                                    Name = fileName,
+                                    ContentType = contentType,
+                                    Size = bytes.Length
+                                }
+                            });
+
+                        using var stream = new MemoryStream(bytes);
+                        // Slice size must be a multiple of 320 KiB and at most 4 MB for Outlook.
+                        var uploadTask = new LargeFileUploadTask<FileAttachment>(
+                            session, stream, 320 * 1024 * 10, _graphClient.RequestAdapter);
+                        var result = await uploadTask.UploadAsync();
+                        if (!result.UploadSucceeded)
+                            throw new InvalidOperationException($"Upload of attachment '{fileName}' did not complete");
+                    }
+                    _logger.LogInformation($"Uploaded attachment {fileName} ({bytes.Length:N0} bytes)");
+                }
+
+                await mailbox.Messages[draftId].Send.PostAsync();
+            }
+            catch
+            {
+                // Don't leave a half-built draft in the mailbox
+                try { await mailbox.Messages[draftId].DeleteAsync(); }
+                catch (Exception cleanupEx) { _logger.LogWarning(cleanupEx, "Failed to delete draft {DraftId}", draftId); }
+                throw;
+            }
+        }
+
         public async Task SendDirectEmailAsync(
             string toEmail,
             string? toName,
@@ -418,47 +508,8 @@ namespace AwningsAPI.Services.Email
 
             var allAttachments = attachments?.ToList() ?? new List<(string, string, string)>();
 
-            if (attachBrochure && productIds?.Count > 0)
-            {
-                var brochuresPath = Path.Combine(_env.ContentRootPath, "Brochures");
-                if (Directory.Exists(brochuresPath))
-                {
-                    foreach (var productId in productIds)
-                    {
-                        var cacheKey = $"brochure:{productId}";
-                        if (_cache.TryGetValue(cacheKey, out (string FileName, string Base64Content, string ContentType) cachedBrochure))
-                        {
-                            allAttachments.Add(cachedBrochure);
-                            _logger.LogInformation("Attaching brochure {File} for product {ProductId} (from cache)", cachedBrochure.FileName, productId);
-                        }
-                        else
-                        {
-                            var match = Directory.GetFiles(brochuresPath)
-                                .FirstOrDefault(f =>
-                                {
-                                    var name = Path.GetFileName(f);
-                                    var underscoreIdx = name.IndexOf('_');
-                                    return underscoreIdx > 0
-                                        && int.TryParse(name[..underscoreIdx], out var id)
-                                        && id == productId;
-                                });
-
-                            if (match != null)
-                            {
-                                var bytes = await File.ReadAllBytesAsync(match);
-                                var tuple = (Path.GetFileName(match), Convert.ToBase64String(bytes), "application/pdf");
-                                allAttachments.Add(tuple);
-                                _cache.Set(cacheKey, tuple, new MemoryCacheEntryOptions { Size = 1 });
-                                _logger.LogInformation("Attaching brochure {File} for product {ProductId}", Path.GetFileName(match), productId);
-                            }
-                            else
-                            {
-                                _logger.LogWarning("No brochure found for product ID {ProductId}", productId);
-                            }
-                        }
-                    }
-                }
-            }
+            if (attachBrochure)
+                allAttachments.AddRange(await GetBrochureAttachmentsAsync(productIds));
 
             await SendEmailAsync(
                 mailboxEmail: mailboxEmail,
@@ -470,6 +521,59 @@ namespace AwningsAPI.Services.Email
                 attachments: allAttachments.Count > 0 ? allAttachments : null);
 
             _logger.LogInformation("Direct email sent to {ToEmail} ({AttachCount} attachments)", effectiveToEmail, allAttachments.Count);
+        }
+
+        /// <summary>
+        /// Loads brochure PDFs for the given products from the Brochures folder
+        /// (files named {productId}_{name}.pdf). Missing brochures are logged and skipped.
+        /// </summary>
+        private async Task<List<(string FileName, string Base64Content, string ContentType)>> GetBrochureAttachmentsAsync(
+            IEnumerable<int>? productIds)
+        {
+            var result = new List<(string FileName, string Base64Content, string ContentType)>();
+            if (productIds == null) return result;
+
+            var brochuresPath = Path.Combine(_env.ContentRootPath, "Brochures");
+            if (!Directory.Exists(brochuresPath))
+            {
+                _logger.LogWarning("Brochures folder not found at {Path}", brochuresPath);
+                return result;
+            }
+
+            foreach (var productId in productIds.Distinct())
+            {
+                var cacheKey = $"brochure:{productId}";
+                if (_cache.TryGetValue(cacheKey, out (string FileName, string Base64Content, string ContentType) cachedBrochure))
+                {
+                    result.Add(cachedBrochure);
+                    _logger.LogInformation("Attaching brochure {File} for product {ProductId} (from cache)", cachedBrochure.FileName, productId);
+                    continue;
+                }
+
+                var match = Directory.GetFiles(brochuresPath)
+                    .FirstOrDefault(f =>
+                    {
+                        var name = Path.GetFileName(f);
+                        var underscoreIdx = name.IndexOf('_');
+                        return underscoreIdx > 0
+                            && int.TryParse(name[..underscoreIdx], out var id)
+                            && id == productId;
+                    });
+
+                if (match == null)
+                {
+                    _logger.LogWarning("No brochure found for product ID {ProductId}", productId);
+                    continue;
+                }
+
+                var bytes = await File.ReadAllBytesAsync(match);
+                var tuple = (Path.GetFileName(match), Convert.ToBase64String(bytes), "application/pdf");
+                result.Add(tuple);
+                _cache.Set(cacheKey, tuple, new MemoryCacheEntryOptions { Size = 1 });
+                _logger.LogInformation("Attaching brochure {File} for product {ProductId}", Path.GetFileName(match), productId);
+            }
+
+            return result;
         }
 
         private static string WrapPlainTextAsHtml(string body)
@@ -490,7 +594,9 @@ namespace AwningsAPI.Services.Email
             string body,
             string? originalEmailGraphId,
             IEnumerable<(string FileName, string Base64Content, string ContentType)>? attachments,
-            string currentUser)
+            string currentUser,
+            bool attachBrochure = false,
+            List<int>? productIds = null)
         {
             var mailboxEmail = _configuration["AzureAd:MonitoredMailbox"]
                 ?? _configuration["AzureAd:OrganizerEmail"]
@@ -507,7 +613,10 @@ namespace AwningsAPI.Services.Email
 
             var attachmentList = attachments?
                 .Where(a => !string.IsNullOrWhiteSpace(a.Base64Content))
-                .ToList();
+                .ToList() ?? new List<(string FileName, string Base64Content, string ContentType)>();
+
+            if (attachBrochure)
+                attachmentList.AddRange(await GetBrochureAttachmentsAsync(productIds));
 
             await SendEmailAsync(
                 mailboxEmail: mailboxEmail,
@@ -516,11 +625,11 @@ namespace AwningsAPI.Services.Email
                 subject: subject,
                 bodyHtml: WrapPlainTextAsHtml(body),
                 replyToEmailId: originalEmailGraphId,
-                attachments: attachmentList?.Count > 0 ? attachmentList : null);
+                attachments: attachmentList.Count > 0 ? attachmentList : null);
 
             _logger.LogInformation(
                 "Email sent from task {TaskId} to {ToEmail} by {User} ({AttachCount} attachments)",
-                taskId, toEmail, currentUser, attachmentList?.Count ?? 0);
+                taskId, toEmail, currentUser, attachmentList.Count);
 
             // Auto-dismiss any active follow-up for this task's workflow
             var sentTask = await _taskService.GetTaskByIdAsync(taskId);
