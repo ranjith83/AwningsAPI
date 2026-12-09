@@ -23,7 +23,11 @@ namespace AwningsAPI.Services.OutlookService
         private readonly ILogger<OutlookService> _logger;
         private readonly IMemoryCache _cache;
         private readonly ITaskService _taskService;
-        private CancellationTokenSource _calendarCacheToken = new();
+        // Must be static: OutlookService is registered as Scoped, so an instance field
+        // would give every request its own token. The request that creates/deletes an
+        // event would then cancel a token no cached entry is linked to, leaving the
+        // stale calendar list in IMemoryCache until its 5-minute expiry.
+        private static CancellationTokenSource _calendarCacheToken = new();
 
         public OutlookService(
             AppDbContext context,
@@ -177,6 +181,10 @@ namespace AwningsAPI.Services.OutlookService
             var key = $"cal:{startDate:yyyyMMdd}:{endDate:yyyyMMdd}";
             if (_cache.TryGetValue(key, out List<CalendarEventResponseDto> cachedEvents)) return cachedEvents!;
 
+            // Capture before calling Graph: if an event is created/deleted while this
+            // fetch is in flight, the result is already stale and must not outlive it.
+            var invalidationToken = _calendarCacheToken.Token;
+
             try
             {
                 var organizerEmail = _configuration["AzureAd:OrganizerEmail"];
@@ -264,7 +272,7 @@ namespace AwningsAPI.Services.OutlookService
                 {
                     AbsoluteExpirationRelativeToNow = TimeSpan.FromMinutes(5),
                     Size = 1
-                }.AddExpirationToken(new CancellationChangeToken(_calendarCacheToken.Token)));
+                }.AddExpirationToken(new CancellationChangeToken(invalidationToken)));
 
                 return result;
             }
@@ -331,6 +339,7 @@ namespace AwningsAPI.Services.OutlookService
                     .Events[eventId]
                     .PatchAsync(eventUpdate);
 
+                InvalidateCalendarCache();
                 _logger.LogInformation($"Updated calendar event {eventId}");
             }
             catch (Exception ex)
@@ -423,11 +432,12 @@ namespace AwningsAPI.Services.OutlookService
             }
         }
 
-        private void InvalidateCalendarCache()
+        private static void InvalidateCalendarCache()
         {
             var old = Interlocked.Exchange(ref _calendarCacheToken, new CancellationTokenSource());
             old.Cancel();
-            old.Dispose();
+            // Not disposed: a concurrent GetCalendarEventsAsync may have read the old
+            // source just before the swap and still be about to access its Token.
         }
 
         private DateTime ParseTimeSlot(DateTime eventDate, string timeSlot)
