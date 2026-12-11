@@ -74,6 +74,8 @@ namespace AwningsAPI.Dto.Workflow
 
         /// <summary>'No', 'Yes', or 'Free'</summary>
         public string? WindSensorOption { get; set; }
+        /// <summary>Delivery fee checkbox: true adds the "Delivery Fee" line, false drops it, null saves the lines as sent.</summary>
+        public bool? IncludeDeliveryFee { get; set; }
 
         [Required]
         public List<CreateQuoteItemDto> QuoteItems { get; set; } = new List<CreateQuoteItemDto>();
@@ -108,6 +110,8 @@ namespace AwningsAPI.Dto.Workflow
         public string? DiscountType { get; set; }
         public decimal? DiscountValue { get; set; }
         public string? WindSensorOption { get; set; }
+        /// <summary>Delivery fee checkbox: true adds the "Delivery Fee" line, false drops it, null saves the lines as sent.</summary>
+        public bool? IncludeDeliveryFee { get; set; }
         public List<UpdateQuoteItemDto> QuoteItems { get; set; }
     }
 
@@ -127,6 +131,8 @@ namespace AwningsAPI.Dto.Workflow
         public string? DiscountType { get; set; }
         public decimal DiscountValue { get; set; } = 0;
         public string? WindSensorOption { get; set; }
+        /// <summary>Delivery fee checkbox: true adds the "Delivery Fee" line, false drops it, null saves the lines as sent.</summary>
+        public bool? IncludeDeliveryFee { get; set; }
 
         [Required]
         public List<CreateQuoteItemDto> QuoteItems { get; set; } = new List<CreateQuoteItemDto>();

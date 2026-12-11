@@ -76,6 +76,54 @@ namespace AwningsAPI.Database
         public DbSet<OptionLookup> OptionLookups { get; set; }
         public DbSet<Notification> Notifications { get; set; }
 
+        /// <summary>Bromic heater units, ex. VAT list prices (EU Smart-Heating price list, July 2026), in display order.</summary>
+        private static readonly (string Description, decimal Price)[] BromicHeaters =
+        {
+            ("Bromic Platinum Smart-Heat Electric 4500W Black - BH3622000", 2161m),
+            ("Bromic Platinum Smart-Heat Electric 3400W Black - BH0320006", 1723m),
+            ("Bromic Platinum Smart-Heat Electric 2300W Black - BH0320004", 1234m),
+            ("Bromic Platinum Smart-Heat Electric 4500W White - BH3622001", 2301m),
+            ("Bromic Platinum Smart-Heat Electric 3400W White - BH0320010", 1883m),
+            ("Bromic Platinum Smart-Heat Electric 2300W White - BH0320009", 1347m),
+            ("Bromic Platinum Smart-Heat Electric Marine 4500W Black - BH3622002", 5151m),
+            ("Bromic Platinum Smart-Heat Electric Marine 3400W Black - BH0320012", 4387m),
+            ("Bromic Platinum Smart-Heat Electric Marine 2300W Black - BH0320011", 3345m),
+            ("Bromic Platinum Smart-Heat Electric Marine 4500W White - BH3622003", 5228m),
+            ("Bromic Platinum Smart-Heat Electric Marine 3400W White - BH0320014", 4456m),
+            ("Bromic Platinum Smart-Heat Electric Marine 2300W White - BH0320013", 3416m),
+            ("Bromic Tungsten Electric 6000W Black - BH0420025-1", 1387m),
+            ("Bromic Tungsten Electric 4000W Black - BH0420024-1", 1212m),
+            ("Bromic Tungsten Electric 3000W Black - BH0420023-1", 1132m),
+            ("Bromic Tungsten Electric 2000W Black - BH0420022-1", 884m),
+            ("Bromic Tungsten Electric 6000W White - BH0420029-1", 1460m),
+            ("Bromic Tungsten Electric 4000W White - BH0420028-1", 1275m),
+            ("Bromic Tungsten Electric 3000W White - BH0420027-1", 1234m),
+            ("Bromic Tungsten Electric 2000W White - BH0420026-1", 1076m),
+            ("Bromic Eclipse Smart-Heat Electric + Twin Pole (controller not included) - BH0920011", 2376m),
+            ("Bromic Eclipse Smart-Heat Electric Portable incl. Dimmer Control - BH0820011", 3846m),
+            ("Bromic Tungsten Portable Gas LPG - BH051000X", 2021m),
+            ("Bromic Platinum 500 Gas NG 1.1mm - BH0110010-1", 2451m),
+            ("Bromic Platinum 500 Gas NG 1.2mm - BH0110007-1", 2451m),
+            ("Bromic Platinum 500 Gas NG (NL) 1.3mm - BH0110013", 2451m),
+            ("Bromic Platinum 500 Gas Butane 0.77mm - BH0110008-1", 2451m),
+            ("Bromic Platinum 500 Gas LPG 0.82mm - BH0110012-1", 2451m),
+            ("Bromic Platinum 300 Gas NG 1.1mm - BH0110009-1", 1926m),
+            ("Bromic Platinum 300 Gas NG 1.2mm - BH0110005-1", 1926m),
+            ("Bromic Platinum 300 Gas NG (NL) 1.3mm - BH0110014", 1926m),
+            ("Bromic Platinum 300 Gas Butane 0.77mm - BH0110006-1", 1926m),
+            ("Bromic Platinum 300 Gas LPG 0.82mm - BH0110011-1", 1926m),
+            ("Bromic Tungsten 500 Gas NG 1.2mm - BH0210007-1", 1945m),
+            ("Bromic Tungsten 500 Gas NG 1.1mm - BH0210012-1", 1945m),
+            ("Bromic Tungsten 500 Gas NG (NL) 1.3mm - BH0210015", 1945m),
+            ("Bromic Tungsten 500 Gas Butane 0.77mm - BH0210008-1", 1945m),
+            ("Bromic Tungsten 500 Gas LPG 0.82mm - BH0210014-1", 1945m),
+            ("Bromic Tungsten 300 Gas NG 1.1mm - BH0210011-1", 1575m),
+            ("Bromic Tungsten 300 Gas NG 1.2mm - BH0210005-1", 1575m),
+            ("Bromic Tungsten 300 Gas NG (NL) 1.3mm - BH0210016", 1575m),
+            ("Bromic Tungsten 300 Gas Butane 0.77mm - BH0210006-1", 1575m),
+            ("Bromic Tungsten 300 Gas LPG 0.82mm - BH0210013-1", 1575m)
+        };
+
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             // Customer Configuration
@@ -2415,6 +2463,25 @@ namespace AwningsAPI.Database
             //Heaters Data
             modelBuilder.Entity<Heaters>().HasData(
                 new Heaters { HeaterId = 1, ProductId = 6, Description = "Markilux Infrared Heater 2500 watt Dimmable", Price = 1393m, PriceNonRALColour = 1635m, DateCreated = staticCreatedDate, CreatedBy = "System" }
+             );
+
+            // Bromic heaters (EU Smart-Heating price list, July 2026) for every Markilux product:
+            // seeded once at supplier level (SupplierId 1, no ProductId), so products added later
+            // get them too. HasData needs fixed keys: HeaterId 2-44 follows the Markilux heater (1),
+            // and heaters added on the Configuration screen continue from 45. Bromic has no
+            // non-RAL colour price, so PriceNonRALColour is 0.
+            var bromicHeatersDate = new DateTime(2026, 07, 01);
+            modelBuilder.Entity<Heaters>().HasData(
+                BromicHeaters.Select((heater, index) => new Heaters
+                {
+                    HeaterId = 2 + index,
+                    SupplierId = 1,
+                    Description = heater.Description,
+                    Price = heater.Price,
+                    PriceNonRALColour = 0m,
+                    DateCreated = bromicHeatersDate,
+                    CreatedBy = "System"
+                }).ToArray()
              );
 
 

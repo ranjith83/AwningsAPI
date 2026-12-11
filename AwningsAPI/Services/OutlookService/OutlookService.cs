@@ -77,7 +77,9 @@ namespace AwningsAPI.Services.OutlookService
                     },
                     Location = new Location
                     {
-                        DisplayName = _configuration["Showroom:Address"] ?? "Awnings Ireland Showroom"
+                        DisplayName = dto.IsSiteVisit && !string.IsNullOrWhiteSpace(dto.Location)
+                            ? dto.Location
+                            : _configuration["Showroom:Address"] ?? "Awnings Ireland Showroom"
                     },
                     // Removed Attendees property to prevent Outlook from adding accept/decline buttons
                     IsReminderOn = true,
@@ -396,7 +398,11 @@ namespace AwningsAPI.Services.OutlookService
 
                 var message = new Message
                 {
-                    Subject = $"Site Survey Invitation - {dto.Description}",
+                    Subject = dto.IsSiteVisit
+                        ? $"Site Survey Appointment - {dto.CustomerName}"
+                        : string.IsNullOrWhiteSpace(dto.Description)
+                            ? "Invitation to visit Showroom"
+                            : $"Invitation to visit Showroom - {dto.Description}",
                     Body = new ItemBody
                     {
                         ContentType = BodyType.Html,
@@ -487,8 +493,28 @@ namespace AwningsAPI.Services.OutlookService
                 }
             }
 
+            // Site visits happen at the customer's address; showroom visits at the showroom.
+            var isSiteVisit = dto.IsSiteVisit;
+            var visitAddress = isSiteVisit && !string.IsNullOrWhiteSpace(dto.Location)
+                ? dto.Location
+                : showroomAddress;
+
+            var heading = isSiteVisit ? "Site Survey Appointment" : "Invitation to Visit Our Showroom";
+            var intro = isSiteVisit
+                ? "Thank you for your interest in our products. This email confirms your site survey appointment at your property."
+                : "Thank you for your interest in our products. We're delighted to invite you to visit our showroom.";
+            var visitItems = isSiteVisit
+                ? @"<li>Measure and assess the installation area</li>
+                                <li>Check the wall type and fixing requirements</li>
+                                <li>Discuss your specific requirements</li>
+                                <li>Answer any questions you may have</li>"
+                : @"<li>Showcase our premium awning products</li>
+                                <li>Discuss your specific requirements</li>
+                                <li>Provide professional recommendations</li>
+                                <li>Answer any questions you may have</li>";
+
             // Generate Google Maps link
-            var mapsLink = GenerateGoogleMapsLink(showroomAddress);
+            var mapsLink = GenerateGoogleMapsLink(visitAddress);
 
             return $@"
                 <html>
@@ -507,12 +533,12 @@ namespace AwningsAPI.Services.OutlookService
                 <body>
                     <div class='container'>
                         <div class='header'>
-                                <h1>Site Survey Invitation</h1>
+                                <h1>{heading}</h1>
                             </div>
                         <div class='content'>
                             <p>Dear {dto.CustomerName},</p>
 
-                            <p>Thank you for your interest in our products. We're delighted to schedule a site survey at your location.</p>
+                            <p>{intro}</p>
 
                             <div class='details'>
                                 <h3>Visit Details:</h3>
@@ -522,17 +548,14 @@ namespace AwningsAPI.Services.OutlookService
 
                                 <div class='location-info'>
                                     <strong>Location:</strong><br>
-                                    {showroomAddress}<br>
+                                    {visitAddress}<br>
                                     <a href=""{mapsLink}"" class=""maps-link"" target=""_blank"">View on Google Maps</a>
                                 </div>
                             </div>
 
                             <p>During your visit, our expert team will:</p>
                             <ul>
-                                <li>Showcase our premium awning products</li>
-                                <li>Discuss your specific requirements</li>
-                                <li>Provide professional recommendations</li>
-                                <li>Answer any questions you may have</li>
+                                {visitItems}
                             </ul>
 
                             <p>If you need to reschedule or have any questions, please don't hesitate to contact us.</p>

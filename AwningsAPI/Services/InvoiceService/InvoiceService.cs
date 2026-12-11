@@ -91,7 +91,17 @@ namespace AwningsAPI.Services.WorkflowService
 
             // Add invoice items
             var sortOrder = 1;
-            foreach (var itemDto in createDto.InvoiceItems)
+            var lines = QuotePricing.ApplyDeliveryFee(
+                createDto.InvoiceItems, createDto.IncludeDeliveryFee, i => i.Description, i => i.TaxRate,
+                (price, rate) => new CreateInvoiceItemDto
+                {
+                    Description = QuotePricing.DeliveryFeeDescription,
+                    Quantity = 1,
+                    UnitPrice = price,
+                    TaxRate = rate,
+                    Unit = "pcs"
+                });
+            foreach (var itemDto in lines)
             {
                 var item = new InvoiceItem
                 {
@@ -162,11 +172,23 @@ namespace AwningsAPI.Services.WorkflowService
             if (updateDto.InvoiceItems != null && updateDto.InvoiceItems.Any())
             {
                 // Remove existing items
+                var existingDeliveryPrice = QuotePricing.DeliveryLinePrice(invoice.InvoiceItems, i => i.Description, i => i.UnitPrice);
+                var lines = QuotePricing.ApplyDeliveryFee(
+                    updateDto.InvoiceItems, updateDto.IncludeDeliveryFee, i => i.Description, i => i.TaxRate,
+                    (price, rate) => new UpdateInvoiceItemDto
+                {
+                    Description = QuotePricing.DeliveryFeeDescription,
+                    Quantity = 1,
+                    UnitPrice = price,
+                    TaxRate = rate,
+                    Unit = "pcs"
+                },
+                    existingDeliveryPrice);
                 _context.InvoiceItems.RemoveRange(invoice.InvoiceItems);
 
                 // Add updated items
                 var sortOrder = 1;
-                foreach (var itemDto in updateDto.InvoiceItems)
+                foreach (var itemDto in lines)
                 {
                     var item = new InvoiceItem
                     {

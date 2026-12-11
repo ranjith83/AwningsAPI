@@ -15,7 +15,11 @@ namespace AwningsAPI.Model.Products
         public DateTime? DateUpdated { get; set; }
         public string? UpdatedBy { get; set; }
 
-        //Navigation Property
-        public int ProductId { get; set; }
+        /// <summary>
+        /// A heater applies either to one product (ProductId) or to every product of a
+        /// supplier (SupplierId, ProductId null), e.g. the Bromic range on all Markilux products.
+        /// </summary>
+        public int? ProductId { get; set; }
+        public int? SupplierId { get; set; }
     }
 }

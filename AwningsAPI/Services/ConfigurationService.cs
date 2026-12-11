@@ -588,15 +588,20 @@ namespace AwningsAPI.Services.ConfigurationService
         public async Task<IEnumerable<HeaterDto>> GetAllHeatersAsync()
         {
             var heaters = await _context.Heaters
-                .OrderBy(h => h.ProductId).ThenBy(h => h.Description)
+                .OrderBy(h => h.ProductId).ThenBy(h => h.SupplierId).ThenBy(h => h.Description)
                 .ToListAsync();
             return heaters.Select(MapHeaterToDto);
         }
 
         public async Task<IEnumerable<HeaterDto>> GetHeatersByProductIdAsync(int productId)
         {
+            // Includes the heaters for every product of the product's supplier.
+            var supplierId = await _context.Products
+                .Where(p => p.ProductId == productId).Select(p => (int?)p.SupplierId).FirstOrDefaultAsync();
             var heaters = await _context.Heaters
-                .Where(h => h.ProductId == productId).OrderBy(h => h.Description)
+                .Where(h => h.ProductId == productId
+                         || (h.ProductId == null && supplierId != null && h.SupplierId == supplierId))
+                .OrderBy(h => h.ProductId == null).ThenBy(h => h.Description)
                 .ToListAsync();
             return heaters.Select(MapHeaterToDto);
         }
@@ -609,13 +614,12 @@ namespace AwningsAPI.Services.ConfigurationService
 
         public async Task<HeaterDto> CreateHeaterAsync(CreateHeaterDto createDto, string currentUser)
         {
-            var productExists = await _context.Products.AnyAsync(p => p.ProductId == createDto.ProductId);
-            if (!productExists)
-                throw new InvalidOperationException($"Product with ID {createDto.ProductId} does not exist.");
+            await ValidateHeaterScopeAsync(createDto.ProductId, createDto.SupplierId);
 
             var entity = new Heaters
             {
                 ProductId = createDto.ProductId,
+                SupplierId = createDto.ProductId.HasValue ? null : createDto.SupplierId,
                 Description = createDto.Description.Trim(),
                 Price = createDto.Price,
                 PriceNonRALColour = createDto.PriceNonRALColour,
@@ -632,16 +636,30 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.Heaters.FindAsync(id);
             if (entity == null) return null;
 
-            var productExists = await _context.Products.AnyAsync(p => p.ProductId == updateDto.ProductId);
-            if (!productExists)
-                throw new InvalidOperationException($"Product with ID {updateDto.ProductId} does not exist.");
+            await ValidateHeaterScopeAsync(updateDto.ProductId, updateDto.SupplierId);
 
             entity.ProductId = updateDto.ProductId;
+            entity.SupplierId = updateDto.ProductId.HasValue ? null : updateDto.SupplierId;
             entity.Description = updateDto.Description.Trim();
             entity.Price = updateDto.Price;
             entity.PriceNonRALColour = updateDto.PriceNonRALColour;
             await _context.SaveChangesAsync();
             return MapHeaterToDto(entity);
+        }
+
+        /// <summary>A heater needs a product, or a supplier (for every product of that supplier).</summary>
+        private async Task ValidateHeaterScopeAsync(int? productId, int? supplierId)
+        {
+            if (productId.HasValue)
+            {
+                if (!await _context.Products.AnyAsync(p => p.ProductId == productId.Value))
+                    throw new InvalidOperationException($"Product with ID {productId} does not exist.");
+                return;
+            }
+            if (!supplierId.HasValue)
+                throw new InvalidOperationException("A heater needs a product or a supplier.");
+            if (!await _context.Suppliers.AnyAsync(s => s.SupplierId == supplierId.Value))
+                throw new InvalidOperationException($"Supplier with ID {supplierId} does not exist.");
         }
 
         public async Task<bool> DeleteHeaterAsync(int id)
@@ -970,6 +988,7 @@ namespace AwningsAPI.Services.ConfigurationService
         {
             HeaterId = h.HeaterId,
             ProductId = h.ProductId,
+            SupplierId = h.SupplierId,
             Description = h.Description,
             Price = h.Price,
             PriceNonRALColour = h.PriceNonRALColour,

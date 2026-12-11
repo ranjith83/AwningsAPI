@@ -18,6 +18,18 @@
         /// Used to display the correct product name in the email invitation.
         /// </summary>
         public int? ProductId { get; set; }
+        /// <summary>
+        /// Where the appointment takes place. For site visits this is the customer's
+        /// site address; ignored for showroom visits (the showroom address is used).
+        /// </summary>
+        public string? Location { get; set; }
+        /// <summary>
+        /// "Showroom" (default) or "SiteVisit". Selects the customer email wording.
+        /// </summary>
+        public string? InviteType { get; set; }
+
+        public bool IsSiteVisit =>
+            string.Equals(InviteType, "SiteVisit", StringComparison.OrdinalIgnoreCase);
     }
 
     public class OutlookEventDto

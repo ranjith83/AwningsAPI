@@ -74,7 +74,16 @@ namespace AwningsAPI.Services.QuoteService
             };
 
             var sortOrder = 1;
-            foreach (var itemDto in createDto.QuoteItems)
+            var lines = QuotePricing.ApplyDeliveryFee(
+                createDto.QuoteItems, createDto.IncludeDeliveryFee, i => i.Description, i => i.TaxRate,
+                (price, rate) => new CreateQuoteItemDto
+                {
+                    Description = QuotePricing.DeliveryFeeDescription,
+                    Quantity = 1,
+                    UnitPrice = price,
+                    TaxRate = rate
+                });
+            foreach (var itemDto in lines)
             {
                 var item = CreateQuoteItem(itemDto, sortOrder++);
                 quote.QuoteItems.Add(item);
@@ -134,7 +143,17 @@ namespace AwningsAPI.Services.QuoteService
             };
 
             var sortOrder = 1;
-            foreach (var itemDto in createDto.QuoteItems)
+            var lines = QuotePricing.ApplyDeliveryFee(
+                createDto.QuoteItems, createDto.IncludeDeliveryFee, i => i.Description, i => i.TaxRate,
+                (price, rate) => new CreateQuoteItemDto
+                {
+                    Description = QuotePricing.DeliveryFeeDescription,
+                    Quantity = 1,
+                    UnitPrice = price,
+                    TaxRate = rate
+                },
+                QuotePricing.DeliveryLinePrice(draft.QuoteItems, i => i.Description, i => i.UnitPrice));
+            foreach (var itemDto in lines)
             {
                 var item = CreateQuoteItem(itemDto, sortOrder++);
                 finalQuote.QuoteItems.Add(item);
@@ -198,10 +217,21 @@ namespace AwningsAPI.Services.QuoteService
 
             if (updateDto.QuoteItems != null && updateDto.QuoteItems.Any())
             {
+                var existingDeliveryPrice = QuotePricing.DeliveryLinePrice(quote.QuoteItems, i => i.Description, i => i.UnitPrice);
+                var lines = QuotePricing.ApplyDeliveryFee(
+                    updateDto.QuoteItems, updateDto.IncludeDeliveryFee, i => i.Description, i => i.TaxRate,
+                    (price, rate) => new UpdateQuoteItemDto
+                {
+                    Description = QuotePricing.DeliveryFeeDescription,
+                    Quantity = 1,
+                    UnitPrice = price,
+                    TaxRate = rate
+                },
+                    existingDeliveryPrice);
                 _context.QuoteItems.RemoveRange(quote.QuoteItems);
 
                 var sortOrder = 1;
-                foreach (var itemDto in updateDto.QuoteItems)
+                foreach (var itemDto in lines)
                 {
                     var item = new QuoteItem
                     {

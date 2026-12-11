@@ -5766,7 +5766,10 @@ namespace AwningsAPI.Migrations
                         .HasPrecision(18, 4)
                         .HasColumnType("decimal(18,4)");
 
-                    b.Property<int>("ProductId")
+                    b.Property<int?>("ProductId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("SupplierId")
                         .HasColumnType("int");
 
                     b.Property<string>("UpdatedBy")
@@ -5786,6 +5789,436 @@ namespace AwningsAPI.Migrations
                             Price = 1393m,
                             PriceNonRALColour = 1635m,
                             ProductId = 6
+                        },
+                        new
+                        {
+                            HeaterId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric 4500W Black - BH3622000",
+                            Price = 2161m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 3,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric 3400W Black - BH0320006",
+                            Price = 1723m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 4,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric 2300W Black - BH0320004",
+                            Price = 1234m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric 4500W White - BH3622001",
+                            Price = 2301m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 6,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric 3400W White - BH0320010",
+                            Price = 1883m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric 2300W White - BH0320009",
+                            Price = 1347m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric Marine 4500W Black - BH3622002",
+                            Price = 5151m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 9,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric Marine 3400W Black - BH0320012",
+                            Price = 4387m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric Marine 2300W Black - BH0320011",
+                            Price = 3345m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 11,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric Marine 4500W White - BH3622003",
+                            Price = 5228m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 12,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric Marine 3400W White - BH0320014",
+                            Price = 4456m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 13,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum Smart-Heat Electric Marine 2300W White - BH0320013",
+                            Price = 3416m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 14,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten Electric 6000W Black - BH0420025-1",
+                            Price = 1387m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten Electric 4000W Black - BH0420024-1",
+                            Price = 1212m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 16,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten Electric 3000W Black - BH0420023-1",
+                            Price = 1132m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten Electric 2000W Black - BH0420022-1",
+                            Price = 884m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 18,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten Electric 6000W White - BH0420029-1",
+                            Price = 1460m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 19,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten Electric 4000W White - BH0420028-1",
+                            Price = 1275m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 20,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten Electric 3000W White - BH0420027-1",
+                            Price = 1234m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 21,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten Electric 2000W White - BH0420026-1",
+                            Price = 1076m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 22,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Eclipse Smart-Heat Electric + Twin Pole (controller not included) - BH0920011",
+                            Price = 2376m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 23,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Eclipse Smart-Heat Electric Portable incl. Dimmer Control - BH0820011",
+                            Price = 3846m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 24,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten Portable Gas LPG - BH051000X",
+                            Price = 2021m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 25,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum 500 Gas NG 1.1mm - BH0110010-1",
+                            Price = 2451m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 26,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum 500 Gas NG 1.2mm - BH0110007-1",
+                            Price = 2451m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 27,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum 500 Gas NG (NL) 1.3mm - BH0110013",
+                            Price = 2451m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 28,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum 500 Gas Butane 0.77mm - BH0110008-1",
+                            Price = 2451m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 29,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum 500 Gas LPG 0.82mm - BH0110012-1",
+                            Price = 2451m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 30,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum 300 Gas NG 1.1mm - BH0110009-1",
+                            Price = 1926m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 31,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum 300 Gas NG 1.2mm - BH0110005-1",
+                            Price = 1926m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 32,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum 300 Gas NG (NL) 1.3mm - BH0110014",
+                            Price = 1926m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 33,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum 300 Gas Butane 0.77mm - BH0110006-1",
+                            Price = 1926m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 34,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Platinum 300 Gas LPG 0.82mm - BH0110011-1",
+                            Price = 1926m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 35,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten 500 Gas NG 1.2mm - BH0210007-1",
+                            Price = 1945m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 36,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten 500 Gas NG 1.1mm - BH0210012-1",
+                            Price = 1945m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 37,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten 500 Gas NG (NL) 1.3mm - BH0210015",
+                            Price = 1945m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 38,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten 500 Gas Butane 0.77mm - BH0210008-1",
+                            Price = 1945m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 39,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten 500 Gas LPG 0.82mm - BH0210014-1",
+                            Price = 1945m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 40,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten 300 Gas NG 1.1mm - BH0210011-1",
+                            Price = 1575m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 41,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten 300 Gas NG 1.2mm - BH0210005-1",
+                            Price = 1575m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 42,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten 300 Gas NG (NL) 1.3mm - BH0210016",
+                            Price = 1575m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 43,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten 300 Gas Butane 0.77mm - BH0210006-1",
+                            Price = 1575m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            HeaterId = 44,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Bromic Tungsten 300 Gas LPG 0.82mm - BH0210013-1",
+                            Price = 1575m,
+                            PriceNonRALColour = 0m,
+                            SupplierId = 1
                         });
                 });
 

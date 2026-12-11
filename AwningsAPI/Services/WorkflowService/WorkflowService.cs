@@ -577,7 +577,14 @@ namespace AwningsAPI.Services.WorkflowService
         {
             var key = $"wf:heaters:{productId}";
             if (_cache.TryGetValue(key, out List<Heaters> cached)) return cached!;
-            var result = await _context.Heaters.AsNoTracking().Where(f => f.ProductId == productId).ToListAsync();
+            // The product's own heaters first, then those for every product of its supplier.
+            var supplierId = await _context.Products.AsNoTracking()
+                .Where(p => p.ProductId == productId).Select(p => (int?)p.SupplierId).FirstOrDefaultAsync();
+            var result = await _context.Heaters.AsNoTracking()
+                .Where(f => f.ProductId == productId
+                         || (f.ProductId == null && supplierId != null && f.SupplierId == supplierId))
+                .OrderBy(f => f.ProductId == null).ThenBy(f => f.HeaterId)
+                .ToListAsync();
             _cache.Set(key, result, _cacheOptions);
             return result;
         }

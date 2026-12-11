@@ -76,6 +76,8 @@ namespace AwningsAPI.Dto.Workflow
         public string Notes { get; set; }
         public string Terms { get; set; }
         public string? WindSensorOption { get; set; }
+        /// <summary>Delivery fee checkbox: true adds the "Delivery Fee" line, false drops it, null saves the lines as sent.</summary>
+        public bool? IncludeDeliveryFee { get; set; }
 
         [Required]
         public List<CreateInvoiceItemDto> InvoiceItems { get; set; } = new List<CreateInvoiceItemDto>();
@@ -109,6 +111,8 @@ namespace AwningsAPI.Dto.Workflow
         public string Notes { get; set; }
         public string Terms { get; set; }
         public string? WindSensorOption { get; set; }
+        /// <summary>Delivery fee checkbox: true adds the "Delivery Fee" line, false drops it, null saves the lines as sent.</summary>
+        public bool? IncludeDeliveryFee { get; set; }
         public List<UpdateInvoiceItemDto> InvoiceItems { get; set; }
     }
 
