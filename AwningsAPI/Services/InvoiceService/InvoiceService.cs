@@ -185,6 +185,9 @@ namespace AwningsAPI.Services.WorkflowService
                 },
                     existingDeliveryPrice);
                 _context.InvoiceItems.RemoveRange(invoice.InvoiceItems);
+                // Take the old lines out of the collection too, so the totals below
+                // are not worked out from the old and the new lines together.
+                invoice.InvoiceItems.Clear();
 
                 // Add updated items
                 var sortOrder = 1;

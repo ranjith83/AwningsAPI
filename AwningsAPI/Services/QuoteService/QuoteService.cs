@@ -229,6 +229,9 @@ namespace AwningsAPI.Services.QuoteService
                 },
                     existingDeliveryPrice);
                 _context.QuoteItems.RemoveRange(quote.QuoteItems);
+                // Take the old lines out of the collection too, so the totals below
+                // are not worked out from the old and the new lines together.
+                quote.QuoteItems.Clear();
 
                 var sortOrder = 1;
                 foreach (var itemDto in lines)
