@@ -55,6 +55,14 @@ namespace AwningsAPI.Model.Showroom
         [MaxLength(50)]
         public string Status { get; set; } = "Scheduled"; // Scheduled, Completed, Cancelled
 
+        /// <summary>
+        /// What was booked: <see cref="ShowroomInviteTypes.Showroom"/> (customer visits us) or
+        /// <see cref="ShowroomInviteTypes.SiteVisit"/> (we visit the customer's property).
+        /// Null for bookings made before this column existed (type unknown).
+        /// </summary>
+        [MaxLength(20)]
+        public string? InviteType { get; set; }
+
         public DateTime? CompletedDate { get; set; }
 
         [MaxLength(1000)]
@@ -79,5 +87,11 @@ namespace AwningsAPI.Model.Showroom
 
         [ForeignKey("CustomerId")]
         public virtual Customer? Customer { get; set; }
+    }
+
+    public static class ShowroomInviteTypes
+    {
+        public const string Showroom  = "Showroom";
+        public const string SiteVisit = "SiteVisit";
     }
 }

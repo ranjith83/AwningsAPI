@@ -14,5 +14,8 @@
 
         public string Email { get; set; } = string.Empty;
         public string Phone { get; set; } = string.Empty;
+
+        /// <summary>Newest enquiry entry or linked email for this customer; null if none.</summary>
+        public DateTime? LastCorrespondenceDate { get; set; }
     }
 }

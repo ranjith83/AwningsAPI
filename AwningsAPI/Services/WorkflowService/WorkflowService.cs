@@ -7,6 +7,7 @@ using AwningsAPI.Model.Auth;
 using AwningsAPI.Model.Products;
 using AwningsAPI.Model.Suppliers;
 using AwningsAPI.Model.Tasks;
+using AwningsAPI.Model.Showroom;
 using AwningsAPI.Model.Workflow;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Caching.Memory;
@@ -205,9 +206,12 @@ namespace AwningsAPI.Services.WorkflowService
             if (quoteCount > 0)
                 deps.Add(new WorkflowDependency { Name = "Quote", Count = quoteCount });
 
-            int showroomCount = await _context.ShowroomInvites.CountAsync(s => s.WorkflowId == workflowId);
+            int surveyBookingCount = await _context.ShowroomInvites.CountAsync(s => s.WorkflowId == workflowId && s.InviteType == ShowroomInviteTypes.SiteVisit);
+            int showroomCount = await _context.ShowroomInvites.CountAsync(s => s.WorkflowId == workflowId) - surveyBookingCount;
             if (showroomCount > 0)
                 deps.Add(new WorkflowDependency { Name = "Showroom Visit", Count = showroomCount });
+            if (surveyBookingCount > 0)
+                deps.Add(new WorkflowDependency { Name = "Site Survey Booking", Count = surveyBookingCount });
 
             int siteVisitCount = await _context.SiteVisits.CountAsync(v => v.WorkflowId == workflowId);
             if (siteVisitCount > 0)

@@ -365,11 +365,14 @@ namespace AwningsAPI.Services.SiteVisitService
             return true;
         }
 
+        // Site survey bookings only: showroom invites (customer comes to us) are excluded.
+        // Bookings made before InviteType existed (null) are kept, as their type is unknown.
         private static IQueryable<ShowroomInvite> UpcomingShowroomInvitesQuery(AppDbContext context) =>
             context.ShowroomInvites
                 .AsNoTracking()
                 .Include(s => s.Customer)
-                .Where(s => s.EventDate >= DateTime.Now && s.Status == "Scheduled")
+                .Where(s => s.EventDate >= DateTime.Now && s.Status == "Scheduled"
+                         && (s.InviteType == null || s.InviteType != ShowroomInviteTypes.Showroom))
                 .OrderBy(s => s.EventDate);
 
         public async Task<(IEnumerable<ScheduledShowroomInviteDto> Items, int TotalCount)> GetUpcomingShowroomInvitesAsync(int page, int pageSize)
@@ -435,8 +438,10 @@ namespace AwningsAPI.Services.SiteVisitService
         /// </summary>
         public async Task<bool> CompletePendingShowroomInviteAsync(int workflowId, string currentUser)
         {
+            // Only a site survey booking is carried out by surveying; leave showroom invites alone.
             var invite = await _context.ShowroomInvites
-                .Where(s => s.WorkflowId == workflowId && s.Status == "Scheduled")
+                .Where(s => s.WorkflowId == workflowId && s.Status == "Scheduled"
+                         && (s.InviteType == null || s.InviteType != ShowroomInviteTypes.Showroom))
                 .OrderByDescending(s => s.EventDate)
                 .FirstOrDefaultAsync();
 

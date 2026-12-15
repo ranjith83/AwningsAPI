@@ -37,6 +37,33 @@ namespace AwningsAPI.Services.CustomerService
         public async Task<List<CustomerMainViewDto>> GetAllCustomersMainViewAsync()
         {
             var customers = await _context.Customers.AsNoTracking().Include(c => c.CustomerContacts).ToListAsync();
+
+            // Last correspondence = newest of: enquiry/reply entries recorded on the customer's
+            // workflows (Initial Enquiry tab), and emails linked to the customer (tasks).
+            var lastEnquiryByCustomer = await (
+                    from e in _context.InitialEnquiries.AsNoTracking()
+                    join w in _context.WorkflowStarts.AsNoTracking() on e.WorkflowId equals w.WorkflowId
+                    where !e.IsDeleted
+                    group e by w.CustomerId into g
+                    select new { CustomerId = g.Key, Last = g.Max(x => x.DateCreated) })
+                .ToDictionaryAsync(x => x.CustomerId, x => x.Last);
+
+            var emailSource = Model.Tasks.TaskSourceType.Email.ToString();
+            var lastEmailByCustomer = await _context.Tasks.AsNoTracking()
+                .Where(t => t.CustomerId != null && t.SourceType == emailSource)
+                .GroupBy(t => t.CustomerId!.Value)
+                .Select(g => new { CustomerId = g.Key, Last = g.Max(x => x.DateAdded) })
+                .ToDictionaryAsync(x => x.CustomerId, x => x.Last);
+
+            DateTime? LastCorrespondence(int customerId)
+            {
+                DateTime? a = lastEnquiryByCustomer.TryGetValue(customerId, out var e) ? e : null;
+                DateTime? b = lastEmailByCustomer.TryGetValue(customerId, out var t) ? t : null;
+                if (a is null) return b;
+                if (b is null) return a;
+                return a > b ? a : b;
+            }
+
             return customers.Select(c =>
             {
                 var contact = c.CustomerContacts?.FirstOrDefault();
@@ -57,7 +84,8 @@ namespace AwningsAPI.Services.CustomerService
                     Phone = c.Phone ?? string.Empty,
                     SiteAddress = string.Join(", ", new[] { c.Address1, c.Address2, c.Address3 }
                                   .Where(a => !string.IsNullOrWhiteSpace(a))),
-                    AssignedSalesperson = c.AssignedSalespersonName ?? string.Empty
+                    AssignedSalesperson = c.AssignedSalespersonName ?? string.Empty,
+                    LastCorrespondenceDate = LastCorrespondence(c.CustomerId)
                 };
             }).ToList();
         }

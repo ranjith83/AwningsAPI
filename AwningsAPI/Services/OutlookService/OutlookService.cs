@@ -52,6 +52,11 @@ namespace AwningsAPI.Services.OutlookService
                 var startTime = ParseTimeSlot(dto.EventDate, dto.TimeSlot);
                 var endTime = dto.EndDate ?? startTime.AddHours(1);
 
+                // A site survey happens at the customer's property: if the screen sent no
+                // address, use the one on the customer record. Never fall back to the showroom.
+                if (dto.IsSiteVisit && string.IsNullOrWhiteSpace(dto.Location))
+                    dto.Location = await GetCustomerSiteAddressAsync(dto.CustomerId);
+
                 var eventSubject = !string.IsNullOrEmpty(dto.EventName)
                     ? dto.EventName
                     : $"Site Survey - {dto.CustomerName}";
@@ -77,8 +82,8 @@ namespace AwningsAPI.Services.OutlookService
                     },
                     Location = new Location
                     {
-                        DisplayName = dto.IsSiteVisit && !string.IsNullOrWhiteSpace(dto.Location)
-                            ? dto.Location
+                        DisplayName = dto.IsSiteVisit
+                            ? (string.IsNullOrWhiteSpace(dto.Location) ? SiteAddressToBeConfirmed : dto.Location)
                             : _configuration["Showroom:Address"] ?? "Awnings Ireland Showroom"
                     },
                     // Removed Attendees property to prevent Outlook from adding accept/decline buttons
@@ -117,15 +122,23 @@ namespace AwningsAPI.Services.OutlookService
                     AssignedToUserName = assignedToUserName,
                     OutlookEventId = createdEvent.Id,
                     Status = "Scheduled",
+                    InviteType = dto.IsSiteVisit ? ShowroomInviteTypes.SiteVisit : ShowroomInviteTypes.Showroom,
                     DateCreated = DateTime.UtcNow,
                     CreatedBy = currentUser
                 };
 
                 _context.ShowroomInvites.Add(showroomInvite);
                 await _context.SaveChangesAsync();
-                await _context.WorkflowStarts
-                    .Where(w => w.WorkflowId == dto.WorkflowId)
-                    .ExecuteUpdateAsync(s => s
+                // Mark the stage that was actually booked: a site survey sets up the
+                // Site Visit stage, only a showroom invite completes Invite Showroom.
+                var workflowQuery = _context.WorkflowStarts.Where(w => w.WorkflowId == dto.WorkflowId);
+                if (dto.IsSiteVisit)
+                    await workflowQuery.ExecuteUpdateAsync(s => s
+                        .SetProperty(w => w.SetupSiteVisit, true)
+                        .SetProperty(w => w.DateUpdated, DateTime.UtcNow)
+                        .SetProperty(w => w.UpdatedBy, currentUser));
+                else
+                    await workflowQuery.ExecuteUpdateAsync(s => s
                         .SetProperty(w => w.InviteShowRoom, true)
                         .SetProperty(w => w.DateUpdated, DateTime.UtcNow)
                         .SetProperty(w => w.UpdatedBy, currentUser));
@@ -495,9 +508,10 @@ namespace AwningsAPI.Services.OutlookService
 
             // Site visits happen at the customer's address; showroom visits at the showroom.
             var isSiteVisit = dto.IsSiteVisit;
-            var visitAddress = isSiteVisit && !string.IsNullOrWhiteSpace(dto.Location)
-                ? dto.Location
+            var visitAddress = isSiteVisit
+                ? (string.IsNullOrWhiteSpace(dto.Location) ? SiteAddressToBeConfirmed : dto.Location)
                 : showroomAddress;
+            var hasMappableAddress = !isSiteVisit || !string.IsNullOrWhiteSpace(dto.Location);
 
             var heading = isSiteVisit ? "Site Survey Appointment" : "Invitation to Visit Our Showroom";
             var intro = isSiteVisit
@@ -515,6 +529,12 @@ namespace AwningsAPI.Services.OutlookService
 
             // Generate Google Maps link
             var mapsLink = GenerateGoogleMapsLink(visitAddress);
+            var mapsLinkHtml = hasMappableAddress
+                ? $@"<br><a href=""{mapsLink}"" class=""maps-link"" target=""_blank"">View on Google Maps</a>"
+                : string.Empty;
+            var closing = isSiteVisit
+                ? "We look forward to meeting you at your property."
+                : "We look forward to seeing you!";
 
             return $@"
                 <html>
@@ -548,8 +568,7 @@ namespace AwningsAPI.Services.OutlookService
 
                                 <div class='location-info'>
                                     <strong>Location:</strong><br>
-                                    {visitAddress}<br>
-                                    <a href=""{mapsLink}"" class=""maps-link"" target=""_blank"">View on Google Maps</a>
+                                    {System.Net.WebUtility.HtmlEncode(visitAddress)}{mapsLinkHtml}
                                 </div>
                             </div>
 
@@ -565,7 +584,7 @@ namespace AwningsAPI.Services.OutlookService
                             Phone: {showroomPhone}<br>
                             Email: {showroomEmail}</p>
 
-                            <p>We look forward to seeing you!</p>
+                            <p>{closing}</p>
 
                             <p>Best regards,<br>
                             <strong>{companyName} Team</strong></p>
@@ -577,6 +596,24 @@ namespace AwningsAPI.Services.OutlookService
                 </body>
                 </html>
             ";
+        }
+
+        private const string SiteAddressToBeConfirmed = "Your property (address to be confirmed)";
+
+        /// <summary>The customer's site address (address lines + Eircode) from the customer record, or null.</summary>
+        private async Task<string?> GetCustomerSiteAddressAsync(int customerId)
+        {
+            if (customerId <= 0) return null;
+            var c = await _context.Customers.AsNoTracking()
+                .Where(x => x.CustomerId == customerId)
+                .Select(x => new { x.Address1, x.Address2, x.Address3, x.County, x.Eircode })
+                .FirstOrDefaultAsync();
+            if (c == null) return null;
+            var parts = new[] { c.Address1, c.Address2, c.Address3, c.County, c.Eircode }
+                .Where(p => !string.IsNullOrWhiteSpace(p))
+                .Select(p => p!.Trim());
+            var address = string.Join(", ", parts);
+            return string.IsNullOrWhiteSpace(address) ? null : address;
         }
 
         /// <summary>
