@@ -279,14 +279,19 @@ namespace AwningsAPI.Controllers
         /// <summary>
         /// GET api/SiteVisit/pending-count
         ///
-        /// Count of upcoming showroom/site-visit bookings that haven't been carried out
-        /// yet. Powers the Site Survey menu badge.
+        /// Count of open Site Visit tasks (not yet completed). Powers the Site Survey menu
+        /// badge, so it matches the "Site Surveys" tab: same rows, same role-based
+        /// visibility (non-admins only count tasks assigned to them).
         /// </summary>
         [Authorize]
         [HttpGet("pending-count")]
         public async Task<ActionResult<SiteVisitPendingCountDto>> GetPendingCount()
         {
-            var count = await _siteVisitService.GetUpcomingShowroomInviteCountAsync();
+            var isAdmin = User?.IsInRole("Admin") == true;
+            var currentUserId = GetCurrentUserId();
+            int? assignedToUserId = !isAdmin && currentUserId > 0 ? currentUserId : null;
+
+            var count = await _siteVisitService.GetActiveSiteVisitTaskCountAsync(assignedToUserId);
             return Ok(new SiteVisitPendingCountDto { Count = count });
         }
 

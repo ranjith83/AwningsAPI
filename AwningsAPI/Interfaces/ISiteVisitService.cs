@@ -18,7 +18,7 @@ namespace AwningsAPI.Interfaces
         Task SaveImageUrlsAsync(int siteVisitId, List<string> imageUrls, string currentUser);
         Task<bool> DeleteImagesAsync(int siteVisitId, List<string> imageUrls);
         Task<(IEnumerable<ScheduledShowroomInviteDto> Items, int TotalCount)> GetUpcomingShowroomInvitesAsync(int page, int pageSize);
-        Task<int> GetUpcomingShowroomInviteCountAsync();
+        Task<int> GetActiveSiteVisitTaskCountAsync(int? assignedToUserId);
         Task<bool> CompletePendingShowroomInviteAsync(int workflowId, string currentUser);
         Task<int?> GetLinkedTaskIdAsync(int siteVisitId);
     }

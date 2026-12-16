@@ -425,9 +425,26 @@ namespace AwningsAPI.Services.SiteVisitService
             return (items, totalCount);
         }
 
-        public async Task<int> GetUpcomingShowroomInviteCountAsync()
+        // Statuses shown on the Site Survey page's "Site Surveys" tab (everything but Completed).
+        private static readonly string[] ActiveSiteVisitTaskStatuses =
         {
-            return await UpcomingShowroomInvitesQuery(_context).CountAsync();
+            TaskStatusValue.New, TaskStatusValue.InProgress, TaskStatusValue.MoreInfo, TaskStatusValue.Reopened
+        };
+
+        /// <summary>
+        /// Count of open Site Visit tasks — the same rows the "Site Surveys" tab lists, so the
+        /// menu badge matches it. Pass assignedToUserId for non-admins, who only see their own tasks.
+        /// </summary>
+        public async Task<int> GetActiveSiteVisitTaskCountAsync(int? assignedToUserId)
+        {
+            var query = _context.Tasks.AsNoTracking()
+                .Where(t => t.SourceType == TaskSourceType.SiteVisit.ToString()
+                         && ActiveSiteVisitTaskStatuses.Contains(t.Status));
+
+            if (assignedToUserId.HasValue)
+                query = query.Where(t => t.AssignedToUserId == assignedToUserId.Value);
+
+            return await query.CountAsync();
         }
 
         /// <summary>

@@ -113,7 +113,7 @@ public class SiteVisitControllerTests
     public async Task GetPendingCount_ReturnsCountFromSiteVisitService()
     {
         var (controller, siteVisitService, _) = Build();
-        siteVisitService.Setup(s => s.GetUpcomingShowroomInviteCountAsync()).ReturnsAsync(4);
+        siteVisitService.Setup(s => s.GetActiveSiteVisitTaskCountAsync(null)).ReturnsAsync(4);
 
         var result = await controller.GetPendingCount();
 
