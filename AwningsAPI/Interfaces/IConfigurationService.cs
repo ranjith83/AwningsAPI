@@ -64,6 +64,7 @@ namespace AwningsAPI.Interfaces
         Task<MotorDto> GetMotorByIdAsync(int id);
         Task<MotorDto> CreateMotorAsync(CreateMotorDto createDto, string currentUser);
         Task<MotorDto> UpdateMotorAsync(int id, UpdateMotorDto updateDto, string currentUser);
+        Task<MotorDto> UpdateMotorFlagsAsync(int id, bool isDefault, bool isPriceIgnored);
         Task<bool> DeleteMotorAsync(int id);
 
         // ── Heaters ───────────────────────────────────────────────────────────

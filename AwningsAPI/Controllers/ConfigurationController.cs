@@ -426,6 +426,15 @@ namespace AwiningsIreland_WebAPI.Controllers
             return motor == null ? NotFound(new { message = $"Motor with ID {id} not found" }) : Ok(motor);
         }
 
+        [HttpPut("motors/{id}/flags")]
+        [ProducesResponseType(typeof(MotorDto), 200)]
+        [ProducesResponseType(404)]
+        public async Task<ActionResult<MotorDto>> UpdateMotorFlags(int id, [FromBody] UpdateMotorFlagsDto dto)
+        {
+            var result = await _configurationService.UpdateMotorFlagsAsync(id, dto.IsDefault, dto.IsPriceIgnored);
+            return result == null ? NotFound(new { message = $"Motor with ID {id} not found" }) : Ok(result);
+        }
+
         [HttpDelete("motors/{id}")]
         [ProducesResponseType(204)]
         [ProducesResponseType(404)]

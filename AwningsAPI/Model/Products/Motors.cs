@@ -17,5 +17,11 @@ namespace AwningsAPI.Model.Products
         public int ProductId { get; set; }
 
         public int? ArmTypeId { get; set; }
+
+        /// <summary>true = pre-selected by default in the quote screens (one per arm type)</summary>
+        public bool IsDefault { get; set; }
+
+        /// <summary>true = add the line at €0 (motor included in the awning price)</summary>
+        public bool IsPriceIgnored { get; set; }
     }
 }

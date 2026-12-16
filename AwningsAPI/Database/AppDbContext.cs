@@ -210,6 +210,14 @@ namespace AwningsAPI.Database
             .Property(p => p.Price)
             .HasPrecision(18, 4);
 
+            modelBuilder.Entity<Motors>()
+                .Property(p => p.IsDefault)
+                .HasDefaultValue(false);
+
+            modelBuilder.Entity<Motors>()
+                .Property(p => p.IsPriceIgnored)
+                .HasDefaultValue(false);
+
             modelBuilder.Entity<ValanceStyle>()
             .Property(p => p.Price)
             .HasPrecision(18, 4);

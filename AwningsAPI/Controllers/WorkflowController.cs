@@ -272,7 +272,11 @@ namespace AwningsAPI.Controllers
         public async Task<ActionResult<IEnumerable<MotorDto>>> GeMotorsForProduct(int ProductId, int? armTypeId = null)
         {
             var motors = await _workflowService.GeMotorsForProductAsync(ProductId, armTypeId);
-            return Ok(motors.Select(c => new MotorDto { MotorId = c.MotorId, Description = c.Description, Price = c.Price }).ToList());
+            return Ok(motors.Select(c => new MotorDto
+            {
+                MotorId = c.MotorId, Description = c.Description, Price = c.Price,
+                ArmTypeId = c.ArmTypeId, IsDefault = c.IsDefault, IsPriceIgnored = c.IsPriceIgnored
+            }).ToList());
         }
 
         [HttpGet("GeControlsForProduct")]

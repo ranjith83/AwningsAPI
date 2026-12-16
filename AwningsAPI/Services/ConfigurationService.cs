@@ -58,7 +58,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.SiteVisitValues.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapSiteVisitValueToDto(entity);
         }
 
@@ -80,7 +80,7 @@ namespace AwningsAPI.Services.ConfigurationService
             entity.Value = updateDto.Value.Trim();
             entity.DisplayOrder = updateDto.DisplayOrder;
             entity.IsActive = updateDto.IsActive;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapSiteVisitValueToDto(entity);
         }
 
@@ -89,7 +89,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.SiteVisitValues.FindAsync(id);
             if (entity == null) return false;
             _context.SiteVisitValues.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -182,7 +182,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.Brackets.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             var desc = entity.ArmTypeId.HasValue
                 ? (await _context.armsTypes.FindAsync(entity.ArmTypeId.Value))?.Description
                 : null;
@@ -203,7 +203,7 @@ namespace AwningsAPI.Services.ConfigurationService
             entity.PartNumber = (updateDto.PartNumber ?? string.Empty).Trim();
             entity.Price = updateDto.Price;
             entity.ArmTypeId = updateDto.ArmTypeId;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             var desc = entity.ArmTypeId.HasValue
                 ? (await _context.armsTypes.FindAsync(entity.ArmTypeId.Value))?.Description
                 : null;
@@ -215,7 +215,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.Brackets.FindAsync(id);
             if (entity == null) return false;
             _context.Brackets.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -244,7 +244,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.Suppliers.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapSupplierToDto(entity);
         }
 
@@ -253,7 +253,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.Suppliers.FindAsync(id);
             if (entity == null) return null;
             entity.SupplierName = updateDto.SupplierName.Trim();
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapSupplierToDto(entity);
         }
 
@@ -270,7 +270,7 @@ namespace AwningsAPI.Services.ConfigurationService
                     "Cannot delete this supplier because it has associated products. Delete those first.");
 
             _context.Suppliers.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -314,7 +314,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.ProductTypes.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapProductTypeToDto(entity);
         }
 
@@ -329,7 +329,7 @@ namespace AwningsAPI.Services.ConfigurationService
 
             entity.SupplierId = updateDto.SupplierId;
             entity.Description = updateDto.Description.Trim();
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapProductTypeToDto(entity);
         }
 
@@ -343,7 +343,7 @@ namespace AwningsAPI.Services.ConfigurationService
                     "Cannot delete this product type because it has associated products. Delete those first.");
 
             _context.ProductTypes.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -393,7 +393,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.Products.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapProductToDto(entity);
         }
 
@@ -416,7 +416,7 @@ namespace AwningsAPI.Services.ConfigurationService
             entity.Description = updateDto.Description.Trim();
             entity.ProductTypeId = updateDto.ProductTypeId;
             entity.SupplierId = updateDto.SupplierId;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapProductToDto(entity);
         }
 
@@ -433,7 +433,7 @@ namespace AwningsAPI.Services.ConfigurationService
                     "Cannot delete this product because it is referenced by one or more workflows.");
 
             _context.Products.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -480,7 +480,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.Arms.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapArmToDto(entity);
         }
 
@@ -498,7 +498,7 @@ namespace AwningsAPI.Services.ConfigurationService
             entity.Price = updateDto.Price;
             entity.ArmTypeId = updateDto.ArmTypeId;
             entity.BfId = updateDto.BfId;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapArmToDto(entity);
         }
 
@@ -507,7 +507,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.Arms.FindAsync(id);
             if (entity == null) return false;
             _context.Arms.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -518,17 +518,41 @@ namespace AwningsAPI.Services.ConfigurationService
         public async Task<IEnumerable<MotorDto>> GetAllMotorsAsync()
         {
             var motors = await _context.Motors
-                .OrderBy(m => m.ProductId).ThenBy(m => m.Description)
+                .OrderBy(m => m.ProductId).ThenBy(m => m.Description).ThenBy(m => m.ArmTypeId)
                 .ToListAsync();
-            return motors.Select(MapMotorToDto);
+            return await WithArmTypeDescriptionsAsync(motors);
         }
 
         public async Task<IEnumerable<MotorDto>> GetMotorsByProductIdAsync(int productId)
         {
             var motors = await _context.Motors
-                .Where(m => m.ProductId == productId).OrderBy(m => m.Description)
+                .Where(m => m.ProductId == productId).OrderBy(m => m.Description).ThenBy(m => m.ArmTypeId)
                 .ToListAsync();
-            return motors.Select(MapMotorToDto);
+            return await WithArmTypeDescriptionsAsync(motors);
+        }
+
+        /// <summary>Motors with their arm type name, so rows for different widths can be told apart.</summary>
+        private async Task<IEnumerable<MotorDto>> WithArmTypeDescriptionsAsync(List<Motors> motors)
+        {
+            var armTypeIds = motors.Where(m => m.ArmTypeId.HasValue).Select(m => m.ArmTypeId!.Value).Distinct().ToList();
+            var names = await _context.armsTypes
+                .Where(a => armTypeIds.Contains(a.ArmTypeId))
+                .ToDictionaryAsync(a => a.ArmTypeId, a => a.Description);
+            return motors.Select(m => MapMotorToDto(m,
+                m.ArmTypeId.HasValue && names.TryGetValue(m.ArmTypeId.Value, out var name) ? name : null));
+        }
+
+        public async Task<MotorDto> UpdateMotorFlagsAsync(int id, bool isDefault, bool isPriceIgnored)
+        {
+            var entity = await _context.Motors.FindAsync(id);
+            if (entity == null) return null;
+            entity.IsDefault      = isDefault;
+            entity.IsPriceIgnored = isPriceIgnored;
+            await SaveAndRefreshPricingAsync();
+            var desc = entity.ArmTypeId.HasValue
+                ? (await _context.armsTypes.FindAsync(entity.ArmTypeId.Value))?.Description
+                : null;
+            return MapMotorToDto(entity, desc);
         }
 
         public async Task<MotorDto> GetMotorByIdAsync(int id)
@@ -552,7 +576,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.Motors.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapMotorToDto(entity);
         }
 
@@ -568,7 +592,7 @@ namespace AwningsAPI.Services.ConfigurationService
             entity.ProductId = updateDto.ProductId;
             entity.Description = updateDto.Description.Trim();
             entity.Price = updateDto.Price;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapMotorToDto(entity);
         }
 
@@ -577,7 +601,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.Motors.FindAsync(id);
             if (entity == null) return false;
             _context.Motors.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -627,7 +651,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.Heaters.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapHeaterToDto(entity);
         }
 
@@ -643,7 +667,7 @@ namespace AwningsAPI.Services.ConfigurationService
             entity.Description = updateDto.Description.Trim();
             entity.Price = updateDto.Price;
             entity.PriceNonRALColour = updateDto.PriceNonRALColour;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapHeaterToDto(entity);
         }
 
@@ -667,7 +691,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.Heaters.FindAsync(id);
             if (entity == null) return false;
             _context.Heaters.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -713,7 +737,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.nonStandardRALColours.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapRALColourToDto(entity);
         }
 
@@ -730,7 +754,7 @@ namespace AwningsAPI.Services.ConfigurationService
             entity.ProductId = updateDto.ProductId;
             entity.WidthCm = updateDto.WidthCm;
             entity.Price = updateDto.Price;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapRALColourToDto(entity);
         }
 
@@ -739,7 +763,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.nonStandardRALColours.FindAsync(id);
             if (entity == null) return false;
             _context.nonStandardRALColours.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -787,7 +811,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.Projections.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapProjectionToDto(entity);
         }
 
@@ -805,7 +829,7 @@ namespace AwningsAPI.Services.ConfigurationService
             entity.Projection_cm = updateDto.ProjectionCm;
             entity.Price = updateDto.Price;
             entity.ArmTypeId = updateDto.ArmTypeId;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapProjectionToDto(entity);
         }
 
@@ -814,7 +838,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.Projections.FindAsync(id);
             if (entity == null) return false;
             _context.Projections.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -861,7 +885,7 @@ namespace AwningsAPI.Services.ConfigurationService
                 CreatedBy = currentUser
             };
             _context.radioControlledMotors.Add(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapRadioMotorToDto(entity);
         }
 
@@ -879,7 +903,7 @@ namespace AwningsAPI.Services.ConfigurationService
             entity.Description = updateDto.Description.Trim();
             entity.Width_cm = updateDto.WidthCm;
             entity.Price = updateDto.Price;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return MapRadioMotorToDto(entity);
         }
 
@@ -888,7 +912,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.radioControlledMotors.FindAsync(id);
             if (entity == null) return false;
             _context.radioControlledMotors.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 
@@ -913,11 +937,18 @@ namespace AwningsAPI.Services.ConfigurationService
             if (entity == null) return null;
             entity.IsDefault      = isDefault;
             entity.IsPriceIgnored = isPriceIgnored;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             var desc = entity.ArmTypeId.HasValue
                 ? (await _context.armsTypes.FindAsync(entity.ArmTypeId.Value))?.Description
                 : null;
             return MapBracketToDto(entity, desc);
+        }
+
+        /// <summary>Saves, then clears the quote screens' option/price cache so they see the change.</summary>
+        private async Task SaveAndRefreshPricingAsync()
+        {
+            await _context.SaveChangesAsync();
+            PricingCache.Reset();
         }
 
         private static AwningsAPI.Dto.Product.BracketDto MapBracketToDto(Brackets b, string? armTypeDescription = null) => new()
@@ -974,12 +1005,18 @@ namespace AwningsAPI.Services.ConfigurationService
             CreatedBy = a.CreatedBy
         };
 
-        private static MotorDto MapMotorToDto(Motors m) => new()
+        private static MotorDto MapMotorToDto(Motors m) => MapMotorToDto(m, null);
+
+        private static MotorDto MapMotorToDto(Motors m, string? armTypeDescription) => new()
         {
             MotorId = m.MotorId,
             ProductId = m.ProductId,
             Description = m.Description,
             Price = m.Price,
+            ArmTypeId = m.ArmTypeId,
+            ArmTypeDescription = armTypeDescription,
+            IsDefault = m.IsDefault,
+            IsPriceIgnored = m.IsPriceIgnored,
             DateCreated = m.DateCreated,
             CreatedBy = m.CreatedBy
         };
@@ -1044,7 +1081,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.FrameColours.FindAsync(frameColourId);
             if (entity == null) return null;
             entity.IsNonStandardRAL = dto.IsNonStandardRAL;
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return await FrameColourQuery().FirstOrDefaultAsync(f => f.FrameColourId == frameColourId);
         }
 
@@ -1053,7 +1090,7 @@ namespace AwningsAPI.Services.ConfigurationService
             var entity = await _context.FrameColours.FindAsync(frameColourId);
             if (entity == null) return false;
             _context.FrameColours.Remove(entity);
-            await _context.SaveChangesAsync();
+            await SaveAndRefreshPricingAsync();
             return true;
         }
 

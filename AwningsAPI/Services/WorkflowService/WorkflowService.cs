@@ -20,11 +20,8 @@ namespace AwningsAPI.Services.WorkflowService
         private readonly FollowUpService _followUpService;
         private readonly IMemoryCache _cache;
 
-        private static readonly MemoryCacheEntryOptions _cacheOptions = new MemoryCacheEntryOptions
-        {
-            AbsoluteExpirationRelativeToNow = TimeSpan.FromHours(1),
-            Size = 1
-        };
+        // One hour, cleared whenever the Configuration screen saves a change (see PricingCache).
+        private static MemoryCacheEntryOptions _cacheOptions => PricingCache.EntryOptions();
 
         public WorkflowService(AppDbContext context, FollowUpService followUpService, IMemoryCache cache)
         {
