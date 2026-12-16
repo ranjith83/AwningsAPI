@@ -439,11 +439,17 @@ namespace AwningsAPI.Services.WorkflowService
             return result;
         }
 
+        /// <summary>
+        /// The price-book surcharge for a non-standard RAL colour (e.g. €352). Not multiplied by
+        /// MultiplyBy: that 2.5 is the Corrosion Protection factor, which the screens apply
+        /// themselves (CORROSION_PROTECTION_MULTIPLIER), so applying it here charged the RAL
+        /// line 2.5× and Corrosion Protection 6.25×.
+        /// </summary>
         public async Task<decimal> GeNonStandardRALColourPriceForProductAsync(int productId, int widthcm)
         {
             var key = $"wf:ralprice:{productId}:{widthcm}";
             if (_cache.TryGetValue(key, out decimal cached)) return cached;
-            var result = await _context.nonStandardRALColours.Where(p => p.ProductId == productId && p.WidthCm == widthcm).Select(p => p.Price * p.MultiplyBy).FirstOrDefaultAsync();
+            var result = await _context.nonStandardRALColours.Where(p => p.ProductId == productId && p.WidthCm == widthcm).Select(p => p.Price).FirstOrDefaultAsync();
             _cache.Set(key, result, _cacheOptions);
             return result;
         }
@@ -571,7 +577,7 @@ namespace AwningsAPI.Services.WorkflowService
             }
             var result = await _context.nonStandardRALColours
                 .Where(p => p.ProductId == productId && p.WidthCm == widthCm)
-                .Select(p => p.Price * p.MultiplyBy)
+                .Select(p => p.Price)   // price-book surcharge, same as GeNonStandardRALColourPriceForProductAsync
                 .FirstOrDefaultAsync();
             _cache.Set(key, result, _cacheOptions);
             return result;
