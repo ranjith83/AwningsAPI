@@ -1,4 +1,4 @@
-using AwningsAPI.Controllers;
+﻿using AwningsAPI.Controllers;
 using AwningsAPI.Dto.SiteVisit;
 using AwningsAPI.Dto.Tasks;
 using AwningsAPI.Interfaces;
@@ -120,5 +120,47 @@ public class SiteVisitControllerTests
         var ok = result.Result.Should().BeOfType<OkObjectResult>().Subject;
         ok.Value.Should().BeOfType<SiteVisitPendingCountDto>()
             .Which.Count.Should().Be(4);
+    }
+
+    private static void SetUser(SiteVisitController controller, int userId)
+    {
+        var identity = new System.Security.Claims.ClaimsIdentity(new[]
+        {
+            new System.Security.Claims.Claim(System.Security.Claims.ClaimTypes.NameIdentifier, userId.ToString())
+        }, "test");
+        controller.ControllerContext = new ControllerContext
+        {
+            HttpContext = new Microsoft.AspNetCore.Http.DefaultHttpContext { User = new System.Security.Claims.ClaimsPrincipal(identity) }
+        };
+    }
+
+    [Fact]
+    public async Task GetMySiteVisitsToday_ReturnsTodaysVisitsForCurrentUser()
+    {
+        var (controller, siteVisitService, _) = Build();
+        SetUser(controller, 7);
+        var items = new List<ScheduledShowroomInviteDto>
+        {
+            new() { ShowroomInviteId = 1, WorkflowId = 40, CustomerName = "Alice" },
+            new() { ShowroomInviteId = 2, WorkflowId = 41, CustomerName = "Bob" }
+        };
+        siteVisitService.Setup(s => s.GetTodaysShowroomInvitesForUserAsync(7)).ReturnsAsync(items);
+
+        var result = await controller.GetMySiteVisitsToday();
+
+        var ok = result.Result.Should().BeOfType<OkObjectResult>().Subject;
+        ok.Value.Should().BeEquivalentTo(items);
+    }
+
+    [Fact]
+    public async Task GetMySiteVisitsToday_WithoutUserId_ReturnsEmptyAndSkipsService()
+    {
+        var (controller, siteVisitService, _) = Build();
+
+        var result = await controller.GetMySiteVisitsToday();
+
+        var ok = result.Result.Should().BeOfType<OkObjectResult>().Subject;
+        ok.Value.Should().BeAssignableTo<IEnumerable<ScheduledShowroomInviteDto>>().Which.Should().BeEmpty();
+        siteVisitService.Verify(s => s.GetTodaysShowroomInvitesForUserAsync(It.IsAny<int>()), Times.Never);
     }
 }

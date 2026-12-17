@@ -277,6 +277,23 @@ namespace AwningsAPI.Controllers
         }
 
         /// <summary>
+        /// GET api/SiteVisit/today/mine
+        ///
+        /// Today's site survey bookings assigned to the current user (all of today, even
+        /// ones whose start time has passed). Powers the once-a-day login popup.
+        /// </summary>
+        [Authorize]
+        [HttpGet("today/mine")]
+        public async Task<ActionResult<IEnumerable<ScheduledShowroomInviteDto>>> GetMySiteVisitsToday()
+        {
+            var currentUserId = GetCurrentUserId();
+            if (currentUserId <= 0)
+                return Ok(Array.Empty<ScheduledShowroomInviteDto>());
+
+            return Ok(await _siteVisitService.GetTodaysShowroomInvitesForUserAsync(currentUserId));
+        }
+
+        /// <summary>
         /// GET api/SiteVisit/pending-count
         ///
         /// Count of open Site Visit tasks (not yet completed). Powers the Site Survey menu

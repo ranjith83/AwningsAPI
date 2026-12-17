@@ -425,6 +425,53 @@ namespace AwningsAPI.Services.SiteVisitService
             return (items, totalCount);
         }
 
+        /// <summary>
+        /// Site survey bookings scheduled for today (whole calendar day, including ones whose
+        /// start time has already passed) that are assigned to this user. The assignee is the
+        /// invite's AssignedToUserId, falling back to the open Site Visit task's assignee for
+        /// older invites without one — the same fallback GetUpcomingShowroomInvitesAsync uses.
+        /// Powers the once-a-day "site visits today" popup shown after login.
+        /// </summary>
+        public async Task<IEnumerable<ScheduledShowroomInviteDto>> GetTodaysShowroomInvitesForUserAsync(int userId)
+        {
+            var today = DateTime.Today;
+            var tomorrow = today.AddDays(1);
+
+            var siteVisitSource = TaskSourceType.SiteVisit.ToString();
+            var invites = await _context.ShowroomInvites
+                .AsNoTracking()
+                .Include(s => s.Customer)
+                .Where(s => s.EventDate >= today && s.EventDate < tomorrow
+                         && s.Status == "Scheduled"
+                         && (s.InviteType == null || s.InviteType != ShowroomInviteTypes.Showroom))
+                .Where(s => s.AssignedToUserId == userId
+                         || (s.AssignedToUserId == null && _context.Tasks.Any(t =>
+                                t.WorkflowId == s.WorkflowId
+                                && t.SourceType == siteVisitSource
+                                && t.Status != TaskStatusValue.Completed
+                                && t.AssignedToUserId == userId)))
+                .OrderBy(s => s.EventDate)
+                .ToListAsync();
+
+            return invites.Select(s => new ScheduledShowroomInviteDto
+            {
+                ShowroomInviteId = s.ShowroomInviteId,
+                WorkflowId = s.WorkflowId,
+                CustomerId = s.CustomerId,
+                CustomerName = s.CustomerName,
+                CustomerEmail = s.CustomerEmail,
+                CustomerAddress = s.Customer == null ? null : string.Join(", ", new[] { s.Customer.Address1, s.Customer.Address2, s.Customer.Address3 }
+                                  .Where(a => !string.IsNullOrWhiteSpace(a))),
+                CustomerPhone = s.Customer?.Phone,
+                AssignedToName = s.AssignedToUserName,
+                EventDate = s.EventDate,
+                EndDate = s.EndDate,
+                Notes = s.Description,
+                Status = s.Status,
+                CreatedBy = s.CreatedBy
+            }).ToList();
+        }
+
         // Statuses shown on the Site Survey page's "Site Surveys" tab (everything but Completed).
         private static readonly string[] ActiveSiteVisitTaskStatuses =
         {
