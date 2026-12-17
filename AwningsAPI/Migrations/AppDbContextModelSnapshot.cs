@@ -5501,6 +5501,3520 @@ namespace AwningsAPI.Migrations
                             PartNumber = "75383",
                             Price = 43.90m,
                             ProductId = 15
+                        },
+                        new
+                        {
+                            BracketId = 400,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 142m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 401,
+                            ArmTypeId = 5,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 191m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 402,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 261m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 403,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 390m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 404,
+                            ArmTypeId = 5,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 442m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 405,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 637m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 406,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 462m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 407,
+                            ArmTypeId = 5,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 514m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 408,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 745m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 409,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 190m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 410,
+                            ArmTypeId = 5,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 253m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 411,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 348m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 412,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 282m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 413,
+                            ArmTypeId = 5,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 423m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 414,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 564m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 415,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 177m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 416,
+                            ArmTypeId = 5,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 177m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 417,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 261m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 418,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1532m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 419,
+                            ArmTypeId = 5,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1532m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 420,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1801m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 421,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for arms with bionic tendon",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 117m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 422,
+                            ArmTypeId = 5,
+                            BracketName = "Surcharge for arms with bionic tendon",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 117m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 423,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for arms with bionic tendon",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 172m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 424,
+                            BracketName = "Face fixture bracket 100 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70867",
+                            Price = 70.80m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 425,
+                            BracketName = "Face fixture bracket 45 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71813",
+                            Price = 48.60m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 426,
+                            BracketName = "Stand-off bracket 80-300 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77968",
+                            Price = 220.50m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 427,
+                            BracketName = "Stand-off bracket 80-300 mm for face fixture brackets 45 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77967",
+                            Price = 220.50m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 428,
+                            BracketName = "Top fixture bracket 90 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70868",
+                            Price = 94.90m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 429,
+                            BracketName = "Top fixture bracket 45 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71818",
+                            Price = 62.40m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 430,
+                            BracketName = "Eaves fixture bracket 150mm, complete / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70871",
+                            Price = 140.80m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 431,
+                            BracketName = "Eaves fixture bracket 270 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71659",
+                            Price = 77.00m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 432,
+                            BracketName = "Adjustable eaves fixture bracket / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71198",
+                            Price = 135.90m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 433,
+                            BracketName = "Angle and plate for eaves fixture (machine finish) / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716620",
+                            Price = 125.20m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 434,
+                            BracketName = "Vertical fixture rail incl. fixing material 624291",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "62421",
+                            Price = 174.90m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 435,
+                            BracketName = "Additional eaves fixture plate 60x260x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75383",
+                            Price = 42.60m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 436,
+                            BracketName = "Spreader plate A 430x160x12 mm / 8",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75326",
+                            Price = 124.10m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 437,
+                            BracketName = "Spreader plate B 300x400x12 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75325",
+                            Price = 160.20m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 438,
+                            BracketName = "Spacer block face fixture 100x150x20 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758831",
+                            Price = 8.30m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 439,
+                            BracketName = "Spacer block face fixture 45x150x20 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "718251",
+                            Price = 3.80m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 440,
+                            BracketName = "Spacer block face fixture 100x150x12 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758841",
+                            Price = 7.20m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 441,
+                            BracketName = "Spacer block face fixture 45x150x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71826",
+                            Price = 3.40m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 442,
+                            BracketName = "Spacer block for top fixture 90x140x20 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716311",
+                            Price = 4.20m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 443,
+                            BracketName = "Spacer block for top fixture 45x140x20 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716261",
+                            Price = 3.30m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 444,
+                            BracketName = "Cover plate 230x210x2 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71843",
+                            Price = 16.50m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 445,
+                            BracketName = "Cover plate 210x230x2 mm for face fixture bracket 45 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71844",
+                            Price = 15.30m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            BracketId = 446,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 284m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 447,
+                            ArmTypeId = 15,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 381m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 448,
+                            ArmTypeId = 18,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 522m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 449,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 780m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 450,
+                            ArmTypeId = 15,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 884m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 451,
+                            ArmTypeId = 18,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1274m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 452,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 924m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 453,
+                            ArmTypeId = 15,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1028m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 454,
+                            ArmTypeId = 18,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1490m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 455,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 380m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 456,
+                            ArmTypeId = 15,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 505m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 457,
+                            ArmTypeId = 18,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 695m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 458,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 564m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 459,
+                            ArmTypeId = 15,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 845m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 460,
+                            ArmTypeId = 18,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1127m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 461,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 350m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 462,
+                            ArmTypeId = 15,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 350m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 463,
+                            ArmTypeId = 18,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 520m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 464,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 2080m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 465,
+                            ArmTypeId = 15,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 2080m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 466,
+                            ArmTypeId = 18,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 2629m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 467,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for arms with bionic tendon",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 227m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 468,
+                            ArmTypeId = 15,
+                            BracketName = "Surcharge for arms with bionic tendon",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 227m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 469,
+                            ArmTypeId = 18,
+                            BracketName = "Surcharge for arms with bionic tendon",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 338m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 470,
+                            BracketName = "Surcharge for junction roller",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 303m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 471,
+                            BracketName = "Face fixture bracket 100 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70867",
+                            Price = 70.80m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 472,
+                            BracketName = "Face fixture bracket 45 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71813",
+                            Price = 48.60m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 473,
+                            BracketName = "Stand-off bracket 80-300 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77968",
+                            Price = 220.50m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 474,
+                            BracketName = "Stand-off bracket 80-300 mm for face fixture brackets 45 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77967",
+                            Price = 220.50m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 475,
+                            BracketName = "Top fixture bracket 90 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70868",
+                            Price = 94.90m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 476,
+                            BracketName = "Top fixture bracket 45 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71818",
+                            Price = 62.40m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 477,
+                            BracketName = "Eaves fixture bracket 150mm, complete / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70871",
+                            Price = 140.80m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 478,
+                            BracketName = "Eaves fixture bracket 270 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71659",
+                            Price = 77.00m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 479,
+                            BracketName = "Adjustable eaves fixture bracket / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71198",
+                            Price = 135.90m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 480,
+                            BracketName = "Angle and plate for eaves fixture (machine finish) / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716620",
+                            Price = 125.20m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 481,
+                            BracketName = "Vertical fixture rail incl. fixing material 624291",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "62421",
+                            Price = 174.90m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 482,
+                            BracketName = "Additional eaves fixture plate 60x260x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75383",
+                            Price = 42.60m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 483,
+                            BracketName = "Spreader plate A 430x160x12 mm / 8",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75326",
+                            Price = 124.10m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 484,
+                            BracketName = "Spreader plate B 300x400x12 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75325",
+                            Price = 160.20m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 485,
+                            BracketName = "Spacer block face fixture 100x150x20 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758831",
+                            Price = 8.30m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 486,
+                            BracketName = "Spacer block face fixture 45x150x20 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "718251",
+                            Price = 3.80m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 487,
+                            BracketName = "Spacer block face fixture 100x150x12 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758841",
+                            Price = 7.20m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 488,
+                            BracketName = "Spacer block face fixture 45x150x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71826",
+                            Price = 3.40m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 489,
+                            BracketName = "Spacer block for top fixture 90x140x20 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716311",
+                            Price = 4.20m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 490,
+                            BracketName = "Spacer block for top fixture 45x140x20 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716261",
+                            Price = 3.30m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 491,
+                            BracketName = "Cover plate 230x210x2 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71843",
+                            Price = 16.50m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 492,
+                            BracketName = "Cover plate 210x230x2 mm for face fixture bracket 45 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71844",
+                            Price = 15.30m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            BracketId = 493,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 119m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 494,
+                            ArmTypeId = 4,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 200m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 495,
+                            ArmTypeId = 7,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 260m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 496,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 368m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 497,
+                            ArmTypeId = 4,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 456m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 498,
+                            ArmTypeId = 7,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 640m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 499,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 440m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 500,
+                            ArmTypeId = 4,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 528m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 501,
+                            ArmTypeId = 7,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 748m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 502,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 147m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 503,
+                            ArmTypeId = 4,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 250m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 504,
+                            ArmTypeId = 7,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 323m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 505,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 250m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 506,
+                            ArmTypeId = 4,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 500m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 507,
+                            ArmTypeId = 7,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 625m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 508,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 177m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 509,
+                            ArmTypeId = 4,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 177m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 510,
+                            ArmTypeId = 7,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 261m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 511,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1532m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 512,
+                            ArmTypeId = 4,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1532m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 513,
+                            ArmTypeId = 2,
+                            BracketName = "Pitch adjustment mechanism up to 300 cm projection",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 829m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 514,
+                            ArmTypeId = 4,
+                            BracketName = "Pitch adjustment mechanism up to 300 cm projection",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 829m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 515,
+                            BracketName = "Face fixture bracket 100 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71664",
+                            Price = 59.50m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 516,
+                            BracketName = "Face fixture bracket 60 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71665",
+                            Price = 40.40m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 517,
+                            BracketName = "Stand-off bracket 80-300 mm for one 60 mm face fixture bracket",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77967",
+                            Price = 220.50m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 518,
+                            BracketName = "Stand-off bracket 80-300 mm for two 60 mm face fixture brackets",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77968",
+                            Price = 220.50m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 519,
+                            BracketName = "Top fixture bracket 90 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71666",
+                            Price = 73.40m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 520,
+                            BracketName = "Top fixture bracket 60 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71667",
+                            Price = 51.40m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 521,
+                            BracketName = "Eaves fixture bracket 150mm, complete / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71899",
+                            Price = 124.90m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 522,
+                            BracketName = "Angle and plate for eaves fixture (machine finish) / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716620",
+                            Price = 125.20m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 523,
+                            BracketName = "Vertical fixture rail incl. fixing material 624291",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "62421",
+                            Price = 174.90m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 524,
+                            BracketName = "Additional eaves fixture plate 60x260x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75383",
+                            Price = 42.60m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 525,
+                            BracketName = "Spreader plate A 430x160x12 mm / 8",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75326",
+                            Price = 124.10m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 526,
+                            BracketName = "Spreader plate B 300x400x12 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75325",
+                            Price = 160.20m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 527,
+                            BracketName = "Spacer block face fixture 100x150x20 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758831",
+                            Price = 8.30m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 528,
+                            BracketName = "Spacer block face or top fixture 60x140x20 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716321",
+                            Price = 3.90m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 529,
+                            BracketName = "Spacer block face fixture 100x150x12 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758841",
+                            Price = 7.20m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 530,
+                            BracketName = "Spacer block face or top fixture 60x140x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71642",
+                            Price = 3.90m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 531,
+                            BracketName = "Spacer block for top fixture 90x140x20 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716311",
+                            Price = 4.20m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 532,
+                            BracketName = "Cover plate 230x210x2 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71843",
+                            Price = 16.50m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 533,
+                            BracketName = "Cover plate 210x230x2 mm for face fixture bracket 60 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71844",
+                            Price = 15.30m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 534,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 238m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 535,
+                            ArmTypeId = 14,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 400m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 536,
+                            ArmTypeId = 17,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 519m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 537,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 735m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 538,
+                            ArmTypeId = 14,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 912m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 539,
+                            ArmTypeId = 17,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1279m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 540,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 879m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 541,
+                            ArmTypeId = 14,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1056m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 542,
+                            ArmTypeId = 17,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1496m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 543,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 294m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 544,
+                            ArmTypeId = 14,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 500m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 545,
+                            ArmTypeId = 17,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 646m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 546,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 500m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 547,
+                            ArmTypeId = 14,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1000m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 548,
+                            ArmTypeId = 17,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1249m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 549,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 350m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 550,
+                            ArmTypeId = 14,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 350m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 551,
+                            ArmTypeId = 17,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 520m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 552,
+                            ArmTypeId = 10,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 2080m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 553,
+                            ArmTypeId = 14,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 2080m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 554,
+                            BracketName = "Surcharge for junction roller",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 282m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 555,
+                            BracketName = "Face fixture bracket 100 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71664",
+                            Price = 59.50m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 556,
+                            BracketName = "Face fixture bracket 60 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71665",
+                            Price = 40.40m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 557,
+                            BracketName = "Stand-off bracket 80-300 mm for one 60 mm face fixture bracket",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77967",
+                            Price = 220.50m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 558,
+                            BracketName = "Stand-off bracket 80-300 mm for two 60 mm face fixture brackets",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77968",
+                            Price = 220.50m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 559,
+                            BracketName = "Top fixture bracket 90 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71666",
+                            Price = 73.40m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 560,
+                            BracketName = "Top fixture bracket 60 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71667",
+                            Price = 51.40m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 561,
+                            BracketName = "Eaves fixture bracket 150mm, complete / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71899",
+                            Price = 124.90m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 562,
+                            BracketName = "Angle and plate for eaves fixture (machine finish) / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716620",
+                            Price = 125.20m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 563,
+                            BracketName = "Vertical fixture rail incl. fixing material 624291",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "62421",
+                            Price = 174.90m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 564,
+                            BracketName = "Additional eaves fixture plate 60x260x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75383",
+                            Price = 42.60m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 565,
+                            BracketName = "Spreader plate A 430x160x12 mm / 8",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75326",
+                            Price = 124.10m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 566,
+                            BracketName = "Spreader plate B 300x400x12 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75325",
+                            Price = 160.20m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 567,
+                            BracketName = "Spacer block face fixture 100x150x20 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758831",
+                            Price = 8.30m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 568,
+                            BracketName = "Spacer block face or top fixture 60x140x20 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716321",
+                            Price = 3.90m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 569,
+                            BracketName = "Spacer block face fixture 100x150x12 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758841",
+                            Price = 7.20m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 570,
+                            BracketName = "Spacer block face or top fixture 60x140x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71642",
+                            Price = 3.90m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 571,
+                            BracketName = "Spacer block for top fixture 90x140x20 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716311",
+                            Price = 4.20m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 572,
+                            BracketName = "Cover plate 230x210x2 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71843",
+                            Price = 16.50m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 573,
+                            BracketName = "Cover plate 210x230x2 mm for face fixture bracket 60 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71844",
+                            Price = 15.30m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            BracketId = 574,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 142m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 575,
+                            ArmTypeId = 3,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 191m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 576,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 261m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 577,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 390m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 578,
+                            ArmTypeId = 3,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 442m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 579,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 637m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 580,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 462m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 581,
+                            ArmTypeId = 3,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 514m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 582,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 745m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 583,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 190m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 584,
+                            ArmTypeId = 3,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 253m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 585,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 348m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 586,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 282m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 587,
+                            ArmTypeId = 3,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 423m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 588,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 564m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 589,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 177m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 590,
+                            ArmTypeId = 3,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 177m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 591,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 261m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 592,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1532m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 593,
+                            ArmTypeId = 3,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1532m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 594,
+                            ArmTypeId = 8,
+                            BracketName = "Surcharge for LED Lines in the folding arms - radio-controlled io, dimmable, 12 V",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1801m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 595,
+                            BracketName = "Face fixture bracket 100 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70867",
+                            Price = 70.80m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 596,
+                            BracketName = "Face fixture bracket 45 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71813",
+                            Price = 48.60m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 597,
+                            BracketName = "Stand-off bracket 80-300 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77968",
+                            Price = 220.50m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 598,
+                            BracketName = "Stand-off bracket 80-300 mm for face fixture brackets 45 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77967",
+                            Price = 220.50m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 599,
+                            BracketName = "Top fixture bracket 90 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70868",
+                            Price = 94.90m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 600,
+                            BracketName = "Top fixture bracket 45 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71818",
+                            Price = 62.40m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 601,
+                            BracketName = "Eaves fixture bracket 150mm, complete / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70871",
+                            Price = 140.80m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 602,
+                            BracketName = "Eaves fixture bracket 270 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71659",
+                            Price = 77.00m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 603,
+                            BracketName = "Adjustable eaves fixture bracket / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71198",
+                            Price = 135.90m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 604,
+                            BracketName = "Angle and plate for eaves fixture (machine finish) / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716620",
+                            Price = 125.20m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 605,
+                            BracketName = "Vertical fixture rail incl. fixing material 624291",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "62421",
+                            Price = 174.90m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 606,
+                            BracketName = "Additional eaves fixture plate 60x260x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75383",
+                            Price = 42.60m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 607,
+                            BracketName = "Spreader plate A 430x160x12 mm / 8",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75326",
+                            Price = 124.10m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 608,
+                            BracketName = "Spreader plate B 300x400x12 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75325",
+                            Price = 160.20m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 609,
+                            BracketName = "Spacer block face fixture 100x150x20 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758831",
+                            Price = 8.30m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 610,
+                            BracketName = "Spacer block face fixture 45x150x20 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "718251",
+                            Price = 3.80m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 611,
+                            BracketName = "Spacer block face fixture 100x150x12 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758841",
+                            Price = 7.20m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 612,
+                            BracketName = "Spacer block face fixture 45x150x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71826",
+                            Price = 3.40m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 613,
+                            BracketName = "Spacer block for top fixture 90x140x20 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716311",
+                            Price = 4.20m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 614,
+                            BracketName = "Spacer block for top fixture 45x140x20 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716261",
+                            Price = 3.30m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 615,
+                            BracketName = "Cover plate 230x210x2 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71843",
+                            Price = 16.50m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 616,
+                            BracketName = "Cover plate 210x230x2 mm for face fixture bracket 45 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71844",
+                            Price = 15.30m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            BracketId = 617,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 86m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 618,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 334m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 619,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 406m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 620,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 86m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 621,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 177m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 622,
+                            BracketName = "Face/top fixture bracket 150 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71624",
+                            Price = 42.70m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 623,
+                            BracketName = "Face/top fixture bracket 300 mm left / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70617",
+                            Price = 73.50m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 624,
+                            BracketName = "Face/top fixture bracket 300 mm right / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70600",
+                            Price = 73.50m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 625,
+                            BracketName = "Stand-off bracket 80-300 mm for face fixture bracket 300 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77968",
+                            Price = 220.50m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 626,
+                            BracketName = "Vertical fixture rail incl. fixing material 624291",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "62421",
+                            Price = 174.90m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 627,
+                            BracketName = "Spreader plate A 430x160x12 mm / 8",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75326",
+                            Price = 124.10m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 628,
+                            BracketName = "Spreader plate B 300x400x12 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75325",
+                            Price = 160.20m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 629,
+                            BracketName = "Spacer block face or top fixture 136x150x20 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716331",
+                            Price = 5.50m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 630,
+                            BracketName = "Spacer block face or top fixture 136x150x12 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71644",
+                            Price = 3.60m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 631,
+                            BracketName = "Cover plate 230x210x2 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71843",
+                            Price = 16.50m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            BracketId = 632,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 142m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 633,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 390m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 634,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 462m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 635,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 190m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 636,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 282m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 637,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 177m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 638,
+                            BracketName = "Face fixture bracket 100 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70867",
+                            Price = 70.80m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 639,
+                            BracketName = "Stand-off bracket 80-300 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77968",
+                            Price = 220.50m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 640,
+                            BracketName = "Top fixture bracket 90 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70868",
+                            Price = 94.90m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 641,
+                            BracketName = "Eaves fixture bracket 150mm, complete / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70871",
+                            Price = 140.80m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 642,
+                            BracketName = "Eaves fixture bracket 270 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71659",
+                            Price = 77.00m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 643,
+                            BracketName = "Adjustable eaves fixture bracket / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71198",
+                            Price = 135.90m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 644,
+                            BracketName = "Angle and plate for eaves fixture (machine finish) / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716620",
+                            Price = 125.20m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 645,
+                            BracketName = "Additional eaves fixture plate 60x260x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75383",
+                            Price = 42.60m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 646,
+                            BracketName = "Spreader plate A 430x160x12 mm / 8",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75326",
+                            Price = 124.10m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 647,
+                            BracketName = "Spreader plate B 300x400x12 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75325",
+                            Price = 160.20m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 648,
+                            BracketName = "Spacer block face fixture 100x150x20 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758831",
+                            Price = 8.30m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 649,
+                            BracketName = "Spacer block face fixture 100x150x12 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758841",
+                            Price = 7.20m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 650,
+                            BracketName = "Spacer block for top fixture 90x140x20 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716311",
+                            Price = 4.20m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 651,
+                            BracketName = "Cover plate 230x210x2 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71843",
+                            Price = 16.50m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            BracketId = 652,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 142m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 653,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 390m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 654,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 462m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 655,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 190m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 656,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 282m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 657,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 177m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 658,
+                            BracketName = "Face fixture bracket 100 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70867",
+                            Price = 70.80m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 659,
+                            BracketName = "Stand-off bracket 80-300 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77968",
+                            Price = 220.50m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 660,
+                            BracketName = "Top fixture bracket 90 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70868",
+                            Price = 94.90m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 661,
+                            BracketName = "Eaves fixture bracket 150mm, complete / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70871",
+                            Price = 140.80m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 662,
+                            BracketName = "Eaves fixture bracket 270 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71659",
+                            Price = 77.00m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 663,
+                            BracketName = "Adjustable eaves fixture bracket / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71198",
+                            Price = 135.90m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 664,
+                            BracketName = "Angle and plate for eaves fixture (machine finish) / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716620",
+                            Price = 125.20m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 665,
+                            BracketName = "Additional eaves fixture plate 60x260x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75383",
+                            Price = 42.60m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 666,
+                            BracketName = "Spreader plate A 430x160x12 mm / 8",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75326",
+                            Price = 124.10m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 667,
+                            BracketName = "Spreader plate B 300x400x12 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75325",
+                            Price = 160.20m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 668,
+                            BracketName = "Spacer block face fixture 100x150x20 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758831",
+                            Price = 8.30m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 669,
+                            BracketName = "Spacer block face fixture 100x150x12 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758841",
+                            Price = 7.20m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 670,
+                            BracketName = "Spacer block for top fixture 90x140x20 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716311",
+                            Price = 4.20m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 671,
+                            BracketName = "Cover plate 230x210x2 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71843",
+                            Price = 16.50m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            BracketId = 672,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 142m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 673,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate A",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 390m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 674,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for face fixture incl. spreader plate B",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 462m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 675,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for top fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 190m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 676,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for eaves fixture",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 282m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 677,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for bespoke arms",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 177m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 678,
+                            ArmTypeId = 2,
+                            BracketName = "Surcharge for arms with bionic tendon",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 117m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 679,
+                            BracketName = "Face fixture bracket 100 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70867",
+                            Price = 70.80m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 680,
+                            BracketName = "Stand-off bracket 80-300 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77968",
+                            Price = 220.50m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 681,
+                            BracketName = "Top fixture bracket 90 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70868",
+                            Price = 94.90m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 682,
+                            BracketName = "Eaves fixture bracket 150mm, complete / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "70871",
+                            Price = 140.80m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 683,
+                            BracketName = "Eaves fixture bracket 270 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71659",
+                            Price = 77.00m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 684,
+                            BracketName = "Adjustable eaves fixture bracket / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71198",
+                            Price = 135.90m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 685,
+                            BracketName = "Angle and plate for eaves fixture (machine finish) / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716620",
+                            Price = 125.20m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 686,
+                            BracketName = "Additional eaves fixture plate 60x260x12 mm / 2",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75383",
+                            Price = 42.60m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 687,
+                            BracketName = "Spreader plate A 430x160x12 mm / 8",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75326",
+                            Price = 124.10m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 688,
+                            BracketName = "Spreader plate B 300x400x12 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "75325",
+                            Price = 160.20m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 689,
+                            BracketName = "Spacer block face fixture 100x150x20 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758831",
+                            Price = 8.30m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 690,
+                            BracketName = "Spacer block face fixture 100x150x12 mm / 3",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "758841",
+                            Price = 7.20m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 691,
+                            BracketName = "Spacer block for top fixture 90x140x20 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "716311",
+                            Price = 4.20m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            BracketId = 692,
+                            BracketName = "Cover plate 230x210x2 mm for face fixture bracket 100 mm",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71843",
+                            Price = 16.50m,
+                            ProductId = 24
                         });
                 });
 
@@ -7447,6 +10961,882 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io w/o transmitter",
                             Price = 603m,
                             ProductId = 15
+                        },
+                        new
+                        {
+                            MotorId = 118,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for servo-assisted gear",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 72m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 119,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for servo-assisted gear",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 72m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 120,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 470m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 121,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 470m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 122,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 557m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 123,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 700m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 124,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 700m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 125,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 785m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 126,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 586m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 127,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 586m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 128,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 671m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 129,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io with manual override + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1082m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 130,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io with manual override + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1082m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 131,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io with manual override w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 968m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 132,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io with manual override w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 968m,
+                            ProductId = 16
+                        },
+                        new
+                        {
+                            MotorId = 133,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 557m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            MotorId = 134,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 557m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            MotorId = 135,
+                            ArmTypeId = 18,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 662m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            MotorId = 136,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 785m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            MotorId = 137,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 785m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            MotorId = 138,
+                            ArmTypeId = 18,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 889m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            MotorId = 139,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 671m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            MotorId = 140,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 671m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            MotorId = 141,
+                            ArmTypeId = 18,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 775m,
+                            ProductId = 17
+                        },
+                        new
+                        {
+                            MotorId = 142,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for servo-assisted gear",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 72m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 143,
+                            ArmTypeId = 4,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for servo-assisted gear",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 72m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 144,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 416m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 145,
+                            ArmTypeId = 4,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 416m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 146,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 494m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 147,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 641m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 148,
+                            ArmTypeId = 4,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 641m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 149,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 725m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 150,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 527m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 151,
+                            ArmTypeId = 4,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 527m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 152,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 611m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            MotorId = 153,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 494m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            MotorId = 154,
+                            ArmTypeId = 14,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 494m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            MotorId = 155,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 623m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            MotorId = 156,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 725m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            MotorId = 157,
+                            ArmTypeId = 14,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 725m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            MotorId = 158,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 852m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            MotorId = 159,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 611m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            MotorId = 160,
+                            ArmTypeId = 14,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 611m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            MotorId = 161,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 738m,
+                            ProductId = 19
+                        },
+                        new
+                        {
+                            MotorId = 162,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for servo-assisted gear",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 72m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 163,
+                            ArmTypeId = 3,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for servo-assisted gear",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 72m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 164,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 416m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 165,
+                            ArmTypeId = 3,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 416m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 166,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 494m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 167,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 641m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 168,
+                            ArmTypeId = 3,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 641m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 169,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 725m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 170,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 527m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 171,
+                            ArmTypeId = 3,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 527m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 172,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 611m,
+                            ProductId = 20
+                        },
+                        new
+                        {
+                            MotorId = 173,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for servo-assisted gear",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 72m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            MotorId = 174,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 416m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            MotorId = 175,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge Somfy RTS Motor io incl. 1 channel hand-held transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 793m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            MotorId = 176,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for Somfy RTS Motor io (without transmitter)",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 679m,
+                            ProductId = 21
+                        },
+                        new
+                        {
+                            MotorId = 177,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for servo-assisted gear",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 72m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            MotorId = 178,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 416m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            MotorId = 179,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 641m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            MotorId = 180,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 527m,
+                            ProductId = 22
+                        },
+                        new
+                        {
+                            MotorId = 181,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for servo-assisted gear",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 72m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            MotorId = 182,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 470m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            MotorId = 183,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 700m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            MotorId = 184,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 586m,
+                            ProductId = 23
+                        },
+                        new
+                        {
+                            MotorId = 185,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for servo-assisted gear",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 72m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            MotorId = 186,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for hard-wired motor",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 470m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            MotorId = 187,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 700m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            MotorId = 188,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 586m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            MotorId = 189,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io with manual override + 1 ch. transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 1082m,
+                            ProductId = 24
+                        },
+                        new
+                        {
+                            MotorId = 190,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for radio-contr. motor io with manual override w/o transmitter",
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            Price = 968m,
+                            ProductId = 24
                         });
                 });
 
@@ -8828,6 +13218,796 @@ namespace AwningsAPI.Migrations
                             Price = 369m,
                             ProductId = 15,
                             WidthCm = 400
+                        },
+                        new
+                        {
+                            RALColourId = 135,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 319m,
+                            ProductId = 16,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            RALColourId = 136,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 328m,
+                            ProductId = 16,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            RALColourId = 137,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 341m,
+                            ProductId = 16,
+                            WidthCm = 360
+                        },
+                        new
+                        {
+                            RALColourId = 138,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 360m,
+                            ProductId = 16,
+                            WidthCm = 410
+                        },
+                        new
+                        {
+                            RALColourId = 139,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 368m,
+                            ProductId = 16,
+                            WidthCm = 460
+                        },
+                        new
+                        {
+                            RALColourId = 140,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 408m,
+                            ProductId = 16,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            RALColourId = 141,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 416m,
+                            ProductId = 16,
+                            WidthCm = 560
+                        },
+                        new
+                        {
+                            RALColourId = 142,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 419m,
+                            ProductId = 16,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            RALColourId = 143,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 426m,
+                            ProductId = 16,
+                            WidthCm = 660
+                        },
+                        new
+                        {
+                            RALColourId = 144,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 445m,
+                            ProductId = 16,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            RALColourId = 145,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 632m,
+                            ProductId = 17,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            RALColourId = 146,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 647m,
+                            ProductId = 17,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            RALColourId = 147,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 666m,
+                            ProductId = 17,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            RALColourId = 148,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 709m,
+                            ProductId = 17,
+                            WidthCm = 810
+                        },
+                        new
+                        {
+                            RALColourId = 149,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 722m,
+                            ProductId = 17,
+                            WidthCm = 910
+                        },
+                        new
+                        {
+                            RALColourId = 150,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 803m,
+                            ProductId = 17,
+                            WidthCm = 1010
+                        },
+                        new
+                        {
+                            RALColourId = 151,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 822m,
+                            ProductId = 17,
+                            WidthCm = 1110
+                        },
+                        new
+                        {
+                            RALColourId = 152,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 831m,
+                            ProductId = 17,
+                            WidthCm = 1210
+                        },
+                        new
+                        {
+                            RALColourId = 153,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 839m,
+                            ProductId = 17,
+                            WidthCm = 1310
+                        },
+                        new
+                        {
+                            RALColourId = 154,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 876m,
+                            ProductId = 17,
+                            WidthCm = 1400
+                        },
+                        new
+                        {
+                            RALColourId = 155,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 223m,
+                            ProductId = 18,
+                            WidthCm = 250
+                        },
+                        new
+                        {
+                            RALColourId = 156,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 225m,
+                            ProductId = 18,
+                            WidthCm = 300
+                        },
+                        new
+                        {
+                            RALColourId = 157,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 229m,
+                            ProductId = 18,
+                            WidthCm = 350
+                        },
+                        new
+                        {
+                            RALColourId = 158,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 236m,
+                            ProductId = 18,
+                            WidthCm = 400
+                        },
+                        new
+                        {
+                            RALColourId = 159,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 241m,
+                            ProductId = 18,
+                            WidthCm = 450
+                        },
+                        new
+                        {
+                            RALColourId = 160,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 244m,
+                            ProductId = 18,
+                            WidthCm = 500
+                        },
+                        new
+                        {
+                            RALColourId = 161,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 250m,
+                            ProductId = 18,
+                            WidthCm = 550
+                        },
+                        new
+                        {
+                            RALColourId = 162,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 254m,
+                            ProductId = 18,
+                            WidthCm = 600
+                        },
+                        new
+                        {
+                            RALColourId = 163,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 283m,
+                            ProductId = 18,
+                            WidthCm = 650
+                        },
+                        new
+                        {
+                            RALColourId = 164,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 394m,
+                            ProductId = 18,
+                            WidthCm = 700
+                        },
+                        new
+                        {
+                            RALColourId = 165,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 435m,
+                            ProductId = 19,
+                            WidthCm = 500
+                        },
+                        new
+                        {
+                            RALColourId = 166,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 439m,
+                            ProductId = 19,
+                            WidthCm = 600
+                        },
+                        new
+                        {
+                            RALColourId = 167,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 449m,
+                            ProductId = 19,
+                            WidthCm = 700
+                        },
+                        new
+                        {
+                            RALColourId = 168,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 464m,
+                            ProductId = 19,
+                            WidthCm = 800
+                        },
+                        new
+                        {
+                            RALColourId = 169,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 471m,
+                            ProductId = 19,
+                            WidthCm = 900
+                        },
+                        new
+                        {
+                            RALColourId = 170,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 478m,
+                            ProductId = 19,
+                            WidthCm = 1000
+                        },
+                        new
+                        {
+                            RALColourId = 171,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 490m,
+                            ProductId = 19,
+                            WidthCm = 1100
+                        },
+                        new
+                        {
+                            RALColourId = 172,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 497m,
+                            ProductId = 19,
+                            WidthCm = 1200
+                        },
+                        new
+                        {
+                            RALColourId = 173,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 556m,
+                            ProductId = 19,
+                            WidthCm = 1300
+                        },
+                        new
+                        {
+                            RALColourId = 174,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 779m,
+                            ProductId = 19,
+                            WidthCm = 1390
+                        },
+                        new
+                        {
+                            RALColourId = 175,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 223m,
+                            ProductId = 20,
+                            WidthCm = 250
+                        },
+                        new
+                        {
+                            RALColourId = 176,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 225m,
+                            ProductId = 20,
+                            WidthCm = 300
+                        },
+                        new
+                        {
+                            RALColourId = 177,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 229m,
+                            ProductId = 20,
+                            WidthCm = 350
+                        },
+                        new
+                        {
+                            RALColourId = 178,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 236m,
+                            ProductId = 20,
+                            WidthCm = 400
+                        },
+                        new
+                        {
+                            RALColourId = 179,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 241m,
+                            ProductId = 20,
+                            WidthCm = 450
+                        },
+                        new
+                        {
+                            RALColourId = 180,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 244m,
+                            ProductId = 20,
+                            WidthCm = 500
+                        },
+                        new
+                        {
+                            RALColourId = 181,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 250m,
+                            ProductId = 20,
+                            WidthCm = 550
+                        },
+                        new
+                        {
+                            RALColourId = 182,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 254m,
+                            ProductId = 20,
+                            WidthCm = 600
+                        },
+                        new
+                        {
+                            RALColourId = 183,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 283m,
+                            ProductId = 20,
+                            WidthCm = 650
+                        },
+                        new
+                        {
+                            RALColourId = 184,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 394m,
+                            ProductId = 20,
+                            WidthCm = 700
+                        },
+                        new
+                        {
+                            RALColourId = 185,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 207m,
+                            ProductId = 21,
+                            WidthCm = 250
+                        },
+                        new
+                        {
+                            RALColourId = 186,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 210m,
+                            ProductId = 21,
+                            WidthCm = 300
+                        },
+                        new
+                        {
+                            RALColourId = 187,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 211m,
+                            ProductId = 21,
+                            WidthCm = 350
+                        },
+                        new
+                        {
+                            RALColourId = 188,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 214m,
+                            ProductId = 21,
+                            WidthCm = 400
+                        },
+                        new
+                        {
+                            RALColourId = 189,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 221m,
+                            ProductId = 21,
+                            WidthCm = 450
+                        },
+                        new
+                        {
+                            RALColourId = 190,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 229m,
+                            ProductId = 21,
+                            WidthCm = 500
+                        },
+                        new
+                        {
+                            RALColourId = 191,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 213m,
+                            ProductId = 22,
+                            WidthCm = 150
+                        },
+                        new
+                        {
+                            RALColourId = 192,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 214m,
+                            ProductId = 22,
+                            WidthCm = 175
+                        },
+                        new
+                        {
+                            RALColourId = 193,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 217m,
+                            ProductId = 22,
+                            WidthCm = 200
+                        },
+                        new
+                        {
+                            RALColourId = 194,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 218m,
+                            ProductId = 22,
+                            WidthCm = 225
+                        },
+                        new
+                        {
+                            RALColourId = 195,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 223m,
+                            ProductId = 22,
+                            WidthCm = 250
+                        },
+                        new
+                        {
+                            RALColourId = 196,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 225m,
+                            ProductId = 22,
+                            WidthCm = 300
+                        },
+                        new
+                        {
+                            RALColourId = 197,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 229m,
+                            ProductId = 22,
+                            WidthCm = 350
+                        },
+                        new
+                        {
+                            RALColourId = 198,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 236m,
+                            ProductId = 22,
+                            WidthCm = 400
+                        },
+                        new
+                        {
+                            RALColourId = 199,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 256m,
+                            ProductId = 23,
+                            WidthCm = 150
+                        },
+                        new
+                        {
+                            RALColourId = 200,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 268m,
+                            ProductId = 23,
+                            WidthCm = 175
+                        },
+                        new
+                        {
+                            RALColourId = 201,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 283m,
+                            ProductId = 23,
+                            WidthCm = 200
+                        },
+                        new
+                        {
+                            RALColourId = 202,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 296m,
+                            ProductId = 23,
+                            WidthCm = 225
+                        },
+                        new
+                        {
+                            RALColourId = 203,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 307m,
+                            ProductId = 23,
+                            WidthCm = 250
+                        },
+                        new
+                        {
+                            RALColourId = 204,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 319m,
+                            ProductId = 23,
+                            WidthCm = 300
+                        },
+                        new
+                        {
+                            RALColourId = 205,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 342m,
+                            ProductId = 23,
+                            WidthCm = 350
+                        },
+                        new
+                        {
+                            RALColourId = 206,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 303m,
+                            ProductId = 24,
+                            WidthCm = 160
+                        },
+                        new
+                        {
+                            RALColourId = 207,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 309m,
+                            ProductId = 24,
+                            WidthCm = 185
+                        },
+                        new
+                        {
+                            RALColourId = 208,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 313m,
+                            ProductId = 24,
+                            WidthCm = 210
+                        },
+                        new
+                        {
+                            RALColourId = 209,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 315m,
+                            ProductId = 24,
+                            WidthCm = 235
+                        },
+                        new
+                        {
+                            RALColourId = 210,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 319m,
+                            ProductId = 24,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            RALColourId = 211,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 328m,
+                            ProductId = 24,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            RALColourId = 212,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 341m,
+                            ProductId = 24,
+                            WidthCm = 360
+                        },
+                        new
+                        {
+                            RALColourId = 213,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            MultiplyBy = 2.5m,
+                            Price = 360m,
+                            ProductId = 24,
+                            WidthCm = 410
                         });
                 });
 
@@ -15155,6 +20335,3581 @@ namespace AwningsAPI.Migrations
                             ProductId = 15,
                             Projection_cm = 200,
                             Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 572,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2045m,
+                            ProductId = 16,
+                            Projection_cm = 150,
+                            Width_cm = 260
+                        },
+                        new
+                        {
+                            ProjectionId = 573,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2186m,
+                            ProductId = 16,
+                            Projection_cm = 150,
+                            Width_cm = 310
+                        },
+                        new
+                        {
+                            ProjectionId = 574,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2349m,
+                            ProductId = 16,
+                            Projection_cm = 150,
+                            Width_cm = 360
+                        },
+                        new
+                        {
+                            ProjectionId = 575,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2504m,
+                            ProductId = 16,
+                            Projection_cm = 150,
+                            Width_cm = 410
+                        },
+                        new
+                        {
+                            ProjectionId = 576,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2664m,
+                            ProductId = 16,
+                            Projection_cm = 150,
+                            Width_cm = 460
+                        },
+                        new
+                        {
+                            ProjectionId = 577,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2812m,
+                            ProductId = 16,
+                            Projection_cm = 150,
+                            Width_cm = 510
+                        },
+                        new
+                        {
+                            ProjectionId = 578,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2977m,
+                            ProductId = 16,
+                            Projection_cm = 150,
+                            Width_cm = 560
+                        },
+                        new
+                        {
+                            ProjectionId = 579,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3158m,
+                            ProductId = 16,
+                            Projection_cm = 150,
+                            Width_cm = 610
+                        },
+                        new
+                        {
+                            ProjectionId = 580,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3377m,
+                            ProductId = 16,
+                            Projection_cm = 150,
+                            Width_cm = 660
+                        },
+                        new
+                        {
+                            ProjectionId = 581,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3881m,
+                            ProductId = 16,
+                            Projection_cm = 150,
+                            Width_cm = 710
+                        },
+                        new
+                        {
+                            ProjectionId = 582,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2172m,
+                            ProductId = 16,
+                            Projection_cm = 200,
+                            Width_cm = 260
+                        },
+                        new
+                        {
+                            ProjectionId = 583,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2334m,
+                            ProductId = 16,
+                            Projection_cm = 200,
+                            Width_cm = 310
+                        },
+                        new
+                        {
+                            ProjectionId = 584,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2504m,
+                            ProductId = 16,
+                            Projection_cm = 200,
+                            Width_cm = 360
+                        },
+                        new
+                        {
+                            ProjectionId = 585,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2677m,
+                            ProductId = 16,
+                            Projection_cm = 200,
+                            Width_cm = 410
+                        },
+                        new
+                        {
+                            ProjectionId = 586,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2825m,
+                            ProductId = 16,
+                            Projection_cm = 200,
+                            Width_cm = 460
+                        },
+                        new
+                        {
+                            ProjectionId = 587,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3006m,
+                            ProductId = 16,
+                            Projection_cm = 200,
+                            Width_cm = 510
+                        },
+                        new
+                        {
+                            ProjectionId = 588,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3186m,
+                            ProductId = 16,
+                            Projection_cm = 200,
+                            Width_cm = 560
+                        },
+                        new
+                        {
+                            ProjectionId = 589,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3368m,
+                            ProductId = 16,
+                            Projection_cm = 200,
+                            Width_cm = 610
+                        },
+                        new
+                        {
+                            ProjectionId = 590,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3599m,
+                            ProductId = 16,
+                            Projection_cm = 200,
+                            Width_cm = 660
+                        },
+                        new
+                        {
+                            ProjectionId = 591,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4106m,
+                            ProductId = 16,
+                            Projection_cm = 200,
+                            Width_cm = 710
+                        },
+                        new
+                        {
+                            ProjectionId = 592,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2475m,
+                            ProductId = 16,
+                            Projection_cm = 250,
+                            Width_cm = 310
+                        },
+                        new
+                        {
+                            ProjectionId = 593,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2633m,
+                            ProductId = 16,
+                            Projection_cm = 250,
+                            Width_cm = 360
+                        },
+                        new
+                        {
+                            ProjectionId = 594,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2818m,
+                            ProductId = 16,
+                            Projection_cm = 250,
+                            Width_cm = 410
+                        },
+                        new
+                        {
+                            ProjectionId = 595,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3006m,
+                            ProductId = 16,
+                            Projection_cm = 250,
+                            Width_cm = 460
+                        },
+                        new
+                        {
+                            ProjectionId = 596,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3197m,
+                            ProductId = 16,
+                            Projection_cm = 250,
+                            Width_cm = 510
+                        },
+                        new
+                        {
+                            ProjectionId = 597,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3384m,
+                            ProductId = 16,
+                            Projection_cm = 250,
+                            Width_cm = 560
+                        },
+                        new
+                        {
+                            ProjectionId = 598,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3620m,
+                            ProductId = 16,
+                            Projection_cm = 250,
+                            Width_cm = 610
+                        },
+                        new
+                        {
+                            ProjectionId = 599,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3803m,
+                            ProductId = 16,
+                            Projection_cm = 250,
+                            Width_cm = 660
+                        },
+                        new
+                        {
+                            ProjectionId = 600,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4322m,
+                            ProductId = 16,
+                            Projection_cm = 250,
+                            Width_cm = 710
+                        },
+                        new
+                        {
+                            ProjectionId = 601,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2817m,
+                            ProductId = 16,
+                            Projection_cm = 300,
+                            Width_cm = 360
+                        },
+                        new
+                        {
+                            ProjectionId = 602,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2986m,
+                            ProductId = 16,
+                            Projection_cm = 300,
+                            Width_cm = 410
+                        },
+                        new
+                        {
+                            ProjectionId = 603,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3175m,
+                            ProductId = 16,
+                            Projection_cm = 300,
+                            Width_cm = 460
+                        },
+                        new
+                        {
+                            ProjectionId = 604,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3375m,
+                            ProductId = 16,
+                            Projection_cm = 300,
+                            Width_cm = 510
+                        },
+                        new
+                        {
+                            ProjectionId = 605,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3618m,
+                            ProductId = 16,
+                            Projection_cm = 300,
+                            Width_cm = 560
+                        },
+                        new
+                        {
+                            ProjectionId = 606,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3825m,
+                            ProductId = 16,
+                            Projection_cm = 300,
+                            Width_cm = 610
+                        },
+                        new
+                        {
+                            ProjectionId = 607,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4030m,
+                            ProductId = 16,
+                            Projection_cm = 300,
+                            Width_cm = 660
+                        },
+                        new
+                        {
+                            ProjectionId = 608,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4556m,
+                            ProductId = 16,
+                            Projection_cm = 300,
+                            Width_cm = 710
+                        },
+                        new
+                        {
+                            ProjectionId = 609,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3189m,
+                            ProductId = 16,
+                            Projection_cm = 350,
+                            Width_cm = 410
+                        },
+                        new
+                        {
+                            ProjectionId = 610,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3399m,
+                            ProductId = 16,
+                            Projection_cm = 350,
+                            Width_cm = 460
+                        },
+                        new
+                        {
+                            ProjectionId = 611,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3605m,
+                            ProductId = 16,
+                            Projection_cm = 350,
+                            Width_cm = 510
+                        },
+                        new
+                        {
+                            ProjectionId = 612,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3863m,
+                            ProductId = 16,
+                            Projection_cm = 350,
+                            Width_cm = 560
+                        },
+                        new
+                        {
+                            ProjectionId = 613,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4085m,
+                            ProductId = 16,
+                            Projection_cm = 350,
+                            Width_cm = 610
+                        },
+                        new
+                        {
+                            ProjectionId = 614,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4294m,
+                            ProductId = 16,
+                            Projection_cm = 350,
+                            Width_cm = 660
+                        },
+                        new
+                        {
+                            ProjectionId = 615,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4830m,
+                            ProductId = 16,
+                            Projection_cm = 350,
+                            Width_cm = 710
+                        },
+                        new
+                        {
+                            ProjectionId = 616,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3882m,
+                            ProductId = 16,
+                            Projection_cm = 400,
+                            Width_cm = 460
+                        },
+                        new
+                        {
+                            ProjectionId = 617,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4091m,
+                            ProductId = 16,
+                            Projection_cm = 400,
+                            Width_cm = 510
+                        },
+                        new
+                        {
+                            ProjectionId = 618,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4275m,
+                            ProductId = 16,
+                            Projection_cm = 400,
+                            Width_cm = 560
+                        },
+                        new
+                        {
+                            ProjectionId = 619,
+                            ArmTypeId = 5,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4468m,
+                            ProductId = 16,
+                            Projection_cm = 400,
+                            Width_cm = 610
+                        },
+                        new
+                        {
+                            ProjectionId = 620,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5135m,
+                            ProductId = 16,
+                            Projection_cm = 400,
+                            Width_cm = 710
+                        },
+                        new
+                        {
+                            ProjectionId = 621,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4076m,
+                            ProductId = 17,
+                            Projection_cm = 150,
+                            Width_cm = 510
+                        },
+                        new
+                        {
+                            ProjectionId = 622,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4364m,
+                            ProductId = 17,
+                            Projection_cm = 150,
+                            Width_cm = 610
+                        },
+                        new
+                        {
+                            ProjectionId = 623,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4690m,
+                            ProductId = 17,
+                            Projection_cm = 150,
+                            Width_cm = 710
+                        },
+                        new
+                        {
+                            ProjectionId = 624,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5001m,
+                            ProductId = 17,
+                            Projection_cm = 150,
+                            Width_cm = 810
+                        },
+                        new
+                        {
+                            ProjectionId = 625,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5314m,
+                            ProductId = 17,
+                            Projection_cm = 150,
+                            Width_cm = 910
+                        },
+                        new
+                        {
+                            ProjectionId = 626,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5613m,
+                            ProductId = 17,
+                            Projection_cm = 150,
+                            Width_cm = 1010
+                        },
+                        new
+                        {
+                            ProjectionId = 627,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5945m,
+                            ProductId = 17,
+                            Projection_cm = 150,
+                            Width_cm = 1110
+                        },
+                        new
+                        {
+                            ProjectionId = 628,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6302m,
+                            ProductId = 17,
+                            Projection_cm = 150,
+                            Width_cm = 1210
+                        },
+                        new
+                        {
+                            ProjectionId = 629,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6744m,
+                            ProductId = 17,
+                            Projection_cm = 150,
+                            Width_cm = 1310
+                        },
+                        new
+                        {
+                            ProjectionId = 630,
+                            ArmTypeId = 18,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 7750m,
+                            ProductId = 17,
+                            Projection_cm = 150,
+                            Width_cm = 1400
+                        },
+                        new
+                        {
+                            ProjectionId = 631,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4337m,
+                            ProductId = 17,
+                            Projection_cm = 200,
+                            Width_cm = 510
+                        },
+                        new
+                        {
+                            ProjectionId = 632,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4654m,
+                            ProductId = 17,
+                            Projection_cm = 200,
+                            Width_cm = 610
+                        },
+                        new
+                        {
+                            ProjectionId = 633,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5001m,
+                            ProductId = 17,
+                            Projection_cm = 200,
+                            Width_cm = 710
+                        },
+                        new
+                        {
+                            ProjectionId = 634,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5344m,
+                            ProductId = 17,
+                            Projection_cm = 200,
+                            Width_cm = 810
+                        },
+                        new
+                        {
+                            ProjectionId = 635,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5634m,
+                            ProductId = 17,
+                            Projection_cm = 200,
+                            Width_cm = 910
+                        },
+                        new
+                        {
+                            ProjectionId = 636,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6001m,
+                            ProductId = 17,
+                            Projection_cm = 200,
+                            Width_cm = 1010
+                        },
+                        new
+                        {
+                            ProjectionId = 637,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6359m,
+                            ProductId = 17,
+                            Projection_cm = 200,
+                            Width_cm = 1110
+                        },
+                        new
+                        {
+                            ProjectionId = 638,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6721m,
+                            ProductId = 17,
+                            Projection_cm = 200,
+                            Width_cm = 1210
+                        },
+                        new
+                        {
+                            ProjectionId = 639,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 7182m,
+                            ProductId = 17,
+                            Projection_cm = 200,
+                            Width_cm = 1310
+                        },
+                        new
+                        {
+                            ProjectionId = 640,
+                            ArmTypeId = 18,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 8203m,
+                            ProductId = 17,
+                            Projection_cm = 200,
+                            Width_cm = 1400
+                        },
+                        new
+                        {
+                            ProjectionId = 641,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4933m,
+                            ProductId = 17,
+                            Projection_cm = 250,
+                            Width_cm = 610
+                        },
+                        new
+                        {
+                            ProjectionId = 642,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5255m,
+                            ProductId = 17,
+                            Projection_cm = 250,
+                            Width_cm = 710
+                        },
+                        new
+                        {
+                            ProjectionId = 643,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5625m,
+                            ProductId = 17,
+                            Projection_cm = 250,
+                            Width_cm = 810
+                        },
+                        new
+                        {
+                            ProjectionId = 644,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6001m,
+                            ProductId = 17,
+                            Projection_cm = 250,
+                            Width_cm = 910
+                        },
+                        new
+                        {
+                            ProjectionId = 645,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6383m,
+                            ProductId = 17,
+                            Projection_cm = 250,
+                            Width_cm = 1010
+                        },
+                        new
+                        {
+                            ProjectionId = 646,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6761m,
+                            ProductId = 17,
+                            Projection_cm = 250,
+                            Width_cm = 1110
+                        },
+                        new
+                        {
+                            ProjectionId = 647,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 7239m,
+                            ProductId = 17,
+                            Projection_cm = 250,
+                            Width_cm = 1210
+                        },
+                        new
+                        {
+                            ProjectionId = 648,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 7599m,
+                            ProductId = 17,
+                            Projection_cm = 250,
+                            Width_cm = 1310
+                        },
+                        new
+                        {
+                            ProjectionId = 649,
+                            ArmTypeId = 18,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 8635m,
+                            ProductId = 17,
+                            Projection_cm = 250,
+                            Width_cm = 1400
+                        },
+                        new
+                        {
+                            ProjectionId = 650,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5623m,
+                            ProductId = 17,
+                            Projection_cm = 300,
+                            Width_cm = 710
+                        },
+                        new
+                        {
+                            ProjectionId = 651,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5960m,
+                            ProductId = 17,
+                            Projection_cm = 300,
+                            Width_cm = 810
+                        },
+                        new
+                        {
+                            ProjectionId = 652,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6339m,
+                            ProductId = 17,
+                            Projection_cm = 300,
+                            Width_cm = 910
+                        },
+                        new
+                        {
+                            ProjectionId = 653,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6738m,
+                            ProductId = 17,
+                            Projection_cm = 300,
+                            Width_cm = 1010
+                        },
+                        new
+                        {
+                            ProjectionId = 654,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 7229m,
+                            ProductId = 17,
+                            Projection_cm = 300,
+                            Width_cm = 1110
+                        },
+                        new
+                        {
+                            ProjectionId = 655,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 7639m,
+                            ProductId = 17,
+                            Projection_cm = 300,
+                            Width_cm = 1210
+                        },
+                        new
+                        {
+                            ProjectionId = 656,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 8051m,
+                            ProductId = 17,
+                            Projection_cm = 300,
+                            Width_cm = 1310
+                        },
+                        new
+                        {
+                            ProjectionId = 657,
+                            ArmTypeId = 18,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 9102m,
+                            ProductId = 17,
+                            Projection_cm = 300,
+                            Width_cm = 1400
+                        },
+                        new
+                        {
+                            ProjectionId = 658,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6366m,
+                            ProductId = 17,
+                            Projection_cm = 350,
+                            Width_cm = 810
+                        },
+                        new
+                        {
+                            ProjectionId = 659,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6790m,
+                            ProductId = 17,
+                            Projection_cm = 350,
+                            Width_cm = 910
+                        },
+                        new
+                        {
+                            ProjectionId = 660,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 7193m,
+                            ProductId = 17,
+                            Projection_cm = 350,
+                            Width_cm = 1010
+                        },
+                        new
+                        {
+                            ProjectionId = 661,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 7715m,
+                            ProductId = 17,
+                            Projection_cm = 350,
+                            Width_cm = 1110
+                        },
+                        new
+                        {
+                            ProjectionId = 662,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 8151m,
+                            ProductId = 17,
+                            Projection_cm = 350,
+                            Width_cm = 1210
+                        },
+                        new
+                        {
+                            ProjectionId = 663,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 8577m,
+                            ProductId = 17,
+                            Projection_cm = 350,
+                            Width_cm = 1310
+                        },
+                        new
+                        {
+                            ProjectionId = 664,
+                            ArmTypeId = 18,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 9651m,
+                            ProductId = 17,
+                            Projection_cm = 350,
+                            Width_cm = 1400
+                        },
+                        new
+                        {
+                            ProjectionId = 665,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 7752m,
+                            ProductId = 17,
+                            Projection_cm = 400,
+                            Width_cm = 910
+                        },
+                        new
+                        {
+                            ProjectionId = 666,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 8171m,
+                            ProductId = 17,
+                            Projection_cm = 400,
+                            Width_cm = 1010
+                        },
+                        new
+                        {
+                            ProjectionId = 667,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 8535m,
+                            ProductId = 17,
+                            Projection_cm = 400,
+                            Width_cm = 1110
+                        },
+                        new
+                        {
+                            ProjectionId = 668,
+                            ArmTypeId = 15,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 8928m,
+                            ProductId = 17,
+                            Projection_cm = 400,
+                            Width_cm = 1210
+                        },
+                        new
+                        {
+                            ProjectionId = 669,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1383m,
+                            ProductId = 18,
+                            Projection_cm = 150,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 670,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1422m,
+                            ProductId = 18,
+                            Projection_cm = 150,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 671,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1557m,
+                            ProductId = 18,
+                            Projection_cm = 150,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 672,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1691m,
+                            ProductId = 18,
+                            Projection_cm = 150,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 673,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1755m,
+                            ProductId = 18,
+                            Projection_cm = 150,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 674,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1835m,
+                            ProductId = 18,
+                            Projection_cm = 150,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 675,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1901m,
+                            ProductId = 18,
+                            Projection_cm = 150,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 676,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1991m,
+                            ProductId = 18,
+                            Projection_cm = 150,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 677,
+                            ArmTypeId = 4,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2082m,
+                            ProductId = 18,
+                            Projection_cm = 150,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 678,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2457m,
+                            ProductId = 18,
+                            Projection_cm = 150,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 679,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1444m,
+                            ProductId = 18,
+                            Projection_cm = 200,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 680,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1516m,
+                            ProductId = 18,
+                            Projection_cm = 200,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 681,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1634m,
+                            ProductId = 18,
+                            Projection_cm = 200,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 682,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1764m,
+                            ProductId = 18,
+                            Projection_cm = 200,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 683,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1835m,
+                            ProductId = 18,
+                            Projection_cm = 200,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 684,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1948m,
+                            ProductId = 18,
+                            Projection_cm = 200,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 685,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2021m,
+                            ProductId = 18,
+                            Projection_cm = 200,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 686,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2113m,
+                            ProductId = 18,
+                            Projection_cm = 200,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 687,
+                            ArmTypeId = 4,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2219m,
+                            ProductId = 18,
+                            Projection_cm = 200,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 688,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2621m,
+                            ProductId = 18,
+                            Projection_cm = 200,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 689,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1694m,
+                            ProductId = 18,
+                            Projection_cm = 250,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 690,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1737m,
+                            ProductId = 18,
+                            Projection_cm = 250,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 691,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1951m,
+                            ProductId = 18,
+                            Projection_cm = 250,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 692,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2005m,
+                            ProductId = 18,
+                            Projection_cm = 250,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 693,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2070m,
+                            ProductId = 18,
+                            Projection_cm = 250,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 694,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2118m,
+                            ProductId = 18,
+                            Projection_cm = 250,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 695,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2244m,
+                            ProductId = 18,
+                            Projection_cm = 250,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 696,
+                            ArmTypeId = 4,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2372m,
+                            ProductId = 18,
+                            Projection_cm = 250,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 697,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2815m,
+                            ProductId = 18,
+                            Projection_cm = 250,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 698,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1905m,
+                            ProductId = 18,
+                            Projection_cm = 300,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 699,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2041m,
+                            ProductId = 18,
+                            Projection_cm = 300,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 700,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2100m,
+                            ProductId = 18,
+                            Projection_cm = 300,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 701,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2186m,
+                            ProductId = 18,
+                            Projection_cm = 300,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 702,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2227m,
+                            ProductId = 18,
+                            Projection_cm = 300,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 703,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2359m,
+                            ProductId = 18,
+                            Projection_cm = 300,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 704,
+                            ArmTypeId = 4,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2514m,
+                            ProductId = 18,
+                            Projection_cm = 300,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 705,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2978m,
+                            ProductId = 18,
+                            Projection_cm = 300,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 706,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2106m,
+                            ProductId = 18,
+                            Projection_cm = 350,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 707,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2151m,
+                            ProductId = 18,
+                            Projection_cm = 350,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 708,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2293m,
+                            ProductId = 18,
+                            Projection_cm = 350,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 709,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2344m,
+                            ProductId = 18,
+                            Projection_cm = 350,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 710,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2474m,
+                            ProductId = 18,
+                            Projection_cm = 350,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 711,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2968m,
+                            ProductId = 18,
+                            Projection_cm = 350,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 712,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3134m,
+                            ProductId = 18,
+                            Projection_cm = 350,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 713,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2559m,
+                            ProductId = 18,
+                            Projection_cm = 400,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 714,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2649m,
+                            ProductId = 18,
+                            Projection_cm = 400,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 715,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2713m,
+                            ProductId = 18,
+                            Projection_cm = 400,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 716,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2845m,
+                            ProductId = 18,
+                            Projection_cm = 400,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 717,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3498m,
+                            ProductId = 18,
+                            Projection_cm = 400,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 718,
+                            ArmTypeId = 7,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3678m,
+                            ProductId = 18,
+                            Projection_cm = 400,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 719,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2753m,
+                            ProductId = 19,
+                            Projection_cm = 150,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 720,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2836m,
+                            ProductId = 19,
+                            Projection_cm = 150,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 721,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3100m,
+                            ProductId = 19,
+                            Projection_cm = 150,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 722,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3367m,
+                            ProductId = 19,
+                            Projection_cm = 150,
+                            Width_cm = 800
+                        },
+                        new
+                        {
+                            ProjectionId = 723,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3502m,
+                            ProductId = 19,
+                            Projection_cm = 150,
+                            Width_cm = 900
+                        },
+                        new
+                        {
+                            ProjectionId = 724,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3661m,
+                            ProductId = 19,
+                            Projection_cm = 150,
+                            Width_cm = 1000
+                        },
+                        new
+                        {
+                            ProjectionId = 725,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3794m,
+                            ProductId = 19,
+                            Projection_cm = 150,
+                            Width_cm = 1100
+                        },
+                        new
+                        {
+                            ProjectionId = 726,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3970m,
+                            ProductId = 19,
+                            Projection_cm = 150,
+                            Width_cm = 1200
+                        },
+                        new
+                        {
+                            ProjectionId = 727,
+                            ArmTypeId = 14,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4157m,
+                            ProductId = 19,
+                            Projection_cm = 150,
+                            Width_cm = 1300
+                        },
+                        new
+                        {
+                            ProjectionId = 728,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4903m,
+                            ProductId = 19,
+                            Projection_cm = 150,
+                            Width_cm = 1390
+                        },
+                        new
+                        {
+                            ProjectionId = 729,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2876m,
+                            ProductId = 19,
+                            Projection_cm = 200,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 730,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3026m,
+                            ProductId = 19,
+                            Projection_cm = 200,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 731,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3257m,
+                            ProductId = 19,
+                            Projection_cm = 200,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 732,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3523m,
+                            ProductId = 19,
+                            Projection_cm = 200,
+                            Width_cm = 800
+                        },
+                        new
+                        {
+                            ProjectionId = 733,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3661m,
+                            ProductId = 19,
+                            Projection_cm = 200,
+                            Width_cm = 900
+                        },
+                        new
+                        {
+                            ProjectionId = 734,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3885m,
+                            ProductId = 19,
+                            Projection_cm = 200,
+                            Width_cm = 1000
+                        },
+                        new
+                        {
+                            ProjectionId = 735,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4030m,
+                            ProductId = 19,
+                            Projection_cm = 200,
+                            Width_cm = 1100
+                        },
+                        new
+                        {
+                            ProjectionId = 736,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4218m,
+                            ProductId = 19,
+                            Projection_cm = 200,
+                            Width_cm = 1200
+                        },
+                        new
+                        {
+                            ProjectionId = 737,
+                            ArmTypeId = 14,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4422m,
+                            ProductId = 19,
+                            Projection_cm = 200,
+                            Width_cm = 1300
+                        },
+                        new
+                        {
+                            ProjectionId = 738,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5226m,
+                            ProductId = 19,
+                            Projection_cm = 200,
+                            Width_cm = 1390
+                        },
+                        new
+                        {
+                            ProjectionId = 739,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3374m,
+                            ProductId = 19,
+                            Projection_cm = 250,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 740,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3463m,
+                            ProductId = 19,
+                            Projection_cm = 250,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 741,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3895m,
+                            ProductId = 19,
+                            Projection_cm = 250,
+                            Width_cm = 800
+                        },
+                        new
+                        {
+                            ProjectionId = 742,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3999m,
+                            ProductId = 19,
+                            Projection_cm = 250,
+                            Width_cm = 900
+                        },
+                        new
+                        {
+                            ProjectionId = 743,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4132m,
+                            ProductId = 19,
+                            Projection_cm = 250,
+                            Width_cm = 1000
+                        },
+                        new
+                        {
+                            ProjectionId = 744,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4226m,
+                            ProductId = 19,
+                            Projection_cm = 250,
+                            Width_cm = 1100
+                        },
+                        new
+                        {
+                            ProjectionId = 745,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4479m,
+                            ProductId = 19,
+                            Projection_cm = 250,
+                            Width_cm = 1200
+                        },
+                        new
+                        {
+                            ProjectionId = 746,
+                            ArmTypeId = 14,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4741m,
+                            ProductId = 19,
+                            Projection_cm = 250,
+                            Width_cm = 1300
+                        },
+                        new
+                        {
+                            ProjectionId = 747,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5621m,
+                            ProductId = 19,
+                            Projection_cm = 250,
+                            Width_cm = 1390
+                        },
+                        new
+                        {
+                            ProjectionId = 748,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3798m,
+                            ProductId = 19,
+                            Projection_cm = 300,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 749,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4076m,
+                            ProductId = 19,
+                            Projection_cm = 300,
+                            Width_cm = 800
+                        },
+                        new
+                        {
+                            ProjectionId = 750,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4185m,
+                            ProductId = 19,
+                            Projection_cm = 300,
+                            Width_cm = 900
+                        },
+                        new
+                        {
+                            ProjectionId = 751,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4358m,
+                            ProductId = 19,
+                            Projection_cm = 300,
+                            Width_cm = 1000
+                        },
+                        new
+                        {
+                            ProjectionId = 752,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4442m,
+                            ProductId = 19,
+                            Projection_cm = 300,
+                            Width_cm = 1100
+                        },
+                        new
+                        {
+                            ProjectionId = 753,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4712m,
+                            ProductId = 19,
+                            Projection_cm = 300,
+                            Width_cm = 1200
+                        },
+                        new
+                        {
+                            ProjectionId = 754,
+                            ArmTypeId = 14,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5018m,
+                            ProductId = 19,
+                            Projection_cm = 300,
+                            Width_cm = 1300
+                        },
+                        new
+                        {
+                            ProjectionId = 755,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5951m,
+                            ProductId = 19,
+                            Projection_cm = 300,
+                            Width_cm = 1390
+                        },
+                        new
+                        {
+                            ProjectionId = 756,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4200m,
+                            ProductId = 19,
+                            Projection_cm = 350,
+                            Width_cm = 800
+                        },
+                        new
+                        {
+                            ProjectionId = 757,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4296m,
+                            ProductId = 19,
+                            Projection_cm = 350,
+                            Width_cm = 900
+                        },
+                        new
+                        {
+                            ProjectionId = 758,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4577m,
+                            ProductId = 19,
+                            Projection_cm = 350,
+                            Width_cm = 1000
+                        },
+                        new
+                        {
+                            ProjectionId = 759,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4675m,
+                            ProductId = 19,
+                            Projection_cm = 350,
+                            Width_cm = 1100
+                        },
+                        new
+                        {
+                            ProjectionId = 760,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4942m,
+                            ProductId = 19,
+                            Projection_cm = 350,
+                            Width_cm = 1200
+                        },
+                        new
+                        {
+                            ProjectionId = 761,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5927m,
+                            ProductId = 19,
+                            Projection_cm = 350,
+                            Width_cm = 1300
+                        },
+                        new
+                        {
+                            ProjectionId = 762,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6257m,
+                            ProductId = 19,
+                            Projection_cm = 350,
+                            Width_cm = 1390
+                        },
+                        new
+                        {
+                            ProjectionId = 763,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5106m,
+                            ProductId = 19,
+                            Projection_cm = 400,
+                            Width_cm = 900
+                        },
+                        new
+                        {
+                            ProjectionId = 764,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5293m,
+                            ProductId = 19,
+                            Projection_cm = 400,
+                            Width_cm = 1000
+                        },
+                        new
+                        {
+                            ProjectionId = 765,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5416m,
+                            ProductId = 19,
+                            Projection_cm = 400,
+                            Width_cm = 1100
+                        },
+                        new
+                        {
+                            ProjectionId = 766,
+                            ArmTypeId = 10,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5678m,
+                            ProductId = 19,
+                            Projection_cm = 400,
+                            Width_cm = 1200
+                        },
+                        new
+                        {
+                            ProjectionId = 767,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 6987m,
+                            ProductId = 19,
+                            Projection_cm = 400,
+                            Width_cm = 1300
+                        },
+                        new
+                        {
+                            ProjectionId = 768,
+                            ArmTypeId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 7343m,
+                            ProductId = 19,
+                            Projection_cm = 400,
+                            Width_cm = 1390
+                        },
+                        new
+                        {
+                            ProjectionId = 769,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1768m,
+                            ProductId = 20,
+                            Projection_cm = 150,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 770,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1813m,
+                            ProductId = 20,
+                            Projection_cm = 150,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 771,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1987m,
+                            ProductId = 20,
+                            Projection_cm = 150,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 772,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2160m,
+                            ProductId = 20,
+                            Projection_cm = 150,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 773,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2244m,
+                            ProductId = 20,
+                            Projection_cm = 150,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 774,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2347m,
+                            ProductId = 20,
+                            Projection_cm = 150,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 775,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2428m,
+                            ProductId = 20,
+                            Projection_cm = 150,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 776,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2545m,
+                            ProductId = 20,
+                            Projection_cm = 150,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 777,
+                            ArmTypeId = 3,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2662m,
+                            ProductId = 20,
+                            Projection_cm = 150,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 778,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3141m,
+                            ProductId = 20,
+                            Projection_cm = 150,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 779,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1844m,
+                            ProductId = 20,
+                            Projection_cm = 200,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 780,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1940m,
+                            ProductId = 20,
+                            Projection_cm = 200,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 781,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2088m,
+                            ProductId = 20,
+                            Projection_cm = 200,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 782,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2254m,
+                            ProductId = 20,
+                            Projection_cm = 200,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 783,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2347m,
+                            ProductId = 20,
+                            Projection_cm = 200,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 784,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2492m,
+                            ProductId = 20,
+                            Projection_cm = 200,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 785,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2582m,
+                            ProductId = 20,
+                            Projection_cm = 200,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 786,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2701m,
+                            ProductId = 20,
+                            Projection_cm = 200,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 787,
+                            ArmTypeId = 3,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2831m,
+                            ProductId = 20,
+                            Projection_cm = 200,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 788,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3348m,
+                            ProductId = 20,
+                            Projection_cm = 200,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 789,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2162m,
+                            ProductId = 20,
+                            Projection_cm = 250,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 790,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2216m,
+                            ProductId = 20,
+                            Projection_cm = 250,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 791,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2496m,
+                            ProductId = 20,
+                            Projection_cm = 250,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 792,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2559m,
+                            ProductId = 20,
+                            Projection_cm = 250,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 793,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2645m,
+                            ProductId = 20,
+                            Projection_cm = 250,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 794,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2708m,
+                            ProductId = 20,
+                            Projection_cm = 250,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 795,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2869m,
+                            ProductId = 20,
+                            Projection_cm = 250,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 796,
+                            ArmTypeId = 3,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3037m,
+                            ProductId = 20,
+                            Projection_cm = 250,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 797,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3598m,
+                            ProductId = 20,
+                            Projection_cm = 250,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 798,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2431m,
+                            ProductId = 20,
+                            Projection_cm = 300,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 799,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2606m,
+                            ProductId = 20,
+                            Projection_cm = 300,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 800,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2680m,
+                            ProductId = 20,
+                            Projection_cm = 300,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 801,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2789m,
+                            ProductId = 20,
+                            Projection_cm = 300,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 802,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2848m,
+                            ProductId = 20,
+                            Projection_cm = 300,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 803,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3014m,
+                            ProductId = 20,
+                            Projection_cm = 300,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 804,
+                            ArmTypeId = 3,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3210m,
+                            ProductId = 20,
+                            Projection_cm = 300,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 805,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3808m,
+                            ProductId = 20,
+                            Projection_cm = 300,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 806,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2693m,
+                            ProductId = 20,
+                            Projection_cm = 350,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 807,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2752m,
+                            ProductId = 20,
+                            Projection_cm = 350,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 808,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2930m,
+                            ProductId = 20,
+                            Projection_cm = 350,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 809,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2991m,
+                            ProductId = 20,
+                            Projection_cm = 350,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 810,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3165m,
+                            ProductId = 20,
+                            Projection_cm = 350,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 811,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3795m,
+                            ProductId = 20,
+                            Projection_cm = 350,
+                            Width_cm = 650
+                        },
+                        new
+                        {
+                            ProjectionId = 812,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4002m,
+                            ProductId = 20,
+                            Projection_cm = 350,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 813,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3265m,
+                            ProductId = 20,
+                            Projection_cm = 400,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 814,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3390m,
+                            ProductId = 20,
+                            Projection_cm = 400,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 815,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3466m,
+                            ProductId = 20,
+                            Projection_cm = 400,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 816,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3636m,
+                            ProductId = 20,
+                            Projection_cm = 400,
+                            Width_cm = 600
+                        },
+                        new
+                        {
+                            ProjectionId = 817,
+                            ArmTypeId = 8,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4697m,
+                            ProductId = 20,
+                            Projection_cm = 400,
+                            Width_cm = 700
+                        },
+                        new
+                        {
+                            ProjectionId = 818,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2082m,
+                            ProductId = 21,
+                            Projection_cm = 150,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 819,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2253m,
+                            ProductId = 21,
+                            Projection_cm = 150,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 820,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2478m,
+                            ProductId = 21,
+                            Projection_cm = 150,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 821,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2659m,
+                            ProductId = 21,
+                            Projection_cm = 150,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 822,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2841m,
+                            ProductId = 21,
+                            Projection_cm = 150,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 823,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3030m,
+                            ProductId = 21,
+                            Projection_cm = 150,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 824,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2156m,
+                            ProductId = 21,
+                            Projection_cm = 200,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 825,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2382m,
+                            ProductId = 21,
+                            Projection_cm = 200,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 826,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2582m,
+                            ProductId = 21,
+                            Projection_cm = 200,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 827,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2786m,
+                            ProductId = 21,
+                            Projection_cm = 200,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 828,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2960m,
+                            ProductId = 21,
+                            Projection_cm = 200,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 829,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3156m,
+                            ProductId = 21,
+                            Projection_cm = 200,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 830,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2446m,
+                            ProductId = 21,
+                            Projection_cm = 250,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 831,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2749m,
+                            ProductId = 21,
+                            Projection_cm = 250,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 832,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2933m,
+                            ProductId = 21,
+                            Projection_cm = 250,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 833,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3112m,
+                            ProductId = 21,
+                            Projection_cm = 250,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 834,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3301m,
+                            ProductId = 21,
+                            Projection_cm = 250,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 835,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2836m,
+                            ProductId = 21,
+                            Projection_cm = 300,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 836,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3051m,
+                            ProductId = 21,
+                            Projection_cm = 300,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 837,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3226m,
+                            ProductId = 21,
+                            Projection_cm = 300,
+                            Width_cm = 450
+                        },
+                        new
+                        {
+                            ProjectionId = 838,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3427m,
+                            ProductId = 21,
+                            Projection_cm = 300,
+                            Width_cm = 500
+                        },
+                        new
+                        {
+                            ProjectionId = 839,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1885m,
+                            ProductId = 22,
+                            Projection_cm = 150,
+                            Width_cm = 150
+                        },
+                        new
+                        {
+                            ProjectionId = 840,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 1952m,
+                            ProductId = 22,
+                            Projection_cm = 150,
+                            Width_cm = 175
+                        },
+                        new
+                        {
+                            ProjectionId = 841,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2123m,
+                            ProductId = 22,
+                            Projection_cm = 200,
+                            Width_cm = 175
+                        },
+                        new
+                        {
+                            ProjectionId = 842,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2191m,
+                            ProductId = 22,
+                            Projection_cm = 200,
+                            Width_cm = 200
+                        },
+                        new
+                        {
+                            ProjectionId = 843,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2259m,
+                            ProductId = 22,
+                            Projection_cm = 200,
+                            Width_cm = 225
+                        },
+                        new
+                        {
+                            ProjectionId = 844,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2359m,
+                            ProductId = 22,
+                            Projection_cm = 250,
+                            Width_cm = 200
+                        },
+                        new
+                        {
+                            ProjectionId = 845,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2407m,
+                            ProductId = 22,
+                            Projection_cm = 250,
+                            Width_cm = 225
+                        },
+                        new
+                        {
+                            ProjectionId = 846,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2466m,
+                            ProductId = 22,
+                            Projection_cm = 250,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 847,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2517m,
+                            ProductId = 22,
+                            Projection_cm = 300,
+                            Width_cm = 200
+                        },
+                        new
+                        {
+                            ProjectionId = 848,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2554m,
+                            ProductId = 22,
+                            Projection_cm = 300,
+                            Width_cm = 225
+                        },
+                        new
+                        {
+                            ProjectionId = 849,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2591m,
+                            ProductId = 22,
+                            Projection_cm = 300,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 850,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2726m,
+                            ProductId = 22,
+                            Projection_cm = 300,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 851,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2678m,
+                            ProductId = 22,
+                            Projection_cm = 350,
+                            Width_cm = 225
+                        },
+                        new
+                        {
+                            ProjectionId = 852,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2750m,
+                            ProductId = 22,
+                            Projection_cm = 350,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 853,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2895m,
+                            ProductId = 22,
+                            Projection_cm = 350,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 854,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3037m,
+                            ProductId = 22,
+                            Projection_cm = 350,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 855,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2903m,
+                            ProductId = 22,
+                            Projection_cm = 400,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 856,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3053m,
+                            ProductId = 22,
+                            Projection_cm = 400,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 857,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3206m,
+                            ProductId = 22,
+                            Projection_cm = 400,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 858,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3369m,
+                            ProductId = 22,
+                            Projection_cm = 400,
+                            Width_cm = 400
+                        },
+                        new
+                        {
+                            ProjectionId = 859,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2441m,
+                            ProductId = 23,
+                            Projection_cm = 150,
+                            Width_cm = 150
+                        },
+                        new
+                        {
+                            ProjectionId = 860,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2454m,
+                            ProductId = 23,
+                            Projection_cm = 150,
+                            Width_cm = 175
+                        },
+                        new
+                        {
+                            ProjectionId = 861,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2504m,
+                            ProductId = 23,
+                            Projection_cm = 200,
+                            Width_cm = 150
+                        },
+                        new
+                        {
+                            ProjectionId = 862,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2531m,
+                            ProductId = 23,
+                            Projection_cm = 200,
+                            Width_cm = 175
+                        },
+                        new
+                        {
+                            ProjectionId = 863,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2545m,
+                            ProductId = 23,
+                            Projection_cm = 200,
+                            Width_cm = 200
+                        },
+                        new
+                        {
+                            ProjectionId = 864,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2594m,
+                            ProductId = 23,
+                            Projection_cm = 200,
+                            Width_cm = 225
+                        },
+                        new
+                        {
+                            ProjectionId = 865,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2611m,
+                            ProductId = 23,
+                            Projection_cm = 250,
+                            Width_cm = 175
+                        },
+                        new
+                        {
+                            ProjectionId = 866,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2650m,
+                            ProductId = 23,
+                            Projection_cm = 250,
+                            Width_cm = 200
+                        },
+                        new
+                        {
+                            ProjectionId = 867,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2691m,
+                            ProductId = 23,
+                            Projection_cm = 250,
+                            Width_cm = 225
+                        },
+                        new
+                        {
+                            ProjectionId = 868,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2812m,
+                            ProductId = 23,
+                            Projection_cm = 250,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 869,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2729m,
+                            ProductId = 23,
+                            Projection_cm = 300,
+                            Width_cm = 200
+                        },
+                        new
+                        {
+                            ProjectionId = 870,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2770m,
+                            ProductId = 23,
+                            Projection_cm = 300,
+                            Width_cm = 225
+                        },
+                        new
+                        {
+                            ProjectionId = 871,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2916m,
+                            ProductId = 23,
+                            Projection_cm = 300,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 872,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3015m,
+                            ProductId = 23,
+                            Projection_cm = 300,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 873,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3010m,
+                            ProductId = 23,
+                            Projection_cm = 350,
+                            Width_cm = 250
+                        },
+                        new
+                        {
+                            ProjectionId = 874,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3119m,
+                            ProductId = 23,
+                            Projection_cm = 350,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 875,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3229m,
+                            ProductId = 23,
+                            Projection_cm = 350,
+                            Width_cm = 350
+                        },
+                        new
+                        {
+                            ProjectionId = 876,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2481m,
+                            ProductId = 24,
+                            Projection_cm = 150,
+                            Width_cm = 160
+                        },
+                        new
+                        {
+                            ProjectionId = 877,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2486m,
+                            ProductId = 24,
+                            Projection_cm = 150,
+                            Width_cm = 185
+                        },
+                        new
+                        {
+                            ProjectionId = 878,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2559m,
+                            ProductId = 24,
+                            Projection_cm = 200,
+                            Width_cm = 160
+                        },
+                        new
+                        {
+                            ProjectionId = 879,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2569m,
+                            ProductId = 24,
+                            Projection_cm = 200,
+                            Width_cm = 185
+                        },
+                        new
+                        {
+                            ProjectionId = 880,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2589m,
+                            ProductId = 24,
+                            Projection_cm = 200,
+                            Width_cm = 210
+                        },
+                        new
+                        {
+                            ProjectionId = 881,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2675m,
+                            ProductId = 24,
+                            Projection_cm = 250,
+                            Width_cm = 185
+                        },
+                        new
+                        {
+                            ProjectionId = 882,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2693m,
+                            ProductId = 24,
+                            Projection_cm = 250,
+                            Width_cm = 210
+                        },
+                        new
+                        {
+                            ProjectionId = 883,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2715m,
+                            ProductId = 24,
+                            Projection_cm = 250,
+                            Width_cm = 235
+                        },
+                        new
+                        {
+                            ProjectionId = 884,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2829m,
+                            ProductId = 24,
+                            Projection_cm = 250,
+                            Width_cm = 260
+                        },
+                        new
+                        {
+                            ProjectionId = 885,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2769m,
+                            ProductId = 24,
+                            Projection_cm = 300,
+                            Width_cm = 210
+                        },
+                        new
+                        {
+                            ProjectionId = 886,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2789m,
+                            ProductId = 24,
+                            Projection_cm = 300,
+                            Width_cm = 235
+                        },
+                        new
+                        {
+                            ProjectionId = 887,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2923m,
+                            ProductId = 24,
+                            Projection_cm = 300,
+                            Width_cm = 260
+                        },
+                        new
+                        {
+                            ProjectionId = 888,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3043m,
+                            ProductId = 24,
+                            Projection_cm = 300,
+                            Width_cm = 310
+                        },
+                        new
+                        {
+                            ProjectionId = 889,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2868m,
+                            ProductId = 24,
+                            Projection_cm = 350,
+                            Width_cm = 235
+                        },
+                        new
+                        {
+                            ProjectionId = 890,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3015m,
+                            ProductId = 24,
+                            Projection_cm = 350,
+                            Width_cm = 260
+                        },
+                        new
+                        {
+                            ProjectionId = 891,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3139m,
+                            ProductId = 24,
+                            Projection_cm = 350,
+                            Width_cm = 310
+                        },
+                        new
+                        {
+                            ProjectionId = 892,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3261m,
+                            ProductId = 24,
+                            Projection_cm = 350,
+                            Width_cm = 360
+                        },
+                        new
+                        {
+                            ProjectionId = 893,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3118m,
+                            ProductId = 24,
+                            Projection_cm = 400,
+                            Width_cm = 260
+                        },
+                        new
+                        {
+                            ProjectionId = 894,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3239m,
+                            ProductId = 24,
+                            Projection_cm = 400,
+                            Width_cm = 310
+                        },
+                        new
+                        {
+                            ProjectionId = 895,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3366m,
+                            ProductId = 24,
+                            Projection_cm = 400,
+                            Width_cm = 360
+                        },
+                        new
+                        {
+                            ProjectionId = 896,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 3643m,
+                            ProductId = 24,
+                            Projection_cm = 400,
+                            Width_cm = 410
                         });
                 });
 
@@ -16483,6 +25238,1246 @@ namespace AwningsAPI.Migrations
                             Price = 2779m,
                             ProductId = 11,
                             WidthCm = 1390
+                        },
+                        new
+                        {
+                            ShadePlusId = 115,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 682m,
+                            ProductId = 16,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            ShadePlusId = 116,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 746m,
+                            ProductId = 16,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            ShadePlusId = 117,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 808m,
+                            ProductId = 16,
+                            WidthCm = 360
+                        },
+                        new
+                        {
+                            ShadePlusId = 118,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 871m,
+                            ProductId = 16,
+                            WidthCm = 410
+                        },
+                        new
+                        {
+                            ShadePlusId = 119,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 926m,
+                            ProductId = 16,
+                            WidthCm = 460
+                        },
+                        new
+                        {
+                            ShadePlusId = 120,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 990m,
+                            ProductId = 16,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            ShadePlusId = 121,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1054m,
+                            ProductId = 16,
+                            WidthCm = 560
+                        },
+                        new
+                        {
+                            ShadePlusId = 122,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1115m,
+                            ProductId = 16,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            ShadePlusId = 123,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1176m,
+                            ProductId = 16,
+                            WidthCm = 660
+                        },
+                        new
+                        {
+                            ShadePlusId = 124,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1237m,
+                            ProductId = 16,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            ShadePlusId = 125,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 1466m,
+                            ProductId = 16,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            ShadePlusId = 126,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 1510m,
+                            ProductId = 16,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            ShadePlusId = 127,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 1537m,
+                            ProductId = 16,
+                            WidthCm = 360
+                        },
+                        new
+                        {
+                            ShadePlusId = 128,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 1567m,
+                            ProductId = 16,
+                            WidthCm = 410
+                        },
+                        new
+                        {
+                            ShadePlusId = 129,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 1598m,
+                            ProductId = 16,
+                            WidthCm = 460
+                        },
+                        new
+                        {
+                            ShadePlusId = 130,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 1623m,
+                            ProductId = 16,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            ShadePlusId = 131,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 1661m,
+                            ProductId = 16,
+                            WidthCm = 560
+                        },
+                        new
+                        {
+                            ShadePlusId = 132,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 1684m,
+                            ProductId = 16,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            ShadePlusId = 133,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 1720m,
+                            ProductId = 16,
+                            WidthCm = 660
+                        },
+                        new
+                        {
+                            ShadePlusId = 134,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 1809m,
+                            ProductId = 16,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            ShadePlusId = 135,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 1594m,
+                            ProductId = 16,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            ShadePlusId = 136,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 1638m,
+                            ProductId = 16,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            ShadePlusId = 137,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 1665m,
+                            ProductId = 16,
+                            WidthCm = 360
+                        },
+                        new
+                        {
+                            ShadePlusId = 138,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 1698m,
+                            ProductId = 16,
+                            WidthCm = 410
+                        },
+                        new
+                        {
+                            ShadePlusId = 139,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 1728m,
+                            ProductId = 16,
+                            WidthCm = 460
+                        },
+                        new
+                        {
+                            ShadePlusId = 140,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 1752m,
+                            ProductId = 16,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            ShadePlusId = 141,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 1787m,
+                            ProductId = 16,
+                            WidthCm = 560
+                        },
+                        new
+                        {
+                            ShadePlusId = 142,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 1815m,
+                            ProductId = 16,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            ShadePlusId = 143,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 1851m,
+                            ProductId = 16,
+                            WidthCm = 660
+                        },
+                        new
+                        {
+                            ShadePlusId = 144,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 1938m,
+                            ProductId = 16,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            ShadePlusId = 145,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 209m,
+                            ProductId = 16,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            ShadePlusId = 146,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 230m,
+                            ProductId = 16,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            ShadePlusId = 147,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 260m,
+                            ProductId = 16,
+                            WidthCm = 360
+                        },
+                        new
+                        {
+                            ShadePlusId = 148,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 285m,
+                            ProductId = 16,
+                            WidthCm = 410
+                        },
+                        new
+                        {
+                            ShadePlusId = 149,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 313m,
+                            ProductId = 16,
+                            WidthCm = 460
+                        },
+                        new
+                        {
+                            ShadePlusId = 150,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 338m,
+                            ProductId = 16,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            ShadePlusId = 151,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 371m,
+                            ProductId = 16,
+                            WidthCm = 560
+                        },
+                        new
+                        {
+                            ShadePlusId = 152,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 392m,
+                            ProductId = 16,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            ShadePlusId = 153,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 416m,
+                            ProductId = 16,
+                            WidthCm = 660
+                        },
+                        new
+                        {
+                            ShadePlusId = 154,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 438m,
+                            ProductId = 16,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            ShadePlusId = 155,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1357m,
+                            ProductId = 17,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            ShadePlusId = 156,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1480m,
+                            ProductId = 17,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            ShadePlusId = 157,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1602m,
+                            ProductId = 17,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            ShadePlusId = 158,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1731m,
+                            ProductId = 17,
+                            WidthCm = 810
+                        },
+                        new
+                        {
+                            ShadePlusId = 159,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1843m,
+                            ProductId = 17,
+                            WidthCm = 910
+                        },
+                        new
+                        {
+                            ShadePlusId = 160,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1969m,
+                            ProductId = 17,
+                            WidthCm = 1010
+                        },
+                        new
+                        {
+                            ShadePlusId = 161,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 2095m,
+                            ProductId = 17,
+                            WidthCm = 1110
+                        },
+                        new
+                        {
+                            ShadePlusId = 162,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 2216m,
+                            ProductId = 17,
+                            WidthCm = 1210
+                        },
+                        new
+                        {
+                            ShadePlusId = 163,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 2345m,
+                            ProductId = 17,
+                            WidthCm = 1310
+                        },
+                        new
+                        {
+                            ShadePlusId = 164,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 2461m,
+                            ProductId = 17,
+                            WidthCm = 1400
+                        },
+                        new
+                        {
+                            ShadePlusId = 165,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 2687m,
+                            ProductId = 17,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            ShadePlusId = 166,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 2772m,
+                            ProductId = 17,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            ShadePlusId = 167,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 2829m,
+                            ProductId = 17,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            ShadePlusId = 168,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 2891m,
+                            ProductId = 17,
+                            WidthCm = 810
+                        },
+                        new
+                        {
+                            ShadePlusId = 169,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 2956m,
+                            ProductId = 17,
+                            WidthCm = 910
+                        },
+                        new
+                        {
+                            ShadePlusId = 170,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 3000m,
+                            ProductId = 17,
+                            WidthCm = 1010
+                        },
+                        new
+                        {
+                            ShadePlusId = 171,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 3075m,
+                            ProductId = 17,
+                            WidthCm = 1110
+                        },
+                        new
+                        {
+                            ShadePlusId = 172,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 3130m,
+                            ProductId = 17,
+                            WidthCm = 1210
+                        },
+                        new
+                        {
+                            ShadePlusId = 173,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 3194m,
+                            ProductId = 17,
+                            WidthCm = 1310
+                        },
+                        new
+                        {
+                            ShadePlusId = 174,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with hard-wired motor",
+                            Price = 3271m,
+                            ProductId = 17,
+                            WidthCm = 1400
+                        },
+                        new
+                        {
+                            ShadePlusId = 175,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 2946m,
+                            ProductId = 17,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            ShadePlusId = 176,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 3030m,
+                            ProductId = 17,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            ShadePlusId = 177,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 3085m,
+                            ProductId = 17,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            ShadePlusId = 178,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 3150m,
+                            ProductId = 17,
+                            WidthCm = 810
+                        },
+                        new
+                        {
+                            ShadePlusId = 179,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 3214m,
+                            ProductId = 17,
+                            WidthCm = 910
+                        },
+                        new
+                        {
+                            ShadePlusId = 180,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 3259m,
+                            ProductId = 17,
+                            WidthCm = 1010
+                        },
+                        new
+                        {
+                            ShadePlusId = 181,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 3332m,
+                            ProductId = 17,
+                            WidthCm = 1110
+                        },
+                        new
+                        {
+                            ShadePlusId = 182,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 3388m,
+                            ProductId = 17,
+                            WidthCm = 1210
+                        },
+                        new
+                        {
+                            ShadePlusId = 183,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 3452m,
+                            ProductId = 17,
+                            WidthCm = 1310
+                        },
+                        new
+                        {
+                            ShadePlusId = 184,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
+                            Price = 3526m,
+                            ProductId = 17,
+                            WidthCm = 1400
+                        },
+                        new
+                        {
+                            ShadePlusId = 185,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 400m,
+                            ProductId = 17,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            ShadePlusId = 186,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 453m,
+                            ProductId = 17,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            ShadePlusId = 187,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 505m,
+                            ProductId = 17,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            ShadePlusId = 188,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 561m,
+                            ProductId = 17,
+                            WidthCm = 810
+                        },
+                        new
+                        {
+                            ShadePlusId = 189,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 614m,
+                            ProductId = 17,
+                            WidthCm = 910
+                        },
+                        new
+                        {
+                            ShadePlusId = 190,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 667m,
+                            ProductId = 17,
+                            WidthCm = 1010
+                        },
+                        new
+                        {
+                            ShadePlusId = 191,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 723m,
+                            ProductId = 17,
+                            WidthCm = 1110
+                        },
+                        new
+                        {
+                            ShadePlusId = 192,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 778m,
+                            ProductId = 17,
+                            WidthCm = 1210
+                        },
+                        new
+                        {
+                            ShadePlusId = 193,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 821m,
+                            ProductId = 17,
+                            WidthCm = 1310
+                        },
+                        new
+                        {
+                            ShadePlusId = 194,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 869m,
+                            ProductId = 17,
+                            WidthCm = 1400
+                        },
+                        new
+                        {
+                            ShadePlusId = 195,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 584m,
+                            ProductId = 18,
+                            WidthCm = 250
+                        },
+                        new
+                        {
+                            ShadePlusId = 196,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 664m,
+                            ProductId = 18,
+                            WidthCm = 300
+                        },
+                        new
+                        {
+                            ShadePlusId = 197,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 743m,
+                            ProductId = 18,
+                            WidthCm = 350
+                        },
+                        new
+                        {
+                            ShadePlusId = 198,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 816m,
+                            ProductId = 18,
+                            WidthCm = 400
+                        },
+                        new
+                        {
+                            ShadePlusId = 199,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 895m,
+                            ProductId = 18,
+                            WidthCm = 450
+                        },
+                        new
+                        {
+                            ShadePlusId = 200,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 975m,
+                            ProductId = 18,
+                            WidthCm = 500
+                        },
+                        new
+                        {
+                            ShadePlusId = 201,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1046m,
+                            ProductId = 18,
+                            WidthCm = 550
+                        },
+                        new
+                        {
+                            ShadePlusId = 202,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1123m,
+                            ProductId = 18,
+                            WidthCm = 600
+                        },
+                        new
+                        {
+                            ShadePlusId = 203,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1201m,
+                            ProductId = 18,
+                            WidthCm = 650
+                        },
+                        new
+                        {
+                            ShadePlusId = 204,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1274m,
+                            ProductId = 18,
+                            WidthCm = 700
+                        },
+                        new
+                        {
+                            ShadePlusId = 205,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted)",
+                            Price = 208m,
+                            ProductId = 18,
+                            WidthCm = 250
+                        },
+                        new
+                        {
+                            ShadePlusId = 206,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted)",
+                            Price = 230m,
+                            ProductId = 18,
+                            WidthCm = 300
+                        },
+                        new
+                        {
+                            ShadePlusId = 207,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted)",
+                            Price = 260m,
+                            ProductId = 18,
+                            WidthCm = 350
+                        },
+                        new
+                        {
+                            ShadePlusId = 208,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted)",
+                            Price = 283m,
+                            ProductId = 18,
+                            WidthCm = 400
+                        },
+                        new
+                        {
+                            ShadePlusId = 209,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted)",
+                            Price = 311m,
+                            ProductId = 18,
+                            WidthCm = 450
+                        },
+                        new
+                        {
+                            ShadePlusId = 210,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted)",
+                            Price = 337m,
+                            ProductId = 18,
+                            WidthCm = 500
+                        },
+                        new
+                        {
+                            ShadePlusId = 211,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted)",
+                            Price = 369m,
+                            ProductId = 18,
+                            WidthCm = 550
+                        },
+                        new
+                        {
+                            ShadePlusId = 212,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted)",
+                            Price = 392m,
+                            ProductId = 18,
+                            WidthCm = 600
+                        },
+                        new
+                        {
+                            ShadePlusId = 213,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted)",
+                            Price = 416m,
+                            ProductId = 18,
+                            WidthCm = 650
+                        },
+                        new
+                        {
+                            ShadePlusId = 214,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted)",
+                            Price = 443m,
+                            ProductId = 18,
+                            WidthCm = 700
+                        },
+                        new
+                        {
+                            ShadePlusId = 215,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1160m,
+                            ProductId = 19,
+                            WidthCm = 500
+                        },
+                        new
+                        {
+                            ShadePlusId = 216,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1320m,
+                            ProductId = 19,
+                            WidthCm = 600
+                        },
+                        new
+                        {
+                            ShadePlusId = 217,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1470m,
+                            ProductId = 19,
+                            WidthCm = 700
+                        },
+                        new
+                        {
+                            ShadePlusId = 218,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1624m,
+                            ProductId = 19,
+                            WidthCm = 800
+                        },
+                        new
+                        {
+                            ShadePlusId = 219,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1780m,
+                            ProductId = 19,
+                            WidthCm = 900
+                        },
+                        new
+                        {
+                            ShadePlusId = 220,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 1932m,
+                            ProductId = 19,
+                            WidthCm = 1000
+                        },
+                        new
+                        {
+                            ShadePlusId = 221,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 2082m,
+                            ProductId = 19,
+                            WidthCm = 1100
+                        },
+                        new
+                        {
+                            ShadePlusId = 222,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 2240m,
+                            ProductId = 19,
+                            WidthCm = 1200
+                        },
+                        new
+                        {
+                            ShadePlusId = 223,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 2390m,
+                            ProductId = 19,
+                            WidthCm = 1300
+                        },
+                        new
+                        {
+                            ShadePlusId = 224,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 2544m,
+                            ProductId = 19,
+                            WidthCm = 1390
+                        },
+                        new
+                        {
+                            ShadePlusId = 225,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 556m,
+                            ProductId = 24,
+                            WidthCm = 160
+                        },
+                        new
+                        {
+                            ShadePlusId = 226,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 584m,
+                            ProductId = 24,
+                            WidthCm = 185
+                        },
+                        new
+                        {
+                            ShadePlusId = 227,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 620m,
+                            ProductId = 24,
+                            WidthCm = 210
+                        },
+                        new
+                        {
+                            ShadePlusId = 228,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 652m,
+                            ProductId = 24,
+                            WidthCm = 235
+                        },
+                        new
+                        {
+                            ShadePlusId = 229,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 682m,
+                            ProductId = 24,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            ShadePlusId = 230,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 746m,
+                            ProductId = 24,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            ShadePlusId = 231,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for height 210 cm with gearbox",
+                            Price = 808m,
+                            ProductId = 24,
+                            WidthCm = 360
+                        },
+                        new
+                        {
+                            ShadePlusId = 232,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 154m,
+                            ProductId = 24,
+                            WidthCm = 160
+                        },
+                        new
+                        {
+                            ShadePlusId = 233,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 167m,
+                            ProductId = 24,
+                            WidthCm = 185
+                        },
+                        new
+                        {
+                            ShadePlusId = 234,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 182m,
+                            ProductId = 24,
+                            WidthCm = 210
+                        },
+                        new
+                        {
+                            ShadePlusId = 235,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 195m,
+                            ProductId = 24,
+                            WidthCm = 235
+                        },
+                        new
+                        {
+                            ShadePlusId = 236,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 209m,
+                            ProductId = 24,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            ShadePlusId = 237,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 230m,
+                            ProductId = 24,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            ShadePlusId = 238,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
+                            Price = 260m,
+                            ProductId = 24,
+                            WidthCm = 360
                         });
                 });
 
@@ -17114,6 +27109,186 @@ namespace AwningsAPI.Migrations
                             Price = 347m,
                             ProductId = 13,
                             WidthCm = 1390
+                        },
+                        new
+                        {
+                            ValanceStyleId = 67,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 78m,
+                            ProductId = 16,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            ValanceStyleId = 68,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 85m,
+                            ProductId = 16,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            ValanceStyleId = 69,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 97m,
+                            ProductId = 16,
+                            WidthCm = 360
+                        },
+                        new
+                        {
+                            ValanceStyleId = 70,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 107m,
+                            ProductId = 16,
+                            WidthCm = 410
+                        },
+                        new
+                        {
+                            ValanceStyleId = 71,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 121m,
+                            ProductId = 16,
+                            WidthCm = 460
+                        },
+                        new
+                        {
+                            ValanceStyleId = 72,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 131m,
+                            ProductId = 16,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            ValanceStyleId = 73,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 146m,
+                            ProductId = 16,
+                            WidthCm = 560
+                        },
+                        new
+                        {
+                            ValanceStyleId = 74,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 154m,
+                            ProductId = 16,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            ValanceStyleId = 75,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 162m,
+                            ProductId = 16,
+                            WidthCm = 660
+                        },
+                        new
+                        {
+                            ValanceStyleId = 76,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 172m,
+                            ProductId = 16,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            ValanceStyleId = 77,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 139m,
+                            ProductId = 17,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            ValanceStyleId = 78,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 159m,
+                            ProductId = 17,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            ValanceStyleId = 79,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 183m,
+                            ProductId = 17,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            ValanceStyleId = 80,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 207m,
+                            ProductId = 17,
+                            WidthCm = 810
+                        },
+                        new
+                        {
+                            ValanceStyleId = 81,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 229m,
+                            ProductId = 17,
+                            WidthCm = 910
+                        },
+                        new
+                        {
+                            ValanceStyleId = 82,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 252m,
+                            ProductId = 17,
+                            WidthCm = 1010
+                        },
+                        new
+                        {
+                            ValanceStyleId = 83,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 277m,
+                            ProductId = 17,
+                            WidthCm = 1110
+                        },
+                        new
+                        {
+                            ValanceStyleId = 84,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 297m,
+                            ProductId = 17,
+                            WidthCm = 1210
+                        },
+                        new
+                        {
+                            ValanceStyleId = 85,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 315m,
+                            ProductId = 17,
+                            WidthCm = 1310
+                        },
+                        new
+                        {
+                            ValanceStyleId = 86,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 337m,
+                            ProductId = 17,
+                            WidthCm = 1400
                         });
                 });
 
@@ -17908,6 +28083,321 @@ namespace AwningsAPI.Migrations
                             Price = 223m,
                             ProductId = 14,
                             WidthCm = 700
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 85,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 90m,
+                            ProductId = 16,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 86,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 102m,
+                            ProductId = 16,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 87,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 117m,
+                            ProductId = 16,
+                            WidthCm = 360
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 88,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 131m,
+                            ProductId = 16,
+                            WidthCm = 410
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 89,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 142m,
+                            ProductId = 16,
+                            WidthCm = 460
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 90,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 159m,
+                            ProductId = 16,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 91,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 178m,
+                            ProductId = 16,
+                            WidthCm = 560
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 92,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 188m,
+                            ProductId = 16,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 93,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 208m,
+                            ProductId = 16,
+                            WidthCm = 660
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 94,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 223m,
+                            ProductId = 16,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 95,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 168m,
+                            ProductId = 17,
+                            WidthCm = 510
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 96,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 198m,
+                            ProductId = 17,
+                            WidthCm = 610
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 97,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 226m,
+                            ProductId = 17,
+                            WidthCm = 710
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 98,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 255m,
+                            ProductId = 17,
+                            WidthCm = 810
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 99,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 276m,
+                            ProductId = 17,
+                            WidthCm = 910
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 100,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 313m,
+                            ProductId = 17,
+                            WidthCm = 1010
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 101,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 345m,
+                            ProductId = 17,
+                            WidthCm = 1110
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 102,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 371m,
+                            ProductId = 17,
+                            WidthCm = 1210
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 103,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 404m,
+                            ProductId = 17,
+                            WidthCm = 1310
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 104,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 435m,
+                            ProductId = 17,
+                            WidthCm = 1400
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 105,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 61m,
+                            ProductId = 23,
+                            WidthCm = 150
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 106,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 66m,
+                            ProductId = 23,
+                            WidthCm = 175
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 107,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 72m,
+                            ProductId = 23,
+                            WidthCm = 200
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 108,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 83m,
+                            ProductId = 23,
+                            WidthCm = 225
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 109,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 87m,
+                            ProductId = 23,
+                            WidthCm = 250
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 110,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 101m,
+                            ProductId = 23,
+                            WidthCm = 300
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 111,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 110m,
+                            ProductId = 23,
+                            WidthCm = 350
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 112,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 63m,
+                            ProductId = 24,
+                            WidthCm = 160
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 113,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 70m,
+                            ProductId = 24,
+                            WidthCm = 185
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 114,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 76m,
+                            ProductId = 24,
+                            WidthCm = 210
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 115,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 83m,
+                            ProductId = 24,
+                            WidthCm = 235
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 116,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 90m,
+                            ProductId = 24,
+                            WidthCm = 260
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 117,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 102m,
+                            ProductId = 24,
+                            WidthCm = 310
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 118,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 117m,
+                            ProductId = 24,
+                            WidthCm = 360
+                        },
+                        new
+                        {
+                            WallSealingProfileId = 119,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 131m,
+                            ProductId = 24,
+                            WidthCm = 410
                         });
                 });
 
@@ -19089,6 +29579,87 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Markilux 900",
+                            ProductTypeId = 1,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            ProductId = 16,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Markilux 1600 Single",
+                            ProductTypeId = 1,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            ProductId = 17,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Markilux 1600 Coupler",
+                            ProductTypeId = 1,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            ProductId = 18,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Markilux 1300 Single",
+                            ProductTypeId = 1,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            ProductId = 19,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Markilux 1300 Coupler",
+                            ProductTypeId = 1,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            ProductId = 20,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Markilux 1700",
+                            ProductTypeId = 1,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            ProductId = 21,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Markilux 930",
+                            ProductTypeId = 1,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            ProductId = 22,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Markilux 1700 stretch",
+                            ProductTypeId = 1,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            ProductId = 23,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Markilux 1710 stretch",
+                            ProductTypeId = 1,
+                            SupplierId = 1
+                        },
+                        new
+                        {
+                            ProductId = 24,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Markilux 1600 stretch",
                             ProductTypeId = 1,
                             SupplierId = 1
                         });
