@@ -34,6 +34,13 @@ namespace AwiningsIreland_WebAPI.Models
         [Column(TypeName = "decimal(18,2)")]
         public decimal DiscountAmount { get; set; }
 
+        /// <summary>'Percentage', 'Fixed', or "" (no discount), as on Quote.</summary>
+        [StringLength(20)]
+        public string DiscountType { get; set; } = string.Empty;
+
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal DiscountValue { get; set; } = 0;
+
         [Column(TypeName = "decimal(18,2)")]
         public decimal TotalAmount { get; set; }
 

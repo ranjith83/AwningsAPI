@@ -84,6 +84,8 @@ namespace AwningsAPI.Services.WorkflowService
                 Notes = createDto.Notes,
                 Terms = createDto.Terms,
                 WindSensorOption = createDto.WindSensorOption,
+                DiscountType = string.IsNullOrWhiteSpace(createDto.DiscountType) ? string.Empty : createDto.DiscountType,
+                DiscountValue = string.IsNullOrWhiteSpace(createDto.DiscountType) ? 0 : createDto.DiscountValue,
                 Status = "Draft",
                 CreatedAt = DateTime.UtcNow,
                 CreatedBy = currentUser
@@ -168,6 +170,14 @@ namespace AwningsAPI.Services.WorkflowService
             if (updateDto.WindSensorOption != null)
                 invoice.WindSensorOption = updateDto.WindSensorOption;
 
+            var discountChanged = updateDto.DiscountType != null || updateDto.DiscountValue.HasValue;
+            if (updateDto.DiscountType != null)
+                invoice.DiscountType = string.IsNullOrWhiteSpace(updateDto.DiscountType) ? string.Empty : updateDto.DiscountType;
+            if (updateDto.DiscountValue.HasValue)
+                invoice.DiscountValue = updateDto.DiscountValue.Value;
+            if (string.IsNullOrEmpty(invoice.DiscountType))
+                invoice.DiscountValue = 0;
+
             // Update invoice items if provided
             if (updateDto.InvoiceItems != null && updateDto.InvoiceItems.Any())
             {
@@ -217,6 +227,10 @@ namespace AwningsAPI.Services.WorkflowService
                 }
 
                 // Recalculate totals
+                CalculateInvoiceTotals(invoice);
+            }
+            else if (discountChanged)
+            {
                 CalculateInvoiceTotals(invoice);
             }
 
@@ -350,11 +364,23 @@ namespace AwningsAPI.Services.WorkflowService
         {
             invoice.SubTotal = invoice.InvoiceItems.Sum(i => i.Quantity * i.UnitPrice);
 
-            var totalDiscount = invoice.InvoiceItems.Sum(i =>
+            var itemLevelDiscount = invoice.InvoiceItems.Sum(i =>
                 (i.Quantity * i.UnitPrice) * (i.DiscountPercentage / 100));
-            invoice.DiscountAmount = totalDiscount;
 
-            var taxableAmount = invoice.SubTotal - totalDiscount;
+            // Invoice-level discount: same rules as QuoteService, so an invoice made from a
+            // quote comes to the same total.
+            decimal invoiceLevelDiscount = 0;
+            if (!string.IsNullOrEmpty(invoice.DiscountType) && invoice.DiscountValue > 0)
+            {
+                if (invoice.DiscountType == "Percentage")
+                    invoiceLevelDiscount = invoice.SubTotal * (invoice.DiscountValue / 100);
+                else if (invoice.DiscountType == "Fixed")
+                    invoiceLevelDiscount = invoice.DiscountValue;
+            }
+
+            invoice.DiscountAmount = itemLevelDiscount + invoiceLevelDiscount;
+
+            var taxableAmount = invoice.SubTotal - itemLevelDiscount;
             invoice.TaxAmount = invoice.InvoiceItems.Sum(i =>
             {
                 var itemSubtotal = i.Quantity * i.UnitPrice;
@@ -363,7 +389,10 @@ namespace AwningsAPI.Services.WorkflowService
                 return itemTaxable * (i.TaxRate / 100);
             });
 
-            invoice.TotalAmount = invoice.InvoiceItems.Sum(i => i.TotalPrice);
+            if (invoiceLevelDiscount > 0 && taxableAmount > 0)
+                invoice.TaxAmount *= 1 - invoiceLevelDiscount / taxableAmount;
+
+            invoice.TotalAmount = taxableAmount - invoiceLevelDiscount + invoice.TaxAmount;
         }
 
         private InvoiceDto MapToDto(Invoice invoice)
@@ -382,6 +411,8 @@ namespace AwningsAPI.Services.WorkflowService
                 SubTotal = invoice.SubTotal,
                 TaxAmount = invoice.TaxAmount,
                 DiscountAmount = invoice.DiscountAmount,
+                DiscountType = invoice.DiscountType,
+                DiscountValue = invoice.DiscountValue,
                 TotalAmount = invoice.TotalAmount,
                 Status = invoice.Status,
                 Notes = invoice.Notes,

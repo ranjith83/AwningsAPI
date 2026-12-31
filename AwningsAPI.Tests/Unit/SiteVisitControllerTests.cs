@@ -36,7 +36,7 @@ public class SiteVisitControllerTests
     };
 
     [Fact]
-    public async Task CreateSiteVisit_WithNoPendingTask_CreatesAndCompletesNewTask()
+    public async Task CreateSiteVisit_WithNoPendingTask_CreatesNewTaskAndLeavesItOpen()
     {
         var (controller, siteVisitService, taskService) = Build();
         var dto = new CreateSiteVisitDto { WorkflowId = 10, CustomerName = "Jane Doe" };
@@ -47,14 +47,12 @@ public class SiteVisitControllerTests
             .ReturnsAsync((AppTaskDto?)null);
         taskService.Setup(t => t.CreateTaskAsync(It.IsAny<CreateTaskDto>(), It.IsAny<string>()))
             .ReturnsAsync(MakeTaskDto(100));
-        taskService.Setup(t => t.CompleteTaskAsync(100, It.IsAny<string>(), It.IsAny<string>()))
-            .ReturnsAsync(MakeTaskDto(100, TaskStatusValue.Completed));
 
         var result = await controller.CreateSiteVisit(dto);
 
         taskService.Verify(t => t.CreateTaskAsync(It.IsAny<CreateTaskDto>(), It.IsAny<string>()), Times.Once);
         taskService.Verify(t => t.StoreSiteVisitLinkAsync(100, 1, It.IsAny<string>()), Times.Once);
-        taskService.Verify(t => t.CompleteTaskAsync(100, It.IsAny<string>(), It.IsAny<string>()), Times.Once);
+        taskService.Verify(t => t.CompleteTaskAsync(100, It.IsAny<string>(), It.IsAny<string>()), Times.Never);
 
         var created = result.Result.Should().BeOfType<CreatedAtActionResult>().Subject;
         created.Value.Should().BeOfType<CreateSiteVisitResponseDto>()
@@ -62,7 +60,7 @@ public class SiteVisitControllerTests
     }
 
     [Fact]
-    public async Task CreateSiteVisit_WithExistingPendingTask_LinksAndCompletesIt_DoesNotCreateNewTask()
+    public async Task CreateSiteVisit_WithExistingPendingTask_LinksItAndLeavesItOpen_DoesNotCreateNewTask()
     {
         var (controller, siteVisitService, taskService) = Build();
         var dto = new CreateSiteVisitDto { WorkflowId = 20, CustomerName = "John Smith" };
@@ -71,14 +69,12 @@ public class SiteVisitControllerTests
             .ReturnsAsync(MakeSiteVisit(2, 20));
         taskService.Setup(t => t.GetPendingSiteVisitTaskByWorkflowIdAsync(20))
             .ReturnsAsync(MakeTaskDto(200));
-        taskService.Setup(t => t.CompleteTaskAsync(200, It.IsAny<string>(), It.IsAny<string>()))
-            .ReturnsAsync(MakeTaskDto(200, TaskStatusValue.Completed));
 
         var result = await controller.CreateSiteVisit(dto);
 
         taskService.Verify(t => t.CreateTaskAsync(It.IsAny<CreateTaskDto>(), It.IsAny<string>()), Times.Never);
         taskService.Verify(t => t.StoreSiteVisitLinkAsync(200, 2, It.IsAny<string>()), Times.Once);
-        taskService.Verify(t => t.CompleteTaskAsync(200, It.IsAny<string>(), It.IsAny<string>()), Times.Once);
+        taskService.Verify(t => t.CompleteTaskAsync(200, It.IsAny<string>(), It.IsAny<string>()), Times.Never);
 
         var created = result.Result.Should().BeOfType<CreatedAtActionResult>().Subject;
         created.Value.Should().BeOfType<CreateSiteVisitResponseDto>()

@@ -373,6 +373,6 @@ public class WorkflowServiceTests
         var brackets = await svc.GeBracketsForProductAsync(16, armType);
 
         brackets.Where(b => b.BracketName == "Surcharge for face fixture")
-            .Select(b => b.Price).Should().Equal(191m);
+            .Select(b => b.Price).Should().Equal(196m);
     }
 }

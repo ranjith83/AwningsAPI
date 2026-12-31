@@ -218,7 +218,9 @@ var app = builder.Build();
 using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
-    db.Database.Migrate();
+    // The integration tests run on an in-memory database, which has no migrations.
+    if (db.Database.IsRelational())
+        db.Database.Migrate();
 }
 
 app.UseCors("AllowAngularDev");

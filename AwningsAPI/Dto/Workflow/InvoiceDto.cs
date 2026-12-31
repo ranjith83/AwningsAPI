@@ -18,6 +18,8 @@ namespace AwningsAPI.Dto.Workflow
         public decimal SubTotal { get; set; }
         public decimal TaxAmount { get; set; }
         public decimal DiscountAmount { get; set; }
+        public string? DiscountType { get; set; }
+        public decimal DiscountValue { get; set; }
         public decimal TotalAmount { get; set; }
         public string Status { get; set; }
         public string Notes { get; set; }
@@ -75,6 +77,9 @@ namespace AwningsAPI.Dto.Workflow
 
         public string Notes { get; set; }
         public string Terms { get; set; }
+        /// <summary>'Percentage' or 'Fixed'. Null/empty for no discount.</summary>
+        public string? DiscountType { get; set; }
+        public decimal DiscountValue { get; set; } = 0;
         public string? WindSensorOption { get; set; }
         /// <summary>Delivery fee checkbox: true adds the "Delivery Fee" line, false drops it, null saves the lines as sent.</summary>
         public bool? IncludeDeliveryFee { get; set; }
@@ -110,6 +115,9 @@ namespace AwningsAPI.Dto.Workflow
         public string Status { get; set; }
         public string Notes { get; set; }
         public string Terms { get; set; }
+        /// <summary>Empty string clears the discount; null leaves it as it is.</summary>
+        public string? DiscountType { get; set; }
+        public decimal? DiscountValue { get; set; }
         public string? WindSensorOption { get; set; }
         /// <summary>Delivery fee checkbox: true adds the "Delivery Fee" line, false drops it, null saves the lines as sent.</summary>
         public bool? IncludeDeliveryFee { get; set; }
