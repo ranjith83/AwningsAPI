@@ -50,6 +50,50 @@ public class WorkflowServiceTests
             DeletedBy   = isDeleted ? "tester" : null,
         };
 
+    // ── GeBracketsForProduct ──────────────────────────────────────────────────
+
+    private static AwningsAPI.Model.Products.Brackets MakeBracket(
+        int id, string name, int? armTypeId, string? partNumber = null, bool isDefault = false) =>
+        new()
+        {
+            BracketId = id, ProductId = 9001, BracketName = name, ArmTypeId = armTypeId,
+            PartNumber = partNumber, IsDefault = isDefault, Price = 10m,
+            DateCreated = DateTime.UtcNow, CreatedBy = "tester",
+        };
+
+    [Fact]
+    public async Task GeBracketsForProductAsync_PricedPerArmType_LeavesOutIndividualParts()
+    {
+        var (svc, ctx) = Build();
+        ctx.Brackets.AddRange(
+            MakeBracket(90001, "Surcharge for face fixture", 2),
+            MakeBracket(90002, "Surcharge for face fixture", 5),
+            MakeBracket(90003, "Surcharge for junction roller", null),
+            MakeBracket(90004, "Face fixture bracket 100 mm", null, "70867"),
+            MakeBracket(90005, "Cover plate", 1, "71843"),
+            MakeBracket(90006, "Default part", null, "71844", isDefault: true),
+            MakeBracket(90007, "Part for this arm type", 5, "71845"));
+        await ctx.SaveChangesAsync();
+
+        var result = await svc.GeBracketsForProductAsync(9001, 5);
+
+        result.Select(b => b.BracketId).Should().BeEquivalentTo(new[] { 90002, 90003, 90006, 90007 });
+    }
+
+    [Fact]
+    public async Task GeBracketsForProductAsync_NoArmTypePricing_KeepsIndividualParts()
+    {
+        var (svc, ctx) = Build();
+        ctx.Brackets.AddRange(
+            MakeBracket(90001, "Face fixture bracket", null, "70867"),
+            MakeBracket(90002, "Cover plate", 1, "71843"));
+        await ctx.SaveChangesAsync();
+
+        var result = await svc.GeBracketsForProductAsync(9001, 1);
+
+        result.Should().HaveCount(2);
+    }
+
     // ── GetInitialEnquiryForWorkflow ──────────────────────────────────────────
 
     [Fact]
@@ -298,5 +342,37 @@ public class WorkflowServiceTests
 
         result.Deleted.Should().BeFalse();
         result.BlockingDependencies.Should().HaveCountGreaterThanOrEqualTo(2);
+    }
+
+    // ── Markilux 1600 Single: arm type per the supplier's configuration chart ──
+
+    [Theory]
+    [InlineData(510, 200, 2)]   // yellow: 2 arms, 2 brackets (2-0-2)
+    [InlineData(560, 150, 5)]   // blue: 2 arms, 3 brackets, priced as 2-1-3
+    [InlineData(560, 200, 5)]
+    [InlineData(560, 250, 5)]
+    [InlineData(610, 150, 5)]
+    [InlineData(610, 200, 5)]
+    [InlineData(560, 300, 5)]   // light green: 2-1-3
+    [InlineData(710, 200, 8)]   // dark green: 3-2-4
+    public async Task Markilux1600_ArmTypeFollowsTheSupplierChart(int width, int projection, int armTypeId)
+    {
+        var (svc, ctx) = Build();
+        ctx.Database.EnsureCreated();
+
+        (await svc.GetArmTypeForProjectionAsync(16, width, projection)).Should().Be(armTypeId);
+    }
+
+    [Fact]
+    public async Task Markilux1600_560x200_OffersTheFaceFixtureSurchargeFor213()
+    {
+        var (svc, ctx) = Build();
+        ctx.Database.EnsureCreated();
+
+        var armType = await svc.GetArmTypeForProjectionAsync(16, 560, 200);
+        var brackets = await svc.GeBracketsForProductAsync(16, armType);
+
+        brackets.Where(b => b.BracketName == "Surcharge for face fixture")
+            .Select(b => b.Price).Should().Equal(191m);
     }
 }

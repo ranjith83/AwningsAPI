@@ -362,6 +362,12 @@ namespace AwningsAPI.Services.WorkflowService
             return result;
         }
 
+        /// <summary>
+        /// Brackets for the arm type, plus the ones that apply to every arm type (null or 1 = "All").
+        /// When a product is priced per arm type, its price-list fixture surcharges already cover the
+        /// complete set of brackets, so the individual universal parts (those with a part number) are
+        /// left out unless ticked as Default. Products without per-arm-type rows keep all their brackets.
+        /// </summary>
         public async Task<List<Brackets>> GeBracketsForProductAsync(int productId, int? armTypeId = null)
         {
             var key = $"wf:brackets:{productId}:{armTypeId}";
@@ -370,6 +376,13 @@ namespace AwningsAPI.Services.WorkflowService
             query = armTypeId.HasValue
                 ? query.Where(b => b.ArmTypeId == null || b.ArmTypeId == 1 || b.ArmTypeId == armTypeId.Value)
                 : query.Where(b => b.ArmTypeId == null || b.ArmTypeId == 1);
+
+            var pricedPerArmType = await _context.Brackets
+                .AnyAsync(b => b.ProductId == productId && b.ArmTypeId != null && b.ArmTypeId != 1);
+            if (pricedPerArmType)
+                query = query.Where(b => (b.ArmTypeId != null && b.ArmTypeId != 1)
+                    || b.PartNumber == null || b.PartNumber == "" || b.IsDefault);
+
             var result = await query.ToListAsync();
             _cache.Set(key, result, _cacheOptions);
             return result;

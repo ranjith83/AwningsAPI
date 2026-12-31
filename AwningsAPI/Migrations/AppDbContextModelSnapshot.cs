@@ -1844,7 +1844,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 49,
-                            ArmTypeId = 2,
                             BracketName = "Face fixture bracket left / 3",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1857,7 +1856,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 50,
-                            ArmTypeId = 2,
                             BracketName = "Face fixture bracket right / 3",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1870,7 +1868,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 51,
-                            ArmTypeId = 2,
                             BracketName = "Stand-off bkt. 80-300 mm for face fixture bkt. / 4",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1883,7 +1880,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 52,
-                            ArmTypeId = 2,
                             BracketName = "Top fixture bracket left / 4",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1896,7 +1892,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 53,
-                            ArmTypeId = 2,
                             BracketName = "Top fixture bracket right / 4",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1909,7 +1904,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 54,
-                            ArmTypeId = 2,
                             BracketName = "Eaves fixture bracket left 150 mm, complete / 4",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1922,7 +1916,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 55,
-                            ArmTypeId = 2,
                             BracketName = "Eaves fixture bracket right 150 mm, complete / 4",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1935,7 +1928,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 56,
-                            ArmTypeId = 2,
                             BracketName = "Eaves fixture bracket 270 mm / 4",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1948,7 +1940,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 57,
-                            ArmTypeId = 2,
                             BracketName = "Angle and plate for eaves fixture (machine finish) / 4",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1961,7 +1952,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 58,
-                            ArmTypeId = 2,
                             BracketName = "Additional eaves fixture plate 60x260x12 mm / 2",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1974,7 +1964,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 59,
-                            ArmTypeId = 2,
                             BracketName = "Spreader plate A 430x160x12 mm / 8",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1987,7 +1976,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 60,
-                            ArmTypeId = 2,
                             BracketName = "Spreader plate B 300x400x12 mm / 4",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2000,7 +1988,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 61,
-                            ArmTypeId = 2,
                             BracketName = "Spreader Plate C 310x130x12 mm / 6",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2013,7 +2000,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 62,
-                            ArmTypeId = 2,
                             BracketName = "Spacer block face fixture 100x120x20 mm / 3",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2026,7 +2012,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 63,
-                            ArmTypeId = 2,
                             BracketName = "Spacer block face fixture 100x120x12 mm / 3",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2039,7 +2024,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 64,
-                            ArmTypeId = 2,
                             BracketName = "Spacer block for top fixture 90x140x20 mm / 4",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2052,7 +2036,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 65,
-                            ArmTypeId = 2,
                             BracketName = "Spacer block for top fixture 90x140x12 mm / 4",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2065,7 +2048,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 66,
-                            ArmTypeId = 2,
                             BracketName = "Cover plate 230x210x2 mm",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2078,7 +2060,6 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 67,
-                            ArmTypeId = 2,
                             BracketName = "Vertical fixture rail incl. fixing material 624291",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2727,6 +2708,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 121,
+                            ArmTypeId = 2,
                             BracketName = "Surcharge for face fixture",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2738,6 +2720,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 122,
+                            ArmTypeId = 2,
                             BracketName = "Surcharge for face fixture incl. spreader plate A",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2749,6 +2732,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 123,
+                            ArmTypeId = 2,
                             BracketName = "Surcharge for face fixture incl. spreader plate B",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2760,6 +2744,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 124,
+                            ArmTypeId = 2,
                             BracketName = "Surcharge for top fixture",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2771,6 +2756,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 125,
+                            ArmTypeId = 2,
                             BracketName = "Surcharge for eaves fixture",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
@@ -2782,6 +2768,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             BracketId = 126,
+                            ArmTypeId = 2,
                             BracketName = "Surcharge for bespoke arms",
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
@@ -4442,7 +4429,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            PartNumber = "71966",
+                            PartNumber = "71996",
                             Price = 66.40m,
                             ProductId = 12
                         },
@@ -4454,7 +4441,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            PartNumber = "71964",
+                            PartNumber = "71994",
                             Price = 39.50m,
                             ProductId = 12
                         },
@@ -4466,7 +4453,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            PartNumber = "71955",
+                            PartNumber = "71995",
                             Price = 25.50m,
                             ProductId = 12
                         },
@@ -4490,7 +4477,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            PartNumber = "77967",
+                            PartNumber = "71651",
                             Price = 69.60m,
                             ProductId = 12
                         },
@@ -5174,7 +5161,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            PartNumber = "77969",
+                            PartNumber = "77968",
                             Price = 226.90m,
                             ProductId = 14
                         },
@@ -5511,7 +5498,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 142m,
+                            Price = 146m,
                             ProductId = 16
                         },
                         new
@@ -5523,7 +5510,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 191m,
+                            Price = 196m,
                             ProductId = 16
                         },
                         new
@@ -5535,7 +5522,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 261m,
+                            Price = 269m,
                             ProductId = 16
                         },
                         new
@@ -5547,7 +5534,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 390m,
+                            Price = 402m,
                             ProductId = 16
                         },
                         new
@@ -5559,7 +5546,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 442m,
+                            Price = 455m,
                             ProductId = 16
                         },
                         new
@@ -5571,7 +5558,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 637m,
+                            Price = 656m,
                             ProductId = 16
                         },
                         new
@@ -5583,7 +5570,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 462m,
+                            Price = 476m,
                             ProductId = 16
                         },
                         new
@@ -5595,7 +5582,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 514m,
+                            Price = 530m,
                             ProductId = 16
                         },
                         new
@@ -5607,7 +5594,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 745m,
+                            Price = 767m,
                             ProductId = 16
                         },
                         new
@@ -5619,7 +5606,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 190m,
+                            Price = 196m,
                             ProductId = 16
                         },
                         new
@@ -5631,7 +5618,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 253m,
+                            Price = 260m,
                             ProductId = 16
                         },
                         new
@@ -5643,7 +5630,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 348m,
+                            Price = 358m,
                             ProductId = 16
                         },
                         new
@@ -5655,7 +5642,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 282m,
+                            Price = 290m,
                             ProductId = 16
                         },
                         new
@@ -5667,7 +5654,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 423m,
+                            Price = 435m,
                             ProductId = 16
                         },
                         new
@@ -5679,7 +5666,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 564m,
+                            Price = 580m,
                             ProductId = 16
                         },
                         new
@@ -5691,7 +5678,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 177m,
+                            Price = 183m,
                             ProductId = 16
                         },
                         new
@@ -5703,7 +5690,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 177m,
+                            Price = 183m,
                             ProductId = 16
                         },
                         new
@@ -5715,7 +5702,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 261m,
+                            Price = 269m,
                             ProductId = 16
                         },
                         new
@@ -5763,7 +5750,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 117m,
+                            Price = 121m,
                             ProductId = 16
                         },
                         new
@@ -5775,7 +5762,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 117m,
+                            Price = 121m,
                             ProductId = 16
                         },
                         new
@@ -5787,7 +5774,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 172m,
+                            Price = 177m,
                             ProductId = 16
                         },
                         new
@@ -5799,7 +5786,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70867",
-                            Price = 70.80m,
+                            Price = 72.90m,
                             ProductId = 16
                         },
                         new
@@ -5811,7 +5798,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71813",
-                            Price = 48.60m,
+                            Price = 50.10m,
                             ProductId = 16
                         },
                         new
@@ -5823,7 +5810,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "77968",
-                            Price = 220.50m,
+                            Price = 226.90m,
                             ProductId = 16
                         },
                         new
@@ -5835,7 +5822,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "77967",
-                            Price = 220.50m,
+                            Price = 226.90m,
                             ProductId = 16
                         },
                         new
@@ -5847,7 +5834,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70868",
-                            Price = 94.90m,
+                            Price = 97.70m,
                             ProductId = 16
                         },
                         new
@@ -5859,7 +5846,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71818",
-                            Price = 62.40m,
+                            Price = 64.30m,
                             ProductId = 16
                         },
                         new
@@ -5871,7 +5858,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70871",
-                            Price = 140.80m,
+                            Price = 144.90m,
                             ProductId = 16
                         },
                         new
@@ -5883,7 +5870,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71659",
-                            Price = 77.00m,
+                            Price = 79.30m,
                             ProductId = 16
                         },
                         new
@@ -5895,7 +5882,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71198",
-                            Price = 135.90m,
+                            Price = 139.90m,
                             ProductId = 16
                         },
                         new
@@ -5907,7 +5894,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716620",
-                            Price = 125.20m,
+                            Price = 128.90m,
                             ProductId = 16
                         },
                         new
@@ -5919,7 +5906,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "62421",
-                            Price = 174.90m,
+                            Price = 180.00m,
                             ProductId = 16
                         },
                         new
@@ -5931,7 +5918,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75383",
-                            Price = 42.60m,
+                            Price = 43.90m,
                             ProductId = 16
                         },
                         new
@@ -5943,7 +5930,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75326",
-                            Price = 124.10m,
+                            Price = 127.70m,
                             ProductId = 16
                         },
                         new
@@ -5955,7 +5942,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75325",
-                            Price = 160.20m,
+                            Price = 164.90m,
                             ProductId = 16
                         },
                         new
@@ -5967,7 +5954,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758831",
-                            Price = 8.30m,
+                            Price = 8.60m,
                             ProductId = 16
                         },
                         new
@@ -5979,7 +5966,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "718251",
-                            Price = 3.80m,
+                            Price = 4.00m,
                             ProductId = 16
                         },
                         new
@@ -5991,7 +5978,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758841",
-                            Price = 7.20m,
+                            Price = 7.50m,
                             ProductId = 16
                         },
                         new
@@ -6003,7 +5990,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71826",
-                            Price = 3.40m,
+                            Price = 3.50m,
                             ProductId = 16
                         },
                         new
@@ -6015,7 +6002,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716311",
-                            Price = 4.20m,
+                            Price = 4.40m,
                             ProductId = 16
                         },
                         new
@@ -6027,7 +6014,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716261",
-                            Price = 3.30m,
+                            Price = 3.40m,
                             ProductId = 16
                         },
                         new
@@ -6039,7 +6026,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71843",
-                            Price = 16.50m,
+                            Price = 17.00m,
                             ProductId = 16
                         },
                         new
@@ -6051,7 +6038,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71844",
-                            Price = 15.30m,
+                            Price = 15.80m,
                             ProductId = 16
                         },
                         new
@@ -6063,7 +6050,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 284m,
+                            Price = 292m,
                             ProductId = 17
                         },
                         new
@@ -6075,7 +6062,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 381m,
+                            Price = 392m,
                             ProductId = 17
                         },
                         new
@@ -6087,7 +6074,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 522m,
+                            Price = 538m,
                             ProductId = 17
                         },
                         new
@@ -6099,7 +6086,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 780m,
+                            Price = 803m,
                             ProductId = 17
                         },
                         new
@@ -6111,7 +6098,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 884m,
+                            Price = 910m,
                             ProductId = 17
                         },
                         new
@@ -6123,7 +6110,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1274m,
+                            Price = 1311m,
                             ProductId = 17
                         },
                         new
@@ -6135,7 +6122,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 924m,
+                            Price = 952m,
                             ProductId = 17
                         },
                         new
@@ -6147,7 +6134,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1028m,
+                            Price = 1059m,
                             ProductId = 17
                         },
                         new
@@ -6159,7 +6146,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1490m,
+                            Price = 1534m,
                             ProductId = 17
                         },
                         new
@@ -6171,7 +6158,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 380m,
+                            Price = 391m,
                             ProductId = 17
                         },
                         new
@@ -6183,7 +6170,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 505m,
+                            Price = 520m,
                             ProductId = 17
                         },
                         new
@@ -6195,7 +6182,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 695m,
+                            Price = 715m,
                             ProductId = 17
                         },
                         new
@@ -6207,7 +6194,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 564m,
+                            Price = 580m,
                             ProductId = 17
                         },
                         new
@@ -6219,7 +6206,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 845m,
+                            Price = 870m,
                             ProductId = 17
                         },
                         new
@@ -6231,7 +6218,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1127m,
+                            Price = 1160m,
                             ProductId = 17
                         },
                         new
@@ -6243,7 +6230,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 350m,
+                            Price = 361m,
                             ProductId = 17
                         },
                         new
@@ -6255,7 +6242,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 350m,
+                            Price = 361m,
                             ProductId = 17
                         },
                         new
@@ -6267,7 +6254,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 520m,
+                            Price = 536m,
                             ProductId = 17
                         },
                         new
@@ -6315,7 +6302,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 227m,
+                            Price = 234m,
                             ProductId = 17
                         },
                         new
@@ -6327,7 +6314,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 227m,
+                            Price = 234m,
                             ProductId = 17
                         },
                         new
@@ -6339,7 +6326,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 338m,
+                            Price = 348m,
                             ProductId = 17
                         },
                         new
@@ -6350,7 +6337,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 303m,
+                            Price = 312m,
                             ProductId = 17
                         },
                         new
@@ -6362,7 +6349,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70867",
-                            Price = 70.80m,
+                            Price = 72.90m,
                             ProductId = 17
                         },
                         new
@@ -6374,7 +6361,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71813",
-                            Price = 48.60m,
+                            Price = 50.10m,
                             ProductId = 17
                         },
                         new
@@ -6386,7 +6373,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "77968",
-                            Price = 220.50m,
+                            Price = 226.90m,
                             ProductId = 17
                         },
                         new
@@ -6398,7 +6385,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "77967",
-                            Price = 220.50m,
+                            Price = 226.90m,
                             ProductId = 17
                         },
                         new
@@ -6410,7 +6397,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70868",
-                            Price = 94.90m,
+                            Price = 97.70m,
                             ProductId = 17
                         },
                         new
@@ -6422,7 +6409,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71818",
-                            Price = 62.40m,
+                            Price = 64.30m,
                             ProductId = 17
                         },
                         new
@@ -6434,7 +6421,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70871",
-                            Price = 140.80m,
+                            Price = 144.90m,
                             ProductId = 17
                         },
                         new
@@ -6446,7 +6433,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71659",
-                            Price = 77.00m,
+                            Price = 79.30m,
                             ProductId = 17
                         },
                         new
@@ -6458,7 +6445,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71198",
-                            Price = 135.90m,
+                            Price = 139.90m,
                             ProductId = 17
                         },
                         new
@@ -6470,7 +6457,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716620",
-                            Price = 125.20m,
+                            Price = 128.90m,
                             ProductId = 17
                         },
                         new
@@ -6482,7 +6469,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "62421",
-                            Price = 174.90m,
+                            Price = 180.00m,
                             ProductId = 17
                         },
                         new
@@ -6494,7 +6481,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75383",
-                            Price = 42.60m,
+                            Price = 43.90m,
                             ProductId = 17
                         },
                         new
@@ -6506,7 +6493,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75326",
-                            Price = 124.10m,
+                            Price = 127.70m,
                             ProductId = 17
                         },
                         new
@@ -6518,7 +6505,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75325",
-                            Price = 160.20m,
+                            Price = 164.90m,
                             ProductId = 17
                         },
                         new
@@ -6530,7 +6517,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758831",
-                            Price = 8.30m,
+                            Price = 8.60m,
                             ProductId = 17
                         },
                         new
@@ -6542,7 +6529,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "718251",
-                            Price = 3.80m,
+                            Price = 4.00m,
                             ProductId = 17
                         },
                         new
@@ -6554,7 +6541,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758841",
-                            Price = 7.20m,
+                            Price = 7.50m,
                             ProductId = 17
                         },
                         new
@@ -6566,7 +6553,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71826",
-                            Price = 3.40m,
+                            Price = 3.50m,
                             ProductId = 17
                         },
                         new
@@ -6578,7 +6565,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716311",
-                            Price = 4.20m,
+                            Price = 4.40m,
                             ProductId = 17
                         },
                         new
@@ -6590,7 +6577,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716261",
-                            Price = 3.30m,
+                            Price = 3.40m,
                             ProductId = 17
                         },
                         new
@@ -6602,7 +6589,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71843",
-                            Price = 16.50m,
+                            Price = 17.00m,
                             ProductId = 17
                         },
                         new
@@ -6614,7 +6601,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71844",
-                            Price = 15.30m,
+                            Price = 15.80m,
                             ProductId = 17
                         },
                         new
@@ -6626,7 +6613,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 119m,
+                            Price = 123m,
                             ProductId = 18
                         },
                         new
@@ -6638,7 +6625,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 200m,
+                            Price = 206m,
                             ProductId = 18
                         },
                         new
@@ -6650,7 +6637,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 260m,
+                            Price = 268m,
                             ProductId = 18
                         },
                         new
@@ -6662,7 +6649,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 368m,
+                            Price = 378m,
                             ProductId = 18
                         },
                         new
@@ -6674,7 +6661,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 456m,
+                            Price = 470m,
                             ProductId = 18
                         },
                         new
@@ -6686,7 +6673,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 640m,
+                            Price = 659m,
                             ProductId = 18
                         },
                         new
@@ -6698,7 +6685,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 440m,
+                            Price = 453m,
                             ProductId = 18
                         },
                         new
@@ -6710,7 +6697,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 528m,
+                            Price = 544m,
                             ProductId = 18
                         },
                         new
@@ -6722,7 +6709,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 748m,
+                            Price = 770m,
                             ProductId = 18
                         },
                         new
@@ -6734,7 +6721,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 147m,
+                            Price = 152m,
                             ProductId = 18
                         },
                         new
@@ -6746,7 +6733,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 250m,
+                            Price = 257m,
                             ProductId = 18
                         },
                         new
@@ -6758,7 +6745,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 323m,
+                            Price = 333m,
                             ProductId = 18
                         },
                         new
@@ -6770,7 +6757,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 250m,
+                            Price = 258m,
                             ProductId = 18
                         },
                         new
@@ -6782,7 +6769,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 500m,
+                            Price = 515m,
                             ProductId = 18
                         },
                         new
@@ -6794,7 +6781,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 625m,
+                            Price = 643m,
                             ProductId = 18
                         },
                         new
@@ -6806,7 +6793,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 177m,
+                            Price = 183m,
                             ProductId = 18
                         },
                         new
@@ -6818,7 +6805,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 177m,
+                            Price = 183m,
                             ProductId = 18
                         },
                         new
@@ -6830,7 +6817,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 261m,
+                            Price = 269m,
                             ProductId = 18
                         },
                         new
@@ -6866,7 +6853,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 829m,
+                            Price = 854m,
                             ProductId = 18
                         },
                         new
@@ -6878,7 +6865,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 829m,
+                            Price = 854m,
                             ProductId = 18
                         },
                         new
@@ -6890,7 +6877,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71664",
-                            Price = 59.50m,
+                            Price = 61.30m,
                             ProductId = 18
                         },
                         new
@@ -6902,7 +6889,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71665",
-                            Price = 40.40m,
+                            Price = 41.60m,
                             ProductId = 18
                         },
                         new
@@ -6914,7 +6901,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "77967",
-                            Price = 220.50m,
+                            Price = 226.90m,
                             ProductId = 18
                         },
                         new
@@ -6926,7 +6913,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "77968",
-                            Price = 220.50m,
+                            Price = 226.90m,
                             ProductId = 18
                         },
                         new
@@ -6938,7 +6925,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71666",
-                            Price = 73.40m,
+                            Price = 75.60m,
                             ProductId = 18
                         },
                         new
@@ -6950,7 +6937,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71667",
-                            Price = 51.40m,
+                            Price = 52.90m,
                             ProductId = 18
                         },
                         new
@@ -6962,7 +6949,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71899",
-                            Price = 124.90m,
+                            Price = 128.60m,
                             ProductId = 18
                         },
                         new
@@ -6974,7 +6961,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716620",
-                            Price = 125.20m,
+                            Price = 128.90m,
                             ProductId = 18
                         },
                         new
@@ -6986,7 +6973,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "62421",
-                            Price = 174.90m,
+                            Price = 180.00m,
                             ProductId = 18
                         },
                         new
@@ -6998,7 +6985,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75383",
-                            Price = 42.60m,
+                            Price = 43.90m,
                             ProductId = 18
                         },
                         new
@@ -7010,7 +6997,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75326",
-                            Price = 124.10m,
+                            Price = 127.70m,
                             ProductId = 18
                         },
                         new
@@ -7022,7 +7009,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75325",
-                            Price = 160.20m,
+                            Price = 164.90m,
                             ProductId = 18
                         },
                         new
@@ -7034,7 +7021,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758831",
-                            Price = 8.30m,
+                            Price = 8.60m,
                             ProductId = 18
                         },
                         new
@@ -7046,7 +7033,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716321",
-                            Price = 3.90m,
+                            Price = 4.10m,
                             ProductId = 18
                         },
                         new
@@ -7058,7 +7045,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758841",
-                            Price = 7.20m,
+                            Price = 7.50m,
                             ProductId = 18
                         },
                         new
@@ -7070,7 +7057,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71642",
-                            Price = 3.90m,
+                            Price = 4.10m,
                             ProductId = 18
                         },
                         new
@@ -7082,7 +7069,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716311",
-                            Price = 4.20m,
+                            Price = 4.40m,
                             ProductId = 18
                         },
                         new
@@ -7094,7 +7081,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71843",
-                            Price = 16.50m,
+                            Price = 17.00m,
                             ProductId = 18
                         },
                         new
@@ -7106,7 +7093,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71844",
-                            Price = 15.30m,
+                            Price = 15.80m,
                             ProductId = 18
                         },
                         new
@@ -7118,7 +7105,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 238m,
+                            Price = 246m,
                             ProductId = 19
                         },
                         new
@@ -7130,7 +7117,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 400m,
+                            Price = 412m,
                             ProductId = 19
                         },
                         new
@@ -7142,7 +7129,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 519m,
+                            Price = 535m,
                             ProductId = 19
                         },
                         new
@@ -7154,7 +7141,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 735m,
+                            Price = 756m,
                             ProductId = 19
                         },
                         new
@@ -7166,7 +7153,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 912m,
+                            Price = 939m,
                             ProductId = 19
                         },
                         new
@@ -7178,7 +7165,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1279m,
+                            Price = 1317m,
                             ProductId = 19
                         },
                         new
@@ -7190,7 +7177,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 879m,
+                            Price = 905m,
                             ProductId = 19
                         },
                         new
@@ -7202,7 +7189,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1056m,
+                            Price = 1088m,
                             ProductId = 19
                         },
                         new
@@ -7214,7 +7201,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1496m,
+                            Price = 1540m,
                             ProductId = 19
                         },
                         new
@@ -7226,7 +7213,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 294m,
+                            Price = 303m,
                             ProductId = 19
                         },
                         new
@@ -7238,7 +7225,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 500m,
+                            Price = 514m,
                             ProductId = 19
                         },
                         new
@@ -7250,7 +7237,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 646m,
+                            Price = 666m,
                             ProductId = 19
                         },
                         new
@@ -7262,7 +7249,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 500m,
+                            Price = 515m,
                             ProductId = 19
                         },
                         new
@@ -7274,7 +7261,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1000m,
+                            Price = 1029m,
                             ProductId = 19
                         },
                         new
@@ -7286,7 +7273,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1249m,
+                            Price = 1286m,
                             ProductId = 19
                         },
                         new
@@ -7298,7 +7285,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 350m,
+                            Price = 361m,
                             ProductId = 19
                         },
                         new
@@ -7310,7 +7297,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 350m,
+                            Price = 361m,
                             ProductId = 19
                         },
                         new
@@ -7322,7 +7309,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 520m,
+                            Price = 536m,
                             ProductId = 19
                         },
                         new
@@ -7357,7 +7344,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 282m,
+                            Price = 291m,
                             ProductId = 19
                         },
                         new
@@ -7369,7 +7356,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71664",
-                            Price = 59.50m,
+                            Price = 61.30m,
                             ProductId = 19
                         },
                         new
@@ -7381,7 +7368,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71665",
-                            Price = 40.40m,
+                            Price = 41.60m,
                             ProductId = 19
                         },
                         new
@@ -7393,7 +7380,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "77967",
-                            Price = 220.50m,
+                            Price = 226.90m,
                             ProductId = 19
                         },
                         new
@@ -7405,7 +7392,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "77968",
-                            Price = 220.50m,
+                            Price = 226.90m,
                             ProductId = 19
                         },
                         new
@@ -7417,7 +7404,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71666",
-                            Price = 73.40m,
+                            Price = 75.60m,
                             ProductId = 19
                         },
                         new
@@ -7429,7 +7416,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71667",
-                            Price = 51.40m,
+                            Price = 52.90m,
                             ProductId = 19
                         },
                         new
@@ -7441,7 +7428,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71899",
-                            Price = 124.90m,
+                            Price = 128.60m,
                             ProductId = 19
                         },
                         new
@@ -7453,7 +7440,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716620",
-                            Price = 125.20m,
+                            Price = 128.90m,
                             ProductId = 19
                         },
                         new
@@ -7465,7 +7452,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "62421",
-                            Price = 174.90m,
+                            Price = 180.00m,
                             ProductId = 19
                         },
                         new
@@ -7477,7 +7464,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75383",
-                            Price = 42.60m,
+                            Price = 43.90m,
                             ProductId = 19
                         },
                         new
@@ -7489,7 +7476,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75326",
-                            Price = 124.10m,
+                            Price = 127.70m,
                             ProductId = 19
                         },
                         new
@@ -7501,7 +7488,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75325",
-                            Price = 160.20m,
+                            Price = 164.90m,
                             ProductId = 19
                         },
                         new
@@ -7513,7 +7500,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758831",
-                            Price = 8.30m,
+                            Price = 8.60m,
                             ProductId = 19
                         },
                         new
@@ -7525,7 +7512,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716321",
-                            Price = 3.90m,
+                            Price = 4.10m,
                             ProductId = 19
                         },
                         new
@@ -7537,7 +7524,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758841",
-                            Price = 7.20m,
+                            Price = 7.50m,
                             ProductId = 19
                         },
                         new
@@ -7549,7 +7536,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71642",
-                            Price = 3.90m,
+                            Price = 4.10m,
                             ProductId = 19
                         },
                         new
@@ -7561,7 +7548,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716311",
-                            Price = 4.20m,
+                            Price = 4.40m,
                             ProductId = 19
                         },
                         new
@@ -7573,7 +7560,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71843",
-                            Price = 16.50m,
+                            Price = 17.00m,
                             ProductId = 19
                         },
                         new
@@ -7585,7 +7572,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71844",
-                            Price = 15.30m,
+                            Price = 15.80m,
                             ProductId = 19
                         },
                         new
@@ -8533,7 +8520,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 142m,
+                            Price = 146m,
                             ProductId = 23
                         },
                         new
@@ -8545,7 +8532,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 390m,
+                            Price = 402m,
                             ProductId = 23
                         },
                         new
@@ -8557,7 +8544,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 462m,
+                            Price = 476m,
                             ProductId = 23
                         },
                         new
@@ -8569,7 +8556,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 190m,
+                            Price = 196m,
                             ProductId = 23
                         },
                         new
@@ -8581,7 +8568,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 282m,
+                            Price = 290m,
                             ProductId = 23
                         },
                         new
@@ -8593,7 +8580,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 177m,
+                            Price = 183m,
                             ProductId = 23
                         },
                         new
@@ -8605,7 +8592,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70867",
-                            Price = 70.80m,
+                            Price = 72.90m,
                             ProductId = 23
                         },
                         new
@@ -8617,7 +8604,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "77968",
-                            Price = 220.50m,
+                            Price = 226.90m,
                             ProductId = 23
                         },
                         new
@@ -8629,7 +8616,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70868",
-                            Price = 94.90m,
+                            Price = 97.70m,
                             ProductId = 23
                         },
                         new
@@ -8641,7 +8628,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70871",
-                            Price = 140.80m,
+                            Price = 144.90m,
                             ProductId = 23
                         },
                         new
@@ -8653,7 +8640,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71659",
-                            Price = 77.00m,
+                            Price = 79.30m,
                             ProductId = 23
                         },
                         new
@@ -8665,7 +8652,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71198",
-                            Price = 135.90m,
+                            Price = 139.90m,
                             ProductId = 23
                         },
                         new
@@ -8677,7 +8664,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716620",
-                            Price = 125.20m,
+                            Price = 128.90m,
                             ProductId = 23
                         },
                         new
@@ -8689,7 +8676,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75383",
-                            Price = 42.60m,
+                            Price = 43.90m,
                             ProductId = 23
                         },
                         new
@@ -8701,7 +8688,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75326",
-                            Price = 124.10m,
+                            Price = 127.70m,
                             ProductId = 23
                         },
                         new
@@ -8713,7 +8700,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75325",
-                            Price = 160.20m,
+                            Price = 164.90m,
                             ProductId = 23
                         },
                         new
@@ -8725,7 +8712,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758831",
-                            Price = 8.30m,
+                            Price = 8.60m,
                             ProductId = 23
                         },
                         new
@@ -8737,7 +8724,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758841",
-                            Price = 7.20m,
+                            Price = 7.50m,
                             ProductId = 23
                         },
                         new
@@ -8749,7 +8736,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716311",
-                            Price = 4.20m,
+                            Price = 4.40m,
                             ProductId = 23
                         },
                         new
@@ -8761,7 +8748,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71843",
-                            Price = 16.50m,
+                            Price = 17.00m,
                             ProductId = 23
                         },
                         new
@@ -8773,7 +8760,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 142m,
+                            Price = 146m,
                             ProductId = 24
                         },
                         new
@@ -8785,7 +8772,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 390m,
+                            Price = 402m,
                             ProductId = 24
                         },
                         new
@@ -8797,7 +8784,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 462m,
+                            Price = 476m,
                             ProductId = 24
                         },
                         new
@@ -8809,7 +8796,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 190m,
+                            Price = 196m,
                             ProductId = 24
                         },
                         new
@@ -8821,7 +8808,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 282m,
+                            Price = 290m,
                             ProductId = 24
                         },
                         new
@@ -8833,7 +8820,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 177m,
+                            Price = 183m,
                             ProductId = 24
                         },
                         new
@@ -8845,7 +8832,7 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 117m,
+                            Price = 121m,
                             ProductId = 24
                         },
                         new
@@ -8857,7 +8844,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70867",
-                            Price = 70.80m,
+                            Price = 72.90m,
                             ProductId = 24
                         },
                         new
@@ -8869,7 +8856,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "77968",
-                            Price = 220.50m,
+                            Price = 226.90m,
                             ProductId = 24
                         },
                         new
@@ -8881,7 +8868,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70868",
-                            Price = 94.90m,
+                            Price = 97.70m,
                             ProductId = 24
                         },
                         new
@@ -8893,7 +8880,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "70871",
-                            Price = 140.80m,
+                            Price = 144.90m,
                             ProductId = 24
                         },
                         new
@@ -8905,7 +8892,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71659",
-                            Price = 77.00m,
+                            Price = 79.30m,
                             ProductId = 24
                         },
                         new
@@ -8917,7 +8904,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71198",
-                            Price = 135.90m,
+                            Price = 139.90m,
                             ProductId = 24
                         },
                         new
@@ -8929,7 +8916,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716620",
-                            Price = 125.20m,
+                            Price = 128.90m,
                             ProductId = 24
                         },
                         new
@@ -8941,7 +8928,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75383",
-                            Price = 42.60m,
+                            Price = 43.90m,
                             ProductId = 24
                         },
                         new
@@ -8953,7 +8940,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75326",
-                            Price = 124.10m,
+                            Price = 127.70m,
                             ProductId = 24
                         },
                         new
@@ -8965,7 +8952,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "75325",
-                            Price = 160.20m,
+                            Price = 164.90m,
                             ProductId = 24
                         },
                         new
@@ -8977,7 +8964,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758831",
-                            Price = 8.30m,
+                            Price = 8.60m,
                             ProductId = 24
                         },
                         new
@@ -8989,7 +8976,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "758841",
-                            Price = 7.20m,
+                            Price = 7.50m,
                             ProductId = 24
                         },
                         new
@@ -9001,7 +8988,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "716311",
-                            Price = 4.20m,
+                            Price = 4.40m,
                             ProductId = 24
                         },
                         new
@@ -9013,7 +9000,7 @@ namespace AwningsAPI.Migrations
                             IsDefault = false,
                             IsPriceIgnored = false,
                             PartNumber = "71843",
-                            Price = 16.50m,
+                            Price = 17.00m,
                             ProductId = 24
                         },
                         new
@@ -15474,6 +15461,42 @@ namespace AwningsAPI.Migrations
                             PartNumber = "71790",
                             Price = 68.10m,
                             ProductId = 53
+                        },
+                        new
+                        {
+                            BracketId = 1243,
+                            BracketName = "Stand-off bkt. 80-300 mm for face fixture for 2 face fixture brackets 60 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "77968",
+                            Price = 226.90m,
+                            ProductId = 12
+                        },
+                        new
+                        {
+                            BracketId = 1246,
+                            BracketName = "Eaves fixture bracket 270 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71659",
+                            Price = 79.30m,
+                            ProductId = 18
+                        },
+                        new
+                        {
+                            BracketId = 1247,
+                            BracketName = "Eaves fixture bracket 270 mm / 4",
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsDefault = false,
+                            IsPriceIgnored = false,
+                            PartNumber = "71659",
+                            Price = 79.30m,
+                            ProductId = 19
                         });
                 });
 
@@ -16987,16 +17010,6 @@ namespace AwningsAPI.Migrations
                         },
                         new
                         {
-                            MotorId = 3,
-                            ArmTypeId = 8,
-                            CreatedBy = "System",
-                            DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Surcharge for servo-assisted gear",
-                            Price = 0m,
-                            ProductId = 5
-                        },
-                        new
-                        {
                             MotorId = 4,
                             ArmTypeId = 2,
                             CreatedBy = "System",
@@ -17107,16 +17120,6 @@ namespace AwningsAPI.Migrations
                         },
                         new
                         {
-                            MotorId = 15,
-                            ArmTypeId = 8,
-                            CreatedBy = "System",
-                            DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Surcharge for radio-contr. motor io with manual override + 1 ch. transmitter",
-                            Price = 0m,
-                            ProductId = 5
-                        },
-                        new
-                        {
                             MotorId = 16,
                             ArmTypeId = 2,
                             CreatedBy = "System",
@@ -17133,16 +17136,6 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for radio-contr. motor io with manual override w/o transmitter",
                             Price = 997m,
-                            ProductId = 5
-                        },
-                        new
-                        {
-                            MotorId = 18,
-                            ArmTypeId = 8,
-                            CreatedBy = "System",
-                            DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Surcharge for radio-contr. motor io with manual override w/o transmitter",
-                            Price = 0m,
                             ProductId = 5
                         },
                         new
@@ -17373,22 +17366,12 @@ namespace AwningsAPI.Migrations
                         },
                         new
                         {
-                            MotorId = 43,
-                            ArmTypeId = 8,
-                            CreatedBy = "System",
-                            DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Surcharge for servo-assisted gear",
-                            Price = 75m,
-                            ProductId = 10
-                        },
-                        new
-                        {
                             MotorId = 44,
                             ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for servo-assisted gear",
-                            Price = 0m,
+                            Price = 75m,
                             ProductId = 10
                         },
                         new
@@ -17418,7 +17401,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for hard-wired motor",
-                            Price = 574m,
+                            Price = 484m,
                             ProductId = 10
                         },
                         new
@@ -17438,7 +17421,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for radio-contr. motor io + 1 ch. transmitter",
-                            Price = 721m,
+                            Price = 809m,
                             ProductId = 10
                         },
                         new
@@ -17448,7 +17431,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for radio-contr. motor io + 1 ch. transmitter",
-                            Price = 809m,
+                            Price = 721m,
                             ProductId = 10
                         },
                         new
@@ -17468,7 +17451,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for radio-contr. motor io w/o transmitter",
-                            Price = 603m,
+                            Price = 691m,
                             ProductId = 10
                         },
                         new
@@ -17478,7 +17461,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for radio-contr. motor io w/o transmitter",
-                            Price = 691m,
+                            Price = 603m,
                             ProductId = 10
                         },
                         new
@@ -17493,22 +17476,12 @@ namespace AwningsAPI.Migrations
                         },
                         new
                         {
-                            MotorId = 55,
-                            ArmTypeId = 8,
-                            CreatedBy = "System",
-                            DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Surcharge for radio-contr. motor io with manual override + 1 ch. transmitter",
-                            Price = 1115m,
-                            ProductId = 10
-                        },
-                        new
-                        {
                             MotorId = 56,
                             ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for radio-contr. motor io with manual override + 1 ch. transmitter",
-                            Price = 0m,
+                            Price = 1115m,
                             ProductId = 10
                         },
                         new
@@ -17523,22 +17496,12 @@ namespace AwningsAPI.Migrations
                         },
                         new
                         {
-                            MotorId = 58,
-                            ArmTypeId = 8,
-                            CreatedBy = "System",
-                            DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Surcharge for radio-contr. motor io with manual override w/o transmitter",
-                            Price = 997m,
-                            ProductId = 10
-                        },
-                        new
-                        {
                             MotorId = 59,
                             ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for radio-contr. motor io with manual override w/o transmitter",
-                            Price = 0m,
+                            Price = 997m,
                             ProductId = 10
                         },
                         new
@@ -17659,16 +17622,6 @@ namespace AwningsAPI.Migrations
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for servo-assisted gear",
                             Price = 75m,
-                            ProductId = 12
-                        },
-                        new
-                        {
-                            MotorId = 72,
-                            ArmTypeId = 9,
-                            CreatedBy = "System",
-                            DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Surcharge for servo-assisted gear",
-                            Price = 0m,
                             ProductId = 12
                         },
                         new
@@ -17933,16 +17886,6 @@ namespace AwningsAPI.Migrations
                         },
                         new
                         {
-                            MotorId = 99,
-                            ArmTypeId = 8,
-                            CreatedBy = "System",
-                            DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Surcharge for servo-assisted gear",
-                            Price = 0m,
-                            ProductId = 14
-                        },
-                        new
-                        {
                             MotorId = 100,
                             ArmTypeId = 2,
                             CreatedBy = "System",
@@ -18070,7 +18013,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for servo-assisted gear",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 72m,
+                            Price = 75m,
                             ProductId = 16
                         },
                         new
@@ -18082,7 +18025,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for servo-assisted gear",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 72m,
+                            Price = 75m,
                             ProductId = 16
                         },
                         new
@@ -18094,7 +18037,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 470m,
+                            Price = 484m,
                             ProductId = 16
                         },
                         new
@@ -18106,7 +18049,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 470m,
+                            Price = 484m,
                             ProductId = 16
                         },
                         new
@@ -18118,7 +18061,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 557m,
+                            Price = 574m,
                             ProductId = 16
                         },
                         new
@@ -18130,7 +18073,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 700m,
+                            Price = 721m,
                             ProductId = 16
                         },
                         new
@@ -18142,7 +18085,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 700m,
+                            Price = 721m,
                             ProductId = 16
                         },
                         new
@@ -18154,7 +18097,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 785m,
+                            Price = 809m,
                             ProductId = 16
                         },
                         new
@@ -18166,7 +18109,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 586m,
+                            Price = 603m,
                             ProductId = 16
                         },
                         new
@@ -18178,7 +18121,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 586m,
+                            Price = 603m,
                             ProductId = 16
                         },
                         new
@@ -18190,7 +18133,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 671m,
+                            Price = 691m,
                             ProductId = 16
                         },
                         new
@@ -18202,7 +18145,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io with manual override + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1082m,
+                            Price = 1115m,
                             ProductId = 16
                         },
                         new
@@ -18214,7 +18157,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io with manual override + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1082m,
+                            Price = 1115m,
                             ProductId = 16
                         },
                         new
@@ -18226,7 +18169,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io with manual override w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 968m,
+                            Price = 997m,
                             ProductId = 16
                         },
                         new
@@ -18238,7 +18181,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io with manual override w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 968m,
+                            Price = 997m,
                             ProductId = 16
                         },
                         new
@@ -18250,7 +18193,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 557m,
+                            Price = 574m,
                             ProductId = 17
                         },
                         new
@@ -18262,7 +18205,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 557m,
+                            Price = 574m,
                             ProductId = 17
                         },
                         new
@@ -18274,7 +18217,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 662m,
+                            Price = 682m,
                             ProductId = 17
                         },
                         new
@@ -18286,7 +18229,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 785m,
+                            Price = 809m,
                             ProductId = 17
                         },
                         new
@@ -18298,7 +18241,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 785m,
+                            Price = 809m,
                             ProductId = 17
                         },
                         new
@@ -18310,7 +18253,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 889m,
+                            Price = 916m,
                             ProductId = 17
                         },
                         new
@@ -18322,7 +18265,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 671m,
+                            Price = 691m,
                             ProductId = 17
                         },
                         new
@@ -18334,7 +18277,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 671m,
+                            Price = 691m,
                             ProductId = 17
                         },
                         new
@@ -18346,7 +18289,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 775m,
+                            Price = 798m,
                             ProductId = 17
                         },
                         new
@@ -18358,7 +18301,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for servo-assisted gear",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 72m,
+                            Price = 75m,
                             ProductId = 18
                         },
                         new
@@ -18370,7 +18313,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for servo-assisted gear",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 72m,
+                            Price = 75m,
                             ProductId = 18
                         },
                         new
@@ -18382,7 +18325,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 416m,
+                            Price = 429m,
                             ProductId = 18
                         },
                         new
@@ -18394,7 +18337,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 416m,
+                            Price = 429m,
                             ProductId = 18
                         },
                         new
@@ -18406,7 +18349,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 494m,
+                            Price = 509m,
                             ProductId = 18
                         },
                         new
@@ -18418,7 +18361,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 641m,
+                            Price = 661m,
                             ProductId = 18
                         },
                         new
@@ -18430,7 +18373,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 641m,
+                            Price = 661m,
                             ProductId = 18
                         },
                         new
@@ -18442,7 +18385,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 725m,
+                            Price = 747m,
                             ProductId = 18
                         },
                         new
@@ -18454,7 +18397,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 527m,
+                            Price = 543m,
                             ProductId = 18
                         },
                         new
@@ -18466,7 +18409,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 527m,
+                            Price = 543m,
                             ProductId = 18
                         },
                         new
@@ -18478,7 +18421,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 611m,
+                            Price = 629m,
                             ProductId = 18
                         },
                         new
@@ -18490,7 +18433,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 494m,
+                            Price = 509m,
                             ProductId = 19
                         },
                         new
@@ -18502,7 +18445,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 494m,
+                            Price = 509m,
                             ProductId = 19
                         },
                         new
@@ -18514,7 +18457,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 623m,
+                            Price = 642m,
                             ProductId = 19
                         },
                         new
@@ -18526,7 +18469,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 725m,
+                            Price = 747m,
                             ProductId = 19
                         },
                         new
@@ -18538,7 +18481,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 725m,
+                            Price = 747m,
                             ProductId = 19
                         },
                         new
@@ -18550,7 +18493,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 852m,
+                            Price = 878m,
                             ProductId = 19
                         },
                         new
@@ -18562,7 +18505,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 611m,
+                            Price = 629m,
                             ProductId = 19
                         },
                         new
@@ -18574,7 +18517,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 611m,
+                            Price = 629m,
                             ProductId = 19
                         },
                         new
@@ -18586,7 +18529,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 738m,
+                            Price = 760m,
                             ProductId = 19
                         },
                         new
@@ -18826,7 +18769,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for servo-assisted gear",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 72m,
+                            Price = 75m,
                             ProductId = 23
                         },
                         new
@@ -18838,7 +18781,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 470m,
+                            Price = 484m,
                             ProductId = 23
                         },
                         new
@@ -18850,7 +18793,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 700m,
+                            Price = 721m,
                             ProductId = 23
                         },
                         new
@@ -18862,7 +18805,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 586m,
+                            Price = 603m,
                             ProductId = 23
                         },
                         new
@@ -18874,7 +18817,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for servo-assisted gear",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 72m,
+                            Price = 75m,
                             ProductId = 24
                         },
                         new
@@ -18886,7 +18829,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for hard-wired motor",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 470m,
+                            Price = 484m,
                             ProductId = 24
                         },
                         new
@@ -18898,7 +18841,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 700m,
+                            Price = 721m,
                             ProductId = 24
                         },
                         new
@@ -18910,7 +18853,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io/RTS w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 586m,
+                            Price = 603m,
                             ProductId = 24
                         },
                         new
@@ -18922,7 +18865,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io with manual override + 1 ch. transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 1082m,
+                            Price = 1115m,
                             ProductId = 24
                         },
                         new
@@ -18934,7 +18877,7 @@ namespace AwningsAPI.Migrations
                             Description = "Surcharge for radio-contr. motor io with manual override w/o transmitter",
                             IsDefault = false,
                             IsPriceIgnored = false,
-                            Price = 968m,
+                            Price = 997m,
                             ProductId = 24
                         },
                         new
@@ -21116,7 +21059,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 319m,
+                            Price = 329m,
                             ProductId = 16,
                             WidthCm = 260
                         },
@@ -21126,7 +21069,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 328m,
+                            Price = 338m,
                             ProductId = 16,
                             WidthCm = 310
                         },
@@ -21136,7 +21079,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 341m,
+                            Price = 351m,
                             ProductId = 16,
                             WidthCm = 360
                         },
@@ -21146,7 +21089,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 360m,
+                            Price = 371m,
                             ProductId = 16,
                             WidthCm = 410
                         },
@@ -21156,7 +21099,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 368m,
+                            Price = 379m,
                             ProductId = 16,
                             WidthCm = 460
                         },
@@ -21166,7 +21109,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 408m,
+                            Price = 420m,
                             ProductId = 16,
                             WidthCm = 510
                         },
@@ -21176,7 +21119,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 416m,
+                            Price = 429m,
                             ProductId = 16,
                             WidthCm = 560
                         },
@@ -21186,7 +21129,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 419m,
+                            Price = 432m,
                             ProductId = 16,
                             WidthCm = 610
                         },
@@ -21196,7 +21139,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 426m,
+                            Price = 439m,
                             ProductId = 16,
                             WidthCm = 660
                         },
@@ -21206,7 +21149,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 445m,
+                            Price = 458m,
                             ProductId = 16,
                             WidthCm = 710
                         },
@@ -21216,7 +21159,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 632m,
+                            Price = 651m,
                             ProductId = 17,
                             WidthCm = 510
                         },
@@ -21226,7 +21169,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 647m,
+                            Price = 666m,
                             ProductId = 17,
                             WidthCm = 610
                         },
@@ -21236,7 +21179,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 666m,
+                            Price = 686m,
                             ProductId = 17,
                             WidthCm = 710
                         },
@@ -21246,7 +21189,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 709m,
+                            Price = 730m,
                             ProductId = 17,
                             WidthCm = 810
                         },
@@ -21256,7 +21199,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 722m,
+                            Price = 743m,
                             ProductId = 17,
                             WidthCm = 910
                         },
@@ -21266,7 +21209,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 803m,
+                            Price = 827m,
                             ProductId = 17,
                             WidthCm = 1010
                         },
@@ -21276,7 +21219,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 822m,
+                            Price = 846m,
                             ProductId = 17,
                             WidthCm = 1110
                         },
@@ -21286,7 +21229,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 831m,
+                            Price = 856m,
                             ProductId = 17,
                             WidthCm = 1210
                         },
@@ -21296,7 +21239,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 839m,
+                            Price = 864m,
                             ProductId = 17,
                             WidthCm = 1310
                         },
@@ -21306,7 +21249,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 876m,
+                            Price = 902m,
                             ProductId = 17,
                             WidthCm = 1400
                         },
@@ -21316,7 +21259,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 223m,
+                            Price = 230m,
                             ProductId = 18,
                             WidthCm = 250
                         },
@@ -21326,7 +21269,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 225m,
+                            Price = 232m,
                             ProductId = 18,
                             WidthCm = 300
                         },
@@ -21336,7 +21279,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 229m,
+                            Price = 236m,
                             ProductId = 18,
                             WidthCm = 350
                         },
@@ -21346,7 +21289,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 236m,
+                            Price = 243m,
                             ProductId = 18,
                             WidthCm = 400
                         },
@@ -21356,7 +21299,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 241m,
+                            Price = 248m,
                             ProductId = 18,
                             WidthCm = 450
                         },
@@ -21366,7 +21309,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 244m,
+                            Price = 252m,
                             ProductId = 18,
                             WidthCm = 500
                         },
@@ -21376,7 +21319,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 250m,
+                            Price = 258m,
                             ProductId = 18,
                             WidthCm = 550
                         },
@@ -21386,7 +21329,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 254m,
+                            Price = 262m,
                             ProductId = 18,
                             WidthCm = 600
                         },
@@ -21396,7 +21339,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 283m,
+                            Price = 292m,
                             ProductId = 18,
                             WidthCm = 650
                         },
@@ -21406,7 +21349,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 394m,
+                            Price = 406m,
                             ProductId = 18,
                             WidthCm = 700
                         },
@@ -21416,7 +21359,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 435m,
+                            Price = 448m,
                             ProductId = 19,
                             WidthCm = 500
                         },
@@ -21426,7 +21369,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 439m,
+                            Price = 452m,
                             ProductId = 19,
                             WidthCm = 600
                         },
@@ -21436,7 +21379,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 449m,
+                            Price = 463m,
                             ProductId = 19,
                             WidthCm = 700
                         },
@@ -21446,7 +21389,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 464m,
+                            Price = 478m,
                             ProductId = 19,
                             WidthCm = 800
                         },
@@ -21456,7 +21399,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 471m,
+                            Price = 485m,
                             ProductId = 19,
                             WidthCm = 900
                         },
@@ -21466,7 +21409,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 478m,
+                            Price = 492m,
                             ProductId = 19,
                             WidthCm = 1000
                         },
@@ -21476,7 +21419,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 490m,
+                            Price = 505m,
                             ProductId = 19,
                             WidthCm = 1100
                         },
@@ -21486,7 +21429,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 497m,
+                            Price = 512m,
                             ProductId = 19,
                             WidthCm = 1200
                         },
@@ -21496,7 +21439,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 556m,
+                            Price = 573m,
                             ProductId = 19,
                             WidthCm = 1300
                         },
@@ -21506,7 +21449,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 779m,
+                            Price = 802m,
                             ProductId = 19,
                             WidthCm = 1390
                         },
@@ -21756,7 +21699,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 256m,
+                            Price = 264m,
                             ProductId = 23,
                             WidthCm = 150
                         },
@@ -21766,7 +21709,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 268m,
+                            Price = 276m,
                             ProductId = 23,
                             WidthCm = 175
                         },
@@ -21776,7 +21719,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 283m,
+                            Price = 292m,
                             ProductId = 23,
                             WidthCm = 200
                         },
@@ -21786,7 +21729,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 296m,
+                            Price = 305m,
                             ProductId = 23,
                             WidthCm = 225
                         },
@@ -21796,7 +21739,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 307m,
+                            Price = 316m,
                             ProductId = 23,
                             WidthCm = 250
                         },
@@ -21806,7 +21749,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 319m,
+                            Price = 329m,
                             ProductId = 23,
                             WidthCm = 300
                         },
@@ -21816,7 +21759,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 342m,
+                            Price = 352m,
                             ProductId = 23,
                             WidthCm = 350
                         },
@@ -21826,7 +21769,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 303m,
+                            Price = 312m,
                             ProductId = 24,
                             WidthCm = 160
                         },
@@ -21836,7 +21779,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 309m,
+                            Price = 318m,
                             ProductId = 24,
                             WidthCm = 185
                         },
@@ -21846,7 +21789,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 313m,
+                            Price = 323m,
                             ProductId = 24,
                             WidthCm = 210
                         },
@@ -21856,7 +21799,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 315m,
+                            Price = 325m,
                             ProductId = 24,
                             WidthCm = 235
                         },
@@ -21866,7 +21809,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 319m,
+                            Price = 329m,
                             ProductId = 24,
                             WidthCm = 260
                         },
@@ -21876,7 +21819,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 328m,
+                            Price = 338m,
                             ProductId = 24,
                             WidthCm = 310
                         },
@@ -21886,7 +21829,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 341m,
+                            Price = 351m,
                             ProductId = 24,
                             WidthCm = 360
                         },
@@ -21896,7 +21839,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             MultiplyBy = 2.5m,
-                            Price = 360m,
+                            Price = 371m,
                             ProductId = 24,
                             WidthCm = 410
                         },
@@ -25952,7 +25895,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2979m,
+                            Price = 3174m,
                             ProductId = 5,
                             Projection_cm = 150,
                             Width_cm = 350
@@ -25963,7 +25906,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3174m,
+                            Price = 3372m,
                             ProductId = 5,
                             Projection_cm = 150,
                             Width_cm = 400
@@ -25974,7 +25917,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3372m,
+                            Price = 3579m,
                             ProductId = 5,
                             Projection_cm = 150,
                             Width_cm = 450
@@ -25985,7 +25928,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3579m,
+                            Price = 3786m,
                             ProductId = 5,
                             Projection_cm = 150,
                             Width_cm = 500
@@ -28061,7 +28004,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 353,
-                            ArmTypeId = 2,
+                            ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 4, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 4004m,
@@ -29843,7 +29786,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 515,
-                            ArmTypeId = 18,
+                            ArmTypeId = 19,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 15289m,
@@ -29854,7 +29797,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 516,
-                            ArmTypeId = 18,
+                            ArmTypeId = 19,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 15958m,
@@ -30121,7 +30064,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2023, 1, 1, 12, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2905m,
+                            Price = 2605m,
                             ProductId = 14,
                             Projection_cm = 250,
                             Width_cm = 300
@@ -30473,7 +30416,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2045m,
+                            Price = 2105m,
                             ProductId = 16,
                             Projection_cm = 150,
                             Width_cm = 260
@@ -30484,7 +30427,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2186m,
+                            Price = 2250m,
                             ProductId = 16,
                             Projection_cm = 150,
                             Width_cm = 310
@@ -30495,7 +30438,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2349m,
+                            Price = 2418m,
                             ProductId = 16,
                             Projection_cm = 150,
                             Width_cm = 360
@@ -30506,7 +30449,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2504m,
+                            Price = 2577m,
                             ProductId = 16,
                             Projection_cm = 150,
                             Width_cm = 410
@@ -30517,7 +30460,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2664m,
+                            Price = 2742m,
                             ProductId = 16,
                             Projection_cm = 150,
                             Width_cm = 460
@@ -30528,7 +30471,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2812m,
+                            Price = 2894m,
                             ProductId = 16,
                             Projection_cm = 150,
                             Width_cm = 510
@@ -30536,10 +30479,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 578,
-                            ArmTypeId = 2,
+                            ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2977m,
+                            Price = 3064m,
                             ProductId = 16,
                             Projection_cm = 150,
                             Width_cm = 560
@@ -30547,10 +30490,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 579,
-                            ArmTypeId = 2,
+                            ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3158m,
+                            Price = 3250m,
                             ProductId = 16,
                             Projection_cm = 150,
                             Width_cm = 610
@@ -30561,7 +30504,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3377m,
+                            Price = 3475m,
                             ProductId = 16,
                             Projection_cm = 150,
                             Width_cm = 660
@@ -30572,7 +30515,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 8,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3881m,
+                            Price = 3994m,
                             ProductId = 16,
                             Projection_cm = 150,
                             Width_cm = 710
@@ -30583,7 +30526,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2172m,
+                            Price = 2235m,
                             ProductId = 16,
                             Projection_cm = 200,
                             Width_cm = 260
@@ -30594,7 +30537,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2334m,
+                            Price = 2402m,
                             ProductId = 16,
                             Projection_cm = 200,
                             Width_cm = 310
@@ -30605,7 +30548,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2504m,
+                            Price = 2577m,
                             ProductId = 16,
                             Projection_cm = 200,
                             Width_cm = 360
@@ -30616,7 +30559,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2677m,
+                            Price = 2755m,
                             ProductId = 16,
                             Projection_cm = 200,
                             Width_cm = 410
@@ -30627,7 +30570,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2825m,
+                            Price = 2907m,
                             ProductId = 16,
                             Projection_cm = 200,
                             Width_cm = 460
@@ -30638,7 +30581,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3006m,
+                            Price = 3094m,
                             ProductId = 16,
                             Projection_cm = 200,
                             Width_cm = 510
@@ -30646,10 +30589,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 588,
-                            ArmTypeId = 2,
+                            ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3186m,
+                            Price = 3279m,
                             ProductId = 16,
                             Projection_cm = 200,
                             Width_cm = 560
@@ -30657,10 +30600,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 589,
-                            ArmTypeId = 2,
+                            ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3368m,
+                            Price = 3466m,
                             ProductId = 16,
                             Projection_cm = 200,
                             Width_cm = 610
@@ -30671,7 +30614,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3599m,
+                            Price = 3704m,
                             ProductId = 16,
                             Projection_cm = 200,
                             Width_cm = 660
@@ -30682,7 +30625,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 8,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4106m,
+                            Price = 4226m,
                             ProductId = 16,
                             Projection_cm = 200,
                             Width_cm = 710
@@ -30693,7 +30636,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2475m,
+                            Price = 2547m,
                             ProductId = 16,
                             Projection_cm = 250,
                             Width_cm = 310
@@ -30704,7 +30647,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2633m,
+                            Price = 2710m,
                             ProductId = 16,
                             Projection_cm = 250,
                             Width_cm = 360
@@ -30715,7 +30658,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2818m,
+                            Price = 2900m,
                             ProductId = 16,
                             Projection_cm = 250,
                             Width_cm = 410
@@ -30726,7 +30669,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3006m,
+                            Price = 3094m,
                             ProductId = 16,
                             Projection_cm = 250,
                             Width_cm = 460
@@ -30737,7 +30680,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3197m,
+                            Price = 3290m,
                             ProductId = 16,
                             Projection_cm = 250,
                             Width_cm = 510
@@ -30745,10 +30688,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 597,
-                            ArmTypeId = 2,
+                            ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3384m,
+                            Price = 3483m,
                             ProductId = 16,
                             Projection_cm = 250,
                             Width_cm = 560
@@ -30759,7 +30702,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3620m,
+                            Price = 3725m,
                             ProductId = 16,
                             Projection_cm = 250,
                             Width_cm = 610
@@ -30770,7 +30713,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3803m,
+                            Price = 3914m,
                             ProductId = 16,
                             Projection_cm = 250,
                             Width_cm = 660
@@ -30781,7 +30724,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 8,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4322m,
+                            Price = 4448m,
                             ProductId = 16,
                             Projection_cm = 250,
                             Width_cm = 710
@@ -30792,7 +30735,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2817m,
+                            Price = 2899m,
                             ProductId = 16,
                             Projection_cm = 300,
                             Width_cm = 360
@@ -30803,7 +30746,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2986m,
+                            Price = 3073m,
                             ProductId = 16,
                             Projection_cm = 300,
                             Width_cm = 410
@@ -30814,7 +30757,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3175m,
+                            Price = 3268m,
                             ProductId = 16,
                             Projection_cm = 300,
                             Width_cm = 460
@@ -30825,7 +30768,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3375m,
+                            Price = 3473m,
                             ProductId = 16,
                             Projection_cm = 300,
                             Width_cm = 510
@@ -30836,7 +30779,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3618m,
+                            Price = 3723m,
                             ProductId = 16,
                             Projection_cm = 300,
                             Width_cm = 560
@@ -30847,7 +30790,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3825m,
+                            Price = 3936m,
                             ProductId = 16,
                             Projection_cm = 300,
                             Width_cm = 610
@@ -30858,7 +30801,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4030m,
+                            Price = 4147m,
                             ProductId = 16,
                             Projection_cm = 300,
                             Width_cm = 660
@@ -30869,7 +30812,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 8,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4556m,
+                            Price = 4689m,
                             ProductId = 16,
                             Projection_cm = 300,
                             Width_cm = 710
@@ -30880,7 +30823,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3189m,
+                            Price = 3282m,
                             ProductId = 16,
                             Projection_cm = 350,
                             Width_cm = 410
@@ -30891,7 +30834,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3399m,
+                            Price = 3498m,
                             ProductId = 16,
                             Projection_cm = 350,
                             Width_cm = 460
@@ -30902,7 +30845,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3605m,
+                            Price = 3710m,
                             ProductId = 16,
                             Projection_cm = 350,
                             Width_cm = 510
@@ -30913,7 +30856,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3863m,
+                            Price = 3976m,
                             ProductId = 16,
                             Projection_cm = 350,
                             Width_cm = 560
@@ -30924,7 +30867,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4085m,
+                            Price = 4204m,
                             ProductId = 16,
                             Projection_cm = 350,
                             Width_cm = 610
@@ -30935,7 +30878,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4294m,
+                            Price = 4419m,
                             ProductId = 16,
                             Projection_cm = 350,
                             Width_cm = 660
@@ -30946,7 +30889,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 8,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4830m,
+                            Price = 4971m,
                             ProductId = 16,
                             Projection_cm = 350,
                             Width_cm = 710
@@ -30957,7 +30900,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3882m,
+                            Price = 3995m,
                             ProductId = 16,
                             Projection_cm = 400,
                             Width_cm = 460
@@ -30965,10 +30908,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 617,
-                            ArmTypeId = 2,
+                            ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4091m,
+                            Price = 4210m,
                             ProductId = 16,
                             Projection_cm = 400,
                             Width_cm = 510
@@ -30979,7 +30922,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4275m,
+                            Price = 4399m,
                             ProductId = 16,
                             Projection_cm = 400,
                             Width_cm = 560
@@ -30990,7 +30933,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 5,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4468m,
+                            Price = 4598m,
                             ProductId = 16,
                             Projection_cm = 400,
                             Width_cm = 610
@@ -31001,7 +30944,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 8,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5135m,
+                            Price = 5284m,
                             ProductId = 16,
                             Projection_cm = 400,
                             Width_cm = 710
@@ -31012,7 +30955,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4076m,
+                            Price = 4195m,
                             ProductId = 17,
                             Projection_cm = 150,
                             Width_cm = 510
@@ -31023,7 +30966,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4364m,
+                            Price = 4491m,
                             ProductId = 17,
                             Projection_cm = 150,
                             Width_cm = 610
@@ -31034,7 +30977,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4690m,
+                            Price = 4827m,
                             ProductId = 17,
                             Projection_cm = 150,
                             Width_cm = 710
@@ -31045,7 +30988,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5001m,
+                            Price = 5147m,
                             ProductId = 17,
                             Projection_cm = 150,
                             Width_cm = 810
@@ -31056,7 +30999,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5314m,
+                            Price = 5469m,
                             ProductId = 17,
                             Projection_cm = 150,
                             Width_cm = 910
@@ -31067,7 +31010,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5613m,
+                            Price = 5776m,
                             ProductId = 17,
                             Projection_cm = 150,
                             Width_cm = 1010
@@ -31075,10 +31018,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 627,
-                            ArmTypeId = 10,
+                            ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5945m,
+                            Price = 6118m,
                             ProductId = 17,
                             Projection_cm = 150,
                             Width_cm = 1110
@@ -31086,10 +31029,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 628,
-                            ArmTypeId = 10,
+                            ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6302m,
+                            Price = 6485m,
                             ProductId = 17,
                             Projection_cm = 150,
                             Width_cm = 1210
@@ -31100,7 +31043,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6744m,
+                            Price = 6940m,
                             ProductId = 17,
                             Projection_cm = 150,
                             Width_cm = 1310
@@ -31111,7 +31054,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 18,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 7750m,
+                            Price = 7975m,
                             ProductId = 17,
                             Projection_cm = 150,
                             Width_cm = 1400
@@ -31122,7 +31065,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4337m,
+                            Price = 4463m,
                             ProductId = 17,
                             Projection_cm = 200,
                             Width_cm = 510
@@ -31133,7 +31076,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4654m,
+                            Price = 4789m,
                             ProductId = 17,
                             Projection_cm = 200,
                             Width_cm = 610
@@ -31144,7 +31087,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5001m,
+                            Price = 5147m,
                             ProductId = 17,
                             Projection_cm = 200,
                             Width_cm = 710
@@ -31155,7 +31098,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5344m,
+                            Price = 5499m,
                             ProductId = 17,
                             Projection_cm = 200,
                             Width_cm = 810
@@ -31166,7 +31109,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5634m,
+                            Price = 5798m,
                             ProductId = 17,
                             Projection_cm = 200,
                             Width_cm = 910
@@ -31177,7 +31120,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6001m,
+                            Price = 6176m,
                             ProductId = 17,
                             Projection_cm = 200,
                             Width_cm = 1010
@@ -31185,10 +31128,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 637,
-                            ArmTypeId = 10,
+                            ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6359m,
+                            Price = 6544m,
                             ProductId = 17,
                             Projection_cm = 200,
                             Width_cm = 1110
@@ -31196,10 +31139,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 638,
-                            ArmTypeId = 10,
+                            ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6721m,
+                            Price = 6916m,
                             ProductId = 17,
                             Projection_cm = 200,
                             Width_cm = 1210
@@ -31210,7 +31153,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 7182m,
+                            Price = 7391m,
                             ProductId = 17,
                             Projection_cm = 200,
                             Width_cm = 1310
@@ -31221,7 +31164,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 18,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 8203m,
+                            Price = 8441m,
                             ProductId = 17,
                             Projection_cm = 200,
                             Width_cm = 1400
@@ -31232,7 +31175,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4933m,
+                            Price = 5077m,
                             ProductId = 17,
                             Projection_cm = 250,
                             Width_cm = 610
@@ -31243,7 +31186,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5255m,
+                            Price = 5408m,
                             ProductId = 17,
                             Projection_cm = 250,
                             Width_cm = 710
@@ -31254,7 +31197,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5625m,
+                            Price = 5789m,
                             ProductId = 17,
                             Projection_cm = 250,
                             Width_cm = 810
@@ -31265,7 +31208,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6001m,
+                            Price = 6176m,
                             ProductId = 17,
                             Projection_cm = 250,
                             Width_cm = 910
@@ -31276,7 +31219,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6383m,
+                            Price = 6569m,
                             ProductId = 17,
                             Projection_cm = 250,
                             Width_cm = 1010
@@ -31284,10 +31227,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 646,
-                            ArmTypeId = 10,
+                            ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6761m,
+                            Price = 6958m,
                             ProductId = 17,
                             Projection_cm = 250,
                             Width_cm = 1110
@@ -31298,7 +31241,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 7239m,
+                            Price = 7449m,
                             ProductId = 17,
                             Projection_cm = 250,
                             Width_cm = 1210
@@ -31309,7 +31252,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 7599m,
+                            Price = 7820m,
                             ProductId = 17,
                             Projection_cm = 250,
                             Width_cm = 1310
@@ -31320,7 +31263,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 18,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 8635m,
+                            Price = 8886m,
                             ProductId = 17,
                             Projection_cm = 250,
                             Width_cm = 1400
@@ -31331,7 +31274,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5623m,
+                            Price = 5787m,
                             ProductId = 17,
                             Projection_cm = 300,
                             Width_cm = 710
@@ -31342,7 +31285,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5960m,
+                            Price = 6133m,
                             ProductId = 17,
                             Projection_cm = 300,
                             Width_cm = 810
@@ -31353,7 +31296,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6339m,
+                            Price = 6523m,
                             ProductId = 17,
                             Projection_cm = 300,
                             Width_cm = 910
@@ -31364,7 +31307,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6738m,
+                            Price = 6934m,
                             ProductId = 17,
                             Projection_cm = 300,
                             Width_cm = 1010
@@ -31375,7 +31318,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 7229m,
+                            Price = 7439m,
                             ProductId = 17,
                             Projection_cm = 300,
                             Width_cm = 1110
@@ -31386,7 +31329,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 7639m,
+                            Price = 7861m,
                             ProductId = 17,
                             Projection_cm = 300,
                             Width_cm = 1210
@@ -31397,7 +31340,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 8051m,
+                            Price = 8285m,
                             ProductId = 17,
                             Projection_cm = 300,
                             Width_cm = 1310
@@ -31408,7 +31351,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 18,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 9102m,
+                            Price = 9366m,
                             ProductId = 17,
                             Projection_cm = 300,
                             Width_cm = 1400
@@ -31419,7 +31362,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6366m,
+                            Price = 6551m,
                             ProductId = 17,
                             Projection_cm = 350,
                             Width_cm = 810
@@ -31430,7 +31373,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6790m,
+                            Price = 6987m,
                             ProductId = 17,
                             Projection_cm = 350,
                             Width_cm = 910
@@ -31441,7 +31384,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 7193m,
+                            Price = 7402m,
                             ProductId = 17,
                             Projection_cm = 350,
                             Width_cm = 1010
@@ -31452,7 +31395,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 7715m,
+                            Price = 7939m,
                             ProductId = 17,
                             Projection_cm = 350,
                             Width_cm = 1110
@@ -31463,7 +31406,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 8151m,
+                            Price = 8388m,
                             ProductId = 17,
                             Projection_cm = 350,
                             Width_cm = 1210
@@ -31474,7 +31417,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 8577m,
+                            Price = 8826m,
                             ProductId = 17,
                             Projection_cm = 350,
                             Width_cm = 1310
@@ -31485,7 +31428,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 18,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 9651m,
+                            Price = 9931m,
                             ProductId = 17,
                             Projection_cm = 350,
                             Width_cm = 1400
@@ -31496,7 +31439,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 7752m,
+                            Price = 7977m,
                             ProductId = 17,
                             Projection_cm = 400,
                             Width_cm = 910
@@ -31504,10 +31447,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 666,
-                            ArmTypeId = 10,
+                            ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 8171m,
+                            Price = 8408m,
                             ProductId = 17,
                             Projection_cm = 400,
                             Width_cm = 1010
@@ -31518,7 +31461,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 8535m,
+                            Price = 8783m,
                             ProductId = 17,
                             Projection_cm = 400,
                             Width_cm = 1110
@@ -31529,7 +31472,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 15,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 8928m,
+                            Price = 9187m,
                             ProductId = 17,
                             Projection_cm = 400,
                             Width_cm = 1210
@@ -31540,7 +31483,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1383m,
+                            Price = 1424m,
                             ProductId = 18,
                             Projection_cm = 150,
                             Width_cm = 250
@@ -31551,7 +31494,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1422m,
+                            Price = 1464m,
                             ProductId = 18,
                             Projection_cm = 150,
                             Width_cm = 300
@@ -31562,7 +31505,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1557m,
+                            Price = 1603m,
                             ProductId = 18,
                             Projection_cm = 150,
                             Width_cm = 350
@@ -31573,7 +31516,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1691m,
+                            Price = 1741m,
                             ProductId = 18,
                             Projection_cm = 150,
                             Width_cm = 400
@@ -31584,7 +31527,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1755m,
+                            Price = 1806m,
                             ProductId = 18,
                             Projection_cm = 150,
                             Width_cm = 450
@@ -31595,7 +31538,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1835m,
+                            Price = 1889m,
                             ProductId = 18,
                             Projection_cm = 150,
                             Width_cm = 500
@@ -31603,10 +31546,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 675,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1901m,
+                            Price = 1957m,
                             ProductId = 18,
                             Projection_cm = 150,
                             Width_cm = 550
@@ -31614,10 +31557,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 676,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1991m,
+                            Price = 2049m,
                             ProductId = 18,
                             Projection_cm = 150,
                             Width_cm = 600
@@ -31628,7 +31571,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2082m,
+                            Price = 2143m,
                             ProductId = 18,
                             Projection_cm = 150,
                             Width_cm = 650
@@ -31639,7 +31582,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 7,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2457m,
+                            Price = 2529m,
                             ProductId = 18,
                             Projection_cm = 150,
                             Width_cm = 700
@@ -31650,7 +31593,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1444m,
+                            Price = 1486m,
                             ProductId = 18,
                             Projection_cm = 200,
                             Width_cm = 250
@@ -31661,7 +31604,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1516m,
+                            Price = 1560m,
                             ProductId = 18,
                             Projection_cm = 200,
                             Width_cm = 300
@@ -31672,7 +31615,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1634m,
+                            Price = 1682m,
                             ProductId = 18,
                             Projection_cm = 200,
                             Width_cm = 350
@@ -31683,7 +31626,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1764m,
+                            Price = 1816m,
                             ProductId = 18,
                             Projection_cm = 200,
                             Width_cm = 400
@@ -31694,7 +31637,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1835m,
+                            Price = 1889m,
                             ProductId = 18,
                             Projection_cm = 200,
                             Width_cm = 450
@@ -31705,7 +31648,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1948m,
+                            Price = 2005m,
                             ProductId = 18,
                             Projection_cm = 200,
                             Width_cm = 500
@@ -31713,10 +31656,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 685,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2021m,
+                            Price = 2080m,
                             ProductId = 18,
                             Projection_cm = 200,
                             Width_cm = 550
@@ -31724,10 +31667,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 686,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2113m,
+                            Price = 2175m,
                             ProductId = 18,
                             Projection_cm = 200,
                             Width_cm = 600
@@ -31738,7 +31681,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2219m,
+                            Price = 2284m,
                             ProductId = 18,
                             Projection_cm = 200,
                             Width_cm = 650
@@ -31749,7 +31692,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 7,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2621m,
+                            Price = 2698m,
                             ProductId = 18,
                             Projection_cm = 200,
                             Width_cm = 700
@@ -31760,7 +31703,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1694m,
+                            Price = 1744m,
                             ProductId = 18,
                             Projection_cm = 250,
                             Width_cm = 300
@@ -31771,7 +31714,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1737m,
+                            Price = 1788m,
                             ProductId = 18,
                             Projection_cm = 250,
                             Width_cm = 350
@@ -31782,7 +31725,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1951m,
+                            Price = 2008m,
                             ProductId = 18,
                             Projection_cm = 250,
                             Width_cm = 400
@@ -31793,7 +31736,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2005m,
+                            Price = 2064m,
                             ProductId = 18,
                             Projection_cm = 250,
                             Width_cm = 450
@@ -31801,10 +31744,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 693,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2070m,
+                            Price = 2131m,
                             ProductId = 18,
                             Projection_cm = 250,
                             Width_cm = 500
@@ -31812,10 +31755,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 694,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2118m,
+                            Price = 2180m,
                             ProductId = 18,
                             Projection_cm = 250,
                             Width_cm = 550
@@ -31823,10 +31766,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 695,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2244m,
+                            Price = 2310m,
                             ProductId = 18,
                             Projection_cm = 250,
                             Width_cm = 600
@@ -31837,7 +31780,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2372m,
+                            Price = 2441m,
                             ProductId = 18,
                             Projection_cm = 250,
                             Width_cm = 650
@@ -31848,7 +31791,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 7,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2815m,
+                            Price = 2897m,
                             ProductId = 18,
                             Projection_cm = 250,
                             Width_cm = 700
@@ -31859,7 +31802,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 1905m,
+                            Price = 1961m,
                             ProductId = 18,
                             Projection_cm = 300,
                             Width_cm = 350
@@ -31870,7 +31813,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2041m,
+                            Price = 2101m,
                             ProductId = 18,
                             Projection_cm = 300,
                             Width_cm = 400
@@ -31881,7 +31824,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2100m,
+                            Price = 2161m,
                             ProductId = 18,
                             Projection_cm = 300,
                             Width_cm = 450
@@ -31889,10 +31832,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 701,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2186m,
+                            Price = 2250m,
                             ProductId = 18,
                             Projection_cm = 300,
                             Width_cm = 500
@@ -31900,10 +31843,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 702,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2227m,
+                            Price = 2292m,
                             ProductId = 18,
                             Projection_cm = 300,
                             Width_cm = 550
@@ -31911,10 +31854,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 703,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2359m,
+                            Price = 2428m,
                             ProductId = 18,
                             Projection_cm = 300,
                             Width_cm = 600
@@ -31925,7 +31868,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2514m,
+                            Price = 2587m,
                             ProductId = 18,
                             Projection_cm = 300,
                             Width_cm = 650
@@ -31936,7 +31879,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 7,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2978m,
+                            Price = 3065m,
                             ProductId = 18,
                             Projection_cm = 300,
                             Width_cm = 700
@@ -31947,7 +31890,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2106m,
+                            Price = 2168m,
                             ProductId = 18,
                             Projection_cm = 350,
                             Width_cm = 400
@@ -31958,7 +31901,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2151m,
+                            Price = 2214m,
                             ProductId = 18,
                             Projection_cm = 350,
                             Width_cm = 450
@@ -31966,10 +31909,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 708,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2293m,
+                            Price = 2360m,
                             ProductId = 18,
                             Projection_cm = 350,
                             Width_cm = 500
@@ -31977,10 +31920,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 709,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2344m,
+                            Price = 2412m,
                             ProductId = 18,
                             Projection_cm = 350,
                             Width_cm = 550
@@ -31988,10 +31931,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 710,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2474m,
+                            Price = 2546m,
                             ProductId = 18,
                             Projection_cm = 350,
                             Width_cm = 600
@@ -32002,7 +31945,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 7,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2968m,
+                            Price = 3055m,
                             ProductId = 18,
                             Projection_cm = 350,
                             Width_cm = 650
@@ -32013,7 +31956,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 7,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3134m,
+                            Price = 3225m,
                             ProductId = 18,
                             Projection_cm = 350,
                             Width_cm = 700
@@ -32024,7 +31967,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2559m,
+                            Price = 2634m,
                             ProductId = 18,
                             Projection_cm = 400,
                             Width_cm = 450
@@ -32032,10 +31975,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 714,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2649m,
+                            Price = 2726m,
                             ProductId = 18,
                             Projection_cm = 400,
                             Width_cm = 500
@@ -32043,10 +31986,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 715,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2713m,
+                            Price = 2792m,
                             ProductId = 18,
                             Projection_cm = 400,
                             Width_cm = 550
@@ -32054,10 +31997,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 716,
-                            ArmTypeId = 2,
+                            ArmTypeId = 4,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2845m,
+                            Price = 2928m,
                             ProductId = 18,
                             Projection_cm = 400,
                             Width_cm = 600
@@ -32068,7 +32011,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 7,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3498m,
+                            Price = 3600m,
                             ProductId = 18,
                             Projection_cm = 400,
                             Width_cm = 650
@@ -32079,7 +32022,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 7,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3678m,
+                            Price = 3785m,
                             ProductId = 18,
                             Projection_cm = 400,
                             Width_cm = 700
@@ -32090,7 +32033,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2753m,
+                            Price = 2833m,
                             ProductId = 19,
                             Projection_cm = 150,
                             Width_cm = 500
@@ -32101,7 +32044,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2836m,
+                            Price = 2919m,
                             ProductId = 19,
                             Projection_cm = 150,
                             Width_cm = 600
@@ -32112,7 +32055,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3100m,
+                            Price = 3190m,
                             ProductId = 19,
                             Projection_cm = 150,
                             Width_cm = 700
@@ -32123,7 +32066,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3367m,
+                            Price = 3465m,
                             ProductId = 19,
                             Projection_cm = 150,
                             Width_cm = 800
@@ -32134,7 +32077,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3502m,
+                            Price = 3604m,
                             ProductId = 19,
                             Projection_cm = 150,
                             Width_cm = 900
@@ -32145,7 +32088,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3661m,
+                            Price = 3768m,
                             ProductId = 19,
                             Projection_cm = 150,
                             Width_cm = 1000
@@ -32153,10 +32096,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 725,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3794m,
+                            Price = 3905m,
                             ProductId = 19,
                             Projection_cm = 150,
                             Width_cm = 1100
@@ -32164,10 +32107,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 726,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3970m,
+                            Price = 4086m,
                             ProductId = 19,
                             Projection_cm = 150,
                             Width_cm = 1200
@@ -32178,7 +32121,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4157m,
+                            Price = 4278m,
                             ProductId = 19,
                             Projection_cm = 150,
                             Width_cm = 1300
@@ -32189,7 +32132,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 17,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4903m,
+                            Price = 5046m,
                             ProductId = 19,
                             Projection_cm = 150,
                             Width_cm = 1390
@@ -32200,7 +32143,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2876m,
+                            Price = 2960m,
                             ProductId = 19,
                             Projection_cm = 200,
                             Width_cm = 500
@@ -32211,7 +32154,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3026m,
+                            Price = 3114m,
                             ProductId = 19,
                             Projection_cm = 200,
                             Width_cm = 600
@@ -32222,7 +32165,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3257m,
+                            Price = 3352m,
                             ProductId = 19,
                             Projection_cm = 200,
                             Width_cm = 700
@@ -32233,7 +32176,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3523m,
+                            Price = 3626m,
                             ProductId = 19,
                             Projection_cm = 200,
                             Width_cm = 800
@@ -32244,7 +32187,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3661m,
+                            Price = 3768m,
                             ProductId = 19,
                             Projection_cm = 200,
                             Width_cm = 900
@@ -32255,7 +32198,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3885m,
+                            Price = 3998m,
                             ProductId = 19,
                             Projection_cm = 200,
                             Width_cm = 1000
@@ -32263,10 +32206,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 735,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4030m,
+                            Price = 4147m,
                             ProductId = 19,
                             Projection_cm = 200,
                             Width_cm = 1100
@@ -32274,10 +32217,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 736,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4218m,
+                            Price = 4341m,
                             ProductId = 19,
                             Projection_cm = 200,
                             Width_cm = 1200
@@ -32288,7 +32231,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4422m,
+                            Price = 4551m,
                             ProductId = 19,
                             Projection_cm = 200,
                             Width_cm = 1300
@@ -32299,7 +32242,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 17,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5226m,
+                            Price = 5378m,
                             ProductId = 19,
                             Projection_cm = 200,
                             Width_cm = 1390
@@ -32310,7 +32253,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3374m,
+                            Price = 3472m,
                             ProductId = 19,
                             Projection_cm = 250,
                             Width_cm = 600
@@ -32321,7 +32264,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3463m,
+                            Price = 3564m,
                             ProductId = 19,
                             Projection_cm = 250,
                             Width_cm = 700
@@ -32332,7 +32275,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3895m,
+                            Price = 4008m,
                             ProductId = 19,
                             Projection_cm = 250,
                             Width_cm = 800
@@ -32343,7 +32286,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3999m,
+                            Price = 4115m,
                             ProductId = 19,
                             Projection_cm = 250,
                             Width_cm = 900
@@ -32351,10 +32294,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 743,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4132m,
+                            Price = 4252m,
                             ProductId = 19,
                             Projection_cm = 250,
                             Width_cm = 1000
@@ -32362,10 +32305,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 744,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4226m,
+                            Price = 4349m,
                             ProductId = 19,
                             Projection_cm = 250,
                             Width_cm = 1100
@@ -32373,10 +32316,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 745,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4479m,
+                            Price = 4609m,
                             ProductId = 19,
                             Projection_cm = 250,
                             Width_cm = 1200
@@ -32387,7 +32330,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4741m,
+                            Price = 4879m,
                             ProductId = 19,
                             Projection_cm = 250,
                             Width_cm = 1300
@@ -32398,7 +32341,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 17,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5621m,
+                            Price = 5785m,
                             ProductId = 19,
                             Projection_cm = 250,
                             Width_cm = 1390
@@ -32409,7 +32352,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3798m,
+                            Price = 3909m,
                             ProductId = 19,
                             Projection_cm = 300,
                             Width_cm = 700
@@ -32420,7 +32363,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4076m,
+                            Price = 4195m,
                             ProductId = 19,
                             Projection_cm = 300,
                             Width_cm = 800
@@ -32431,7 +32374,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4185m,
+                            Price = 4307m,
                             ProductId = 19,
                             Projection_cm = 300,
                             Width_cm = 900
@@ -32439,10 +32382,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 751,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4358m,
+                            Price = 4485m,
                             ProductId = 19,
                             Projection_cm = 300,
                             Width_cm = 1000
@@ -32450,10 +32393,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 752,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4442m,
+                            Price = 4571m,
                             ProductId = 19,
                             Projection_cm = 300,
                             Width_cm = 1100
@@ -32461,10 +32404,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 753,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4712m,
+                            Price = 4849m,
                             ProductId = 19,
                             Projection_cm = 300,
                             Width_cm = 1200
@@ -32475,7 +32418,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5018m,
+                            Price = 5164m,
                             ProductId = 19,
                             Projection_cm = 300,
                             Width_cm = 1300
@@ -32486,7 +32429,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 17,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5951m,
+                            Price = 6124m,
                             ProductId = 19,
                             Projection_cm = 300,
                             Width_cm = 1390
@@ -32497,7 +32440,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4200m,
+                            Price = 4322m,
                             ProductId = 19,
                             Projection_cm = 350,
                             Width_cm = 800
@@ -32508,7 +32451,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4296m,
+                            Price = 4421m,
                             ProductId = 19,
                             Projection_cm = 350,
                             Width_cm = 900
@@ -32516,10 +32459,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 758,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4577m,
+                            Price = 4710m,
                             ProductId = 19,
                             Projection_cm = 350,
                             Width_cm = 1000
@@ -32527,10 +32470,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 759,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4675m,
+                            Price = 4811m,
                             ProductId = 19,
                             Projection_cm = 350,
                             Width_cm = 1100
@@ -32538,10 +32481,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 760,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 4942m,
+                            Price = 5086m,
                             ProductId = 19,
                             Projection_cm = 350,
                             Width_cm = 1200
@@ -32552,7 +32495,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 17,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5927m,
+                            Price = 6099m,
                             ProductId = 19,
                             Projection_cm = 350,
                             Width_cm = 1300
@@ -32563,7 +32506,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 17,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6257m,
+                            Price = 6439m,
                             ProductId = 19,
                             Projection_cm = 350,
                             Width_cm = 1390
@@ -32574,7 +32517,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 10,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5106m,
+                            Price = 5255m,
                             ProductId = 19,
                             Projection_cm = 400,
                             Width_cm = 900
@@ -32582,10 +32525,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 764,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5293m,
+                            Price = 5447m,
                             ProductId = 19,
                             Projection_cm = 400,
                             Width_cm = 1000
@@ -32593,10 +32536,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 765,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5416m,
+                            Price = 5574m,
                             ProductId = 19,
                             Projection_cm = 400,
                             Width_cm = 1100
@@ -32604,10 +32547,10 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 766,
-                            ArmTypeId = 10,
+                            ArmTypeId = 14,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 5678m,
+                            Price = 5843m,
                             ProductId = 19,
                             Projection_cm = 400,
                             Width_cm = 1200
@@ -32618,7 +32561,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 17,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 6987m,
+                            Price = 7190m,
                             ProductId = 19,
                             Projection_cm = 400,
                             Width_cm = 1300
@@ -32629,7 +32572,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 17,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 7343m,
+                            Price = 7556m,
                             ProductId = 19,
                             Projection_cm = 400,
                             Width_cm = 1390
@@ -32923,7 +32866,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 795,
-                            ArmTypeId = 2,
+                            ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 2869m,
@@ -33000,7 +32943,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 802,
-                            ArmTypeId = 2,
+                            ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 2848m,
@@ -33011,7 +32954,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 803,
-                            ArmTypeId = 2,
+                            ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 3014m,
@@ -33077,7 +33020,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 809,
-                            ArmTypeId = 2,
+                            ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 2991m,
@@ -33088,7 +33031,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 810,
-                            ArmTypeId = 2,
+                            ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 3165m,
@@ -33132,7 +33075,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 814,
-                            ArmTypeId = 2,
+                            ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 3390m,
@@ -33143,7 +33086,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 815,
-                            ArmTypeId = 2,
+                            ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 3466m,
@@ -33154,7 +33097,7 @@ namespace AwningsAPI.Migrations
                         new
                         {
                             ProjectionId = 816,
-                            ArmTypeId = 2,
+                            ArmTypeId = 3,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Price = 3636m,
@@ -33630,7 +33573,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2441m,
+                            Price = 2512m,
                             ProductId = 23,
                             Projection_cm = 150,
                             Width_cm = 150
@@ -33641,7 +33584,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2454m,
+                            Price = 2526m,
                             ProductId = 23,
                             Projection_cm = 150,
                             Width_cm = 175
@@ -33652,7 +33595,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2504m,
+                            Price = 2577m,
                             ProductId = 23,
                             Projection_cm = 200,
                             Width_cm = 150
@@ -33663,7 +33606,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2531m,
+                            Price = 2605m,
                             ProductId = 23,
                             Projection_cm = 200,
                             Width_cm = 175
@@ -33674,7 +33617,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2545m,
+                            Price = 2619m,
                             ProductId = 23,
                             Projection_cm = 200,
                             Width_cm = 200
@@ -33685,7 +33628,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2594m,
+                            Price = 2670m,
                             ProductId = 23,
                             Projection_cm = 200,
                             Width_cm = 225
@@ -33696,7 +33639,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2611m,
+                            Price = 2687m,
                             ProductId = 23,
                             Projection_cm = 250,
                             Width_cm = 175
@@ -33707,7 +33650,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2650m,
+                            Price = 2727m,
                             ProductId = 23,
                             Projection_cm = 250,
                             Width_cm = 200
@@ -33718,7 +33661,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2691m,
+                            Price = 2770m,
                             ProductId = 23,
                             Projection_cm = 250,
                             Width_cm = 225
@@ -33729,7 +33672,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2812m,
+                            Price = 2894m,
                             ProductId = 23,
                             Projection_cm = 250,
                             Width_cm = 250
@@ -33740,7 +33683,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2729m,
+                            Price = 2809m,
                             ProductId = 23,
                             Projection_cm = 300,
                             Width_cm = 200
@@ -33751,7 +33694,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2770m,
+                            Price = 2851m,
                             ProductId = 23,
                             Projection_cm = 300,
                             Width_cm = 225
@@ -33762,7 +33705,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2916m,
+                            Price = 3001m,
                             ProductId = 23,
                             Projection_cm = 300,
                             Width_cm = 250
@@ -33773,7 +33716,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3015m,
+                            Price = 3103m,
                             ProductId = 23,
                             Projection_cm = 300,
                             Width_cm = 300
@@ -33784,7 +33727,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3010m,
+                            Price = 3098m,
                             ProductId = 23,
                             Projection_cm = 350,
                             Width_cm = 250
@@ -33795,7 +33738,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3119m,
+                            Price = 3210m,
                             ProductId = 23,
                             Projection_cm = 350,
                             Width_cm = 300
@@ -33806,7 +33749,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3229m,
+                            Price = 3323m,
                             ProductId = 23,
                             Projection_cm = 350,
                             Width_cm = 350
@@ -33817,7 +33760,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2481m,
+                            Price = 2553m,
                             ProductId = 24,
                             Projection_cm = 150,
                             Width_cm = 160
@@ -33828,7 +33771,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2486m,
+                            Price = 2559m,
                             ProductId = 24,
                             Projection_cm = 150,
                             Width_cm = 185
@@ -33839,7 +33782,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2559m,
+                            Price = 2634m,
                             ProductId = 24,
                             Projection_cm = 200,
                             Width_cm = 160
@@ -33850,7 +33793,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2569m,
+                            Price = 2644m,
                             ProductId = 24,
                             Projection_cm = 200,
                             Width_cm = 185
@@ -33861,7 +33804,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2589m,
+                            Price = 2665m,
                             ProductId = 24,
                             Projection_cm = 200,
                             Width_cm = 210
@@ -33872,7 +33815,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2675m,
+                            Price = 2753m,
                             ProductId = 24,
                             Projection_cm = 250,
                             Width_cm = 185
@@ -33883,7 +33826,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2693m,
+                            Price = 2772m,
                             ProductId = 24,
                             Projection_cm = 250,
                             Width_cm = 210
@@ -33894,7 +33837,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2715m,
+                            Price = 2794m,
                             ProductId = 24,
                             Projection_cm = 250,
                             Width_cm = 235
@@ -33905,7 +33848,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2829m,
+                            Price = 2912m,
                             ProductId = 24,
                             Projection_cm = 250,
                             Width_cm = 260
@@ -33916,7 +33859,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2769m,
+                            Price = 2850m,
                             ProductId = 24,
                             Projection_cm = 300,
                             Width_cm = 210
@@ -33927,7 +33870,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2789m,
+                            Price = 2870m,
                             ProductId = 24,
                             Projection_cm = 300,
                             Width_cm = 235
@@ -33938,7 +33881,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2923m,
+                            Price = 3008m,
                             ProductId = 24,
                             Projection_cm = 300,
                             Width_cm = 260
@@ -33949,7 +33892,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3043m,
+                            Price = 3132m,
                             ProductId = 24,
                             Projection_cm = 300,
                             Width_cm = 310
@@ -33960,7 +33903,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 2868m,
+                            Price = 2952m,
                             ProductId = 24,
                             Projection_cm = 350,
                             Width_cm = 235
@@ -33971,7 +33914,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3015m,
+                            Price = 3103m,
                             ProductId = 24,
                             Projection_cm = 350,
                             Width_cm = 260
@@ -33982,7 +33925,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3139m,
+                            Price = 3231m,
                             ProductId = 24,
                             Projection_cm = 350,
                             Width_cm = 310
@@ -33993,7 +33936,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3261m,
+                            Price = 3356m,
                             ProductId = 24,
                             Projection_cm = 350,
                             Width_cm = 360
@@ -34004,7 +33947,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3118m,
+                            Price = 3209m,
                             ProductId = 24,
                             Projection_cm = 400,
                             Width_cm = 260
@@ -34015,7 +33958,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3239m,
+                            Price = 3333m,
                             ProductId = 24,
                             Projection_cm = 400,
                             Width_cm = 310
@@ -34026,7 +33969,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3366m,
+                            Price = 3464m,
                             ProductId = 24,
                             Projection_cm = 400,
                             Width_cm = 360
@@ -34037,7 +33980,7 @@ namespace AwningsAPI.Migrations
                             ArmTypeId = 2,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 3643m,
+                            Price = 3749m,
                             ProductId = 24,
                             Projection_cm = 400,
                             Width_cm = 410
@@ -49562,6 +49505,39 @@ namespace AwningsAPI.Migrations
                             ProductId = 53,
                             Projection_cm = 700,
                             Width_cm = 1000
+                        },
+                        new
+                        {
+                            ProjectionId = 2308,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 2979m,
+                            ProductId = 5,
+                            Projection_cm = 150,
+                            Width_cm = 300
+                        },
+                        new
+                        {
+                            ProjectionId = 2309,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 4958m,
+                            ProductId = 9,
+                            Projection_cm = 250,
+                            Width_cm = 550
+                        },
+                        new
+                        {
+                            ProjectionId = 2310,
+                            ArmTypeId = 2,
+                            CreatedBy = "System",
+                            DateCreated = new DateTime(2026, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Price = 5276m,
+                            ProductId = 9,
+                            Projection_cm = 250,
+                            Width_cm = 600
                         });
                 });
 
@@ -50897,7 +50873,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 682m,
+                            Price = 702m,
                             ProductId = 16,
                             WidthCm = 260
                         },
@@ -50907,7 +50883,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 746m,
+                            Price = 768m,
                             ProductId = 16,
                             WidthCm = 310
                         },
@@ -50917,7 +50893,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 808m,
+                            Price = 832m,
                             ProductId = 16,
                             WidthCm = 360
                         },
@@ -50927,7 +50903,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 871m,
+                            Price = 897m,
                             ProductId = 16,
                             WidthCm = 410
                         },
@@ -50937,7 +50913,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 926m,
+                            Price = 953m,
                             ProductId = 16,
                             WidthCm = 460
                         },
@@ -50947,7 +50923,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 990m,
+                            Price = 1019m,
                             ProductId = 16,
                             WidthCm = 510
                         },
@@ -50957,7 +50933,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1054m,
+                            Price = 1085m,
                             ProductId = 16,
                             WidthCm = 560
                         },
@@ -50967,7 +50943,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1115m,
+                            Price = 1148m,
                             ProductId = 16,
                             WidthCm = 610
                         },
@@ -50977,7 +50953,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1176m,
+                            Price = 1211m,
                             ProductId = 16,
                             WidthCm = 660
                         },
@@ -50987,7 +50963,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1237m,
+                            Price = 1273m,
                             ProductId = 16,
                             WidthCm = 710
                         },
@@ -50997,7 +50973,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 1466m,
+                            Price = 1509m,
                             ProductId = 16,
                             WidthCm = 260
                         },
@@ -51007,7 +50983,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 1510m,
+                            Price = 1554m,
                             ProductId = 16,
                             WidthCm = 310
                         },
@@ -51017,7 +50993,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 1537m,
+                            Price = 1582m,
                             ProductId = 16,
                             WidthCm = 360
                         },
@@ -51027,7 +51003,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 1567m,
+                            Price = 1613m,
                             ProductId = 16,
                             WidthCm = 410
                         },
@@ -51037,7 +51013,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 1598m,
+                            Price = 1645m,
                             ProductId = 16,
                             WidthCm = 460
                         },
@@ -51047,7 +51023,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 1623m,
+                            Price = 1671m,
                             ProductId = 16,
                             WidthCm = 510
                         },
@@ -51057,7 +51033,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 1661m,
+                            Price = 1710m,
                             ProductId = 16,
                             WidthCm = 560
                         },
@@ -51067,7 +51043,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 1684m,
+                            Price = 1733m,
                             ProductId = 16,
                             WidthCm = 610
                         },
@@ -51077,7 +51053,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 1720m,
+                            Price = 1770m,
                             ProductId = 16,
                             WidthCm = 660
                         },
@@ -51087,7 +51063,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 1809m,
+                            Price = 1862m,
                             ProductId = 16,
                             WidthCm = 710
                         },
@@ -51097,7 +51073,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 1594m,
+                            Price = 1641m,
                             ProductId = 16,
                             WidthCm = 260
                         },
@@ -51107,7 +51083,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 1638m,
+                            Price = 1686m,
                             ProductId = 16,
                             WidthCm = 310
                         },
@@ -51117,7 +51093,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 1665m,
+                            Price = 1714m,
                             ProductId = 16,
                             WidthCm = 360
                         },
@@ -51127,7 +51103,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 1698m,
+                            Price = 1748m,
                             ProductId = 16,
                             WidthCm = 410
                         },
@@ -51137,7 +51113,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 1728m,
+                            Price = 1779m,
                             ProductId = 16,
                             WidthCm = 460
                         },
@@ -51147,7 +51123,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 1752m,
+                            Price = 1803m,
                             ProductId = 16,
                             WidthCm = 510
                         },
@@ -51157,7 +51133,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 1787m,
+                            Price = 1839m,
                             ProductId = 16,
                             WidthCm = 560
                         },
@@ -51167,7 +51143,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 1815m,
+                            Price = 1868m,
                             ProductId = 16,
                             WidthCm = 610
                         },
@@ -51177,7 +51153,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 1851m,
+                            Price = 1905m,
                             ProductId = 16,
                             WidthCm = 660
                         },
@@ -51187,7 +51163,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 1938m,
+                            Price = 1995m,
                             ProductId = 16,
                             WidthCm = 710
                         },
@@ -51197,7 +51173,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 209m,
+                            Price = 216m,
                             ProductId = 16,
                             WidthCm = 260
                         },
@@ -51207,7 +51183,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 230m,
+                            Price = 237m,
                             ProductId = 16,
                             WidthCm = 310
                         },
@@ -51217,7 +51193,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 260m,
+                            Price = 268m,
                             ProductId = 16,
                             WidthCm = 360
                         },
@@ -51227,7 +51203,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 285m,
+                            Price = 294m,
                             ProductId = 16,
                             WidthCm = 410
                         },
@@ -51237,7 +51213,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 313m,
+                            Price = 323m,
                             ProductId = 16,
                             WidthCm = 460
                         },
@@ -51247,7 +51223,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 338m,
+                            Price = 348m,
                             ProductId = 16,
                             WidthCm = 510
                         },
@@ -51257,7 +51233,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 371m,
+                            Price = 382m,
                             ProductId = 16,
                             WidthCm = 560
                         },
@@ -51267,7 +51243,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 392m,
+                            Price = 404m,
                             ProductId = 16,
                             WidthCm = 610
                         },
@@ -51277,7 +51253,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 416m,
+                            Price = 429m,
                             ProductId = 16,
                             WidthCm = 660
                         },
@@ -51287,7 +51263,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 438m,
+                            Price = 451m,
                             ProductId = 16,
                             WidthCm = 710
                         },
@@ -51297,7 +51273,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1357m,
+                            Price = 1397m,
                             ProductId = 17,
                             WidthCm = 510
                         },
@@ -51307,7 +51283,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1480m,
+                            Price = 1523m,
                             ProductId = 17,
                             WidthCm = 610
                         },
@@ -51317,7 +51293,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1602m,
+                            Price = 1649m,
                             ProductId = 17,
                             WidthCm = 710
                         },
@@ -51327,7 +51303,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1731m,
+                            Price = 1782m,
                             ProductId = 17,
                             WidthCm = 810
                         },
@@ -51337,7 +51313,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1843m,
+                            Price = 1897m,
                             ProductId = 17,
                             WidthCm = 910
                         },
@@ -51347,7 +51323,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1969m,
+                            Price = 2027m,
                             ProductId = 17,
                             WidthCm = 1010
                         },
@@ -51357,7 +51333,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 2095m,
+                            Price = 2156m,
                             ProductId = 17,
                             WidthCm = 1110
                         },
@@ -51367,7 +51343,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 2216m,
+                            Price = 2281m,
                             ProductId = 17,
                             WidthCm = 1210
                         },
@@ -51377,7 +51353,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 2345m,
+                            Price = 2414m,
                             ProductId = 17,
                             WidthCm = 1310
                         },
@@ -51387,7 +51363,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 2461m,
+                            Price = 2533m,
                             ProductId = 17,
                             WidthCm = 1400
                         },
@@ -51397,7 +51373,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 2687m,
+                            Price = 2765m,
                             ProductId = 17,
                             WidthCm = 510
                         },
@@ -51407,7 +51383,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 2772m,
+                            Price = 2853m,
                             ProductId = 17,
                             WidthCm = 610
                         },
@@ -51417,7 +51393,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 2829m,
+                            Price = 2912m,
                             ProductId = 17,
                             WidthCm = 710
                         },
@@ -51427,7 +51403,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 2891m,
+                            Price = 2975m,
                             ProductId = 17,
                             WidthCm = 810
                         },
@@ -51437,7 +51413,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 2956m,
+                            Price = 3042m,
                             ProductId = 17,
                             WidthCm = 910
                         },
@@ -51447,7 +51423,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 3000m,
+                            Price = 3087m,
                             ProductId = 17,
                             WidthCm = 1010
                         },
@@ -51457,7 +51433,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 3075m,
+                            Price = 3165m,
                             ProductId = 17,
                             WidthCm = 1110
                         },
@@ -51467,7 +51443,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 3130m,
+                            Price = 3221m,
                             ProductId = 17,
                             WidthCm = 1210
                         },
@@ -51477,7 +51453,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 3194m,
+                            Price = 3287m,
                             ProductId = 17,
                             WidthCm = 1310
                         },
@@ -51487,7 +51463,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with hard-wired motor",
-                            Price = 3271m,
+                            Price = 3366m,
                             ProductId = 17,
                             WidthCm = 1400
                         },
@@ -51497,7 +51473,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 2946m,
+                            Price = 3032m,
                             ProductId = 17,
                             WidthCm = 510
                         },
@@ -51507,7 +51483,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 3030m,
+                            Price = 3118m,
                             ProductId = 17,
                             WidthCm = 610
                         },
@@ -51517,7 +51493,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 3085m,
+                            Price = 3175m,
                             ProductId = 17,
                             WidthCm = 710
                         },
@@ -51527,7 +51503,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 3150m,
+                            Price = 3242m,
                             ProductId = 17,
                             WidthCm = 810
                         },
@@ -51537,7 +51513,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 3214m,
+                            Price = 3308m,
                             ProductId = 17,
                             WidthCm = 910
                         },
@@ -51547,7 +51523,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 3259m,
+                            Price = 3354m,
                             ProductId = 17,
                             WidthCm = 1010
                         },
@@ -51557,7 +51533,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 3332m,
+                            Price = 3429m,
                             ProductId = 17,
                             WidthCm = 1110
                         },
@@ -51567,7 +51543,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 3388m,
+                            Price = 3487m,
                             ProductId = 17,
                             WidthCm = 1210
                         },
@@ -51577,7 +51553,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 3452m,
+                            Price = 3553m,
                             ProductId = 17,
                             WidthCm = 1310
                         },
@@ -51587,7 +51563,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 100 cm with radio-controlled motor io/RTS (w/o transm.)",
-                            Price = 3526m,
+                            Price = 3629m,
                             ProductId = 17,
                             WidthCm = 1400
                         },
@@ -51597,7 +51573,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 400m,
+                            Price = 412m,
                             ProductId = 17,
                             WidthCm = 510
                         },
@@ -51607,7 +51583,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 453m,
+                            Price = 467m,
                             ProductId = 17,
                             WidthCm = 610
                         },
@@ -51617,7 +51593,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 505m,
+                            Price = 520m,
                             ProductId = 17,
                             WidthCm = 710
                         },
@@ -51627,7 +51603,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 561m,
+                            Price = 578m,
                             ProductId = 17,
                             WidthCm = 810
                         },
@@ -51637,7 +51613,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 614m,
+                            Price = 632m,
                             ProductId = 17,
                             WidthCm = 910
                         },
@@ -51647,7 +51623,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 667m,
+                            Price = 687m,
                             ProductId = 17,
                             WidthCm = 1010
                         },
@@ -51657,7 +51633,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 723m,
+                            Price = 744m,
                             ProductId = 17,
                             WidthCm = 1110
                         },
@@ -51667,7 +51643,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 778m,
+                            Price = 801m,
                             ProductId = 17,
                             WidthCm = 1210
                         },
@@ -51677,7 +51653,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 821m,
+                            Price = 845m,
                             ProductId = 17,
                             WidthCm = 1310
                         },
@@ -51687,7 +51663,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 869m,
+                            Price = 895m,
                             ProductId = 17,
                             WidthCm = 1400
                         },
@@ -51697,7 +51673,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 584m,
+                            Price = 601m,
                             ProductId = 18,
                             WidthCm = 250
                         },
@@ -51707,7 +51683,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 664m,
+                            Price = 684m,
                             ProductId = 18,
                             WidthCm = 300
                         },
@@ -51717,7 +51693,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 743m,
+                            Price = 765m,
                             ProductId = 18,
                             WidthCm = 350
                         },
@@ -51727,7 +51703,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 816m,
+                            Price = 840m,
                             ProductId = 18,
                             WidthCm = 400
                         },
@@ -51737,7 +51713,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 895m,
+                            Price = 921m,
                             ProductId = 18,
                             WidthCm = 450
                         },
@@ -51747,7 +51723,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 975m,
+                            Price = 1004m,
                             ProductId = 18,
                             WidthCm = 500
                         },
@@ -51757,7 +51733,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1046m,
+                            Price = 1077m,
                             ProductId = 18,
                             WidthCm = 550
                         },
@@ -51767,7 +51743,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1123m,
+                            Price = 1156m,
                             ProductId = 18,
                             WidthCm = 600
                         },
@@ -51777,7 +51753,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1201m,
+                            Price = 1236m,
                             ProductId = 18,
                             WidthCm = 650
                         },
@@ -51787,7 +51763,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1274m,
+                            Price = 1311m,
                             ProductId = 18,
                             WidthCm = 700
                         },
@@ -51797,7 +51773,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted)",
-                            Price = 208m,
+                            Price = 215m,
                             ProductId = 18,
                             WidthCm = 250
                         },
@@ -51807,7 +51783,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted)",
-                            Price = 230m,
+                            Price = 237m,
                             ProductId = 18,
                             WidthCm = 300
                         },
@@ -51817,7 +51793,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted)",
-                            Price = 260m,
+                            Price = 268m,
                             ProductId = 18,
                             WidthCm = 350
                         },
@@ -51827,7 +51803,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted)",
-                            Price = 283m,
+                            Price = 292m,
                             ProductId = 18,
                             WidthCm = 400
                         },
@@ -51837,7 +51813,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted)",
-                            Price = 311m,
+                            Price = 321m,
                             ProductId = 18,
                             WidthCm = 450
                         },
@@ -51847,7 +51823,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted)",
-                            Price = 337m,
+                            Price = 347m,
                             ProductId = 18,
                             WidthCm = 500
                         },
@@ -51857,7 +51833,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted)",
-                            Price = 369m,
+                            Price = 380m,
                             ProductId = 18,
                             WidthCm = 550
                         },
@@ -51867,7 +51843,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted)",
-                            Price = 392m,
+                            Price = 404m,
                             ProductId = 18,
                             WidthCm = 600
                         },
@@ -51877,7 +51853,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted)",
-                            Price = 416m,
+                            Price = 429m,
                             ProductId = 18,
                             WidthCm = 650
                         },
@@ -51887,7 +51863,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted)",
-                            Price = 443m,
+                            Price = 456m,
                             ProductId = 18,
                             WidthCm = 700
                         },
@@ -51897,7 +51873,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1160m,
+                            Price = 1194m,
                             ProductId = 19,
                             WidthCm = 500
                         },
@@ -51907,7 +51883,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1320m,
+                            Price = 1359m,
                             ProductId = 19,
                             WidthCm = 600
                         },
@@ -51917,7 +51893,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1470m,
+                            Price = 1513m,
                             ProductId = 19,
                             WidthCm = 700
                         },
@@ -51927,7 +51903,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1624m,
+                            Price = 1672m,
                             ProductId = 19,
                             WidthCm = 800
                         },
@@ -51937,7 +51913,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1780m,
+                            Price = 1832m,
                             ProductId = 19,
                             WidthCm = 900
                         },
@@ -51947,7 +51923,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 1932m,
+                            Price = 1989m,
                             ProductId = 19,
                             WidthCm = 1000
                         },
@@ -51957,7 +51933,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 2082m,
+                            Price = 2143m,
                             ProductId = 19,
                             WidthCm = 1100
                         },
@@ -51967,7 +51943,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 2240m,
+                            Price = 2305m,
                             ProductId = 19,
                             WidthCm = 1200
                         },
@@ -51977,7 +51953,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 2390m,
+                            Price = 2460m,
                             ProductId = 19,
                             WidthCm = 1300
                         },
@@ -51987,7 +51963,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 2544m,
+                            Price = 2618m,
                             ProductId = 19,
                             WidthCm = 1390
                         },
@@ -51997,7 +51973,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 556m,
+                            Price = 573m,
                             ProductId = 24,
                             WidthCm = 160
                         },
@@ -52007,7 +51983,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 584m,
+                            Price = 601m,
                             ProductId = 24,
                             WidthCm = 185
                         },
@@ -52017,7 +51993,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 620m,
+                            Price = 638m,
                             ProductId = 24,
                             WidthCm = 210
                         },
@@ -52027,7 +52003,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 652m,
+                            Price = 671m,
                             ProductId = 24,
                             WidthCm = 235
                         },
@@ -52037,7 +52013,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 682m,
+                            Price = 702m,
                             ProductId = 24,
                             WidthCm = 260
                         },
@@ -52047,7 +52023,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 746m,
+                            Price = 768m,
                             ProductId = 24,
                             WidthCm = 310
                         },
@@ -52057,7 +52033,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for height 210 cm with gearbox",
-                            Price = 808m,
+                            Price = 832m,
                             ProductId = 24,
                             WidthCm = 360
                         },
@@ -52067,7 +52043,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 154m,
+                            Price = 159m,
                             ProductId = 24,
                             WidthCm = 160
                         },
@@ -52077,7 +52053,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 167m,
+                            Price = 172m,
                             ProductId = 24,
                             WidthCm = 185
                         },
@@ -52087,7 +52063,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 182m,
+                            Price = 188m,
                             ProductId = 24,
                             WidthCm = 210
                         },
@@ -52097,7 +52073,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 195m,
+                            Price = 201m,
                             ProductId = 24,
                             WidthCm = 235
                         },
@@ -52107,7 +52083,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 209m,
+                            Price = 216m,
                             ProductId = 24,
                             WidthCm = 260
                         },
@@ -52117,7 +52093,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 230m,
+                            Price = 237m,
                             ProductId = 24,
                             WidthCm = 310
                         },
@@ -52127,7 +52103,7 @@ namespace AwningsAPI.Migrations
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Surcharge for retro-fit shadeplus (not fitted) with gearbox",
-                            Price = 260m,
+                            Price = 268m,
                             ProductId = 24,
                             WidthCm = 360
                         },
@@ -53627,7 +53603,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 67,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 78m,
+                            Price = 81m,
                             ProductId = 16,
                             WidthCm = 260
                         },
@@ -53636,7 +53612,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 68,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 85m,
+                            Price = 88m,
                             ProductId = 16,
                             WidthCm = 310
                         },
@@ -53645,7 +53621,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 69,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 97m,
+                            Price = 100m,
                             ProductId = 16,
                             WidthCm = 360
                         },
@@ -53654,7 +53630,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 70,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 107m,
+                            Price = 111m,
                             ProductId = 16,
                             WidthCm = 410
                         },
@@ -53663,7 +53639,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 71,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 121m,
+                            Price = 125m,
                             ProductId = 16,
                             WidthCm = 460
                         },
@@ -53672,7 +53648,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 72,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 131m,
+                            Price = 135m,
                             ProductId = 16,
                             WidthCm = 510
                         },
@@ -53681,7 +53657,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 73,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 146m,
+                            Price = 151m,
                             ProductId = 16,
                             WidthCm = 560
                         },
@@ -53690,7 +53666,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 74,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 154m,
+                            Price = 159m,
                             ProductId = 16,
                             WidthCm = 610
                         },
@@ -53699,7 +53675,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 75,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 162m,
+                            Price = 167m,
                             ProductId = 16,
                             WidthCm = 660
                         },
@@ -53708,7 +53684,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 76,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 172m,
+                            Price = 177m,
                             ProductId = 16,
                             WidthCm = 710
                         },
@@ -53717,7 +53693,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 77,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 139m,
+                            Price = 144m,
                             ProductId = 17,
                             WidthCm = 510
                         },
@@ -53726,7 +53702,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 78,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 159m,
+                            Price = 164m,
                             ProductId = 17,
                             WidthCm = 610
                         },
@@ -53735,7 +53711,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 79,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 183m,
+                            Price = 189m,
                             ProductId = 17,
                             WidthCm = 710
                         },
@@ -53744,7 +53720,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 80,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 207m,
+                            Price = 214m,
                             ProductId = 17,
                             WidthCm = 810
                         },
@@ -53753,7 +53729,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 81,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 229m,
+                            Price = 236m,
                             ProductId = 17,
                             WidthCm = 910
                         },
@@ -53762,7 +53738,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 82,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 252m,
+                            Price = 260m,
                             ProductId = 17,
                             WidthCm = 1010
                         },
@@ -53771,7 +53747,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 83,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 277m,
+                            Price = 286m,
                             ProductId = 17,
                             WidthCm = 1110
                         },
@@ -53780,7 +53756,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 84,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 297m,
+                            Price = 306m,
                             ProductId = 17,
                             WidthCm = 1210
                         },
@@ -53789,7 +53765,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 85,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 315m,
+                            Price = 325m,
                             ProductId = 17,
                             WidthCm = 1310
                         },
@@ -53798,7 +53774,7 @@ namespace AwningsAPI.Migrations
                             ValanceStyleId = 86,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 337m,
+                            Price = 347m,
                             ProductId = 17,
                             WidthCm = 1400
                         });
@@ -54601,7 +54577,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 85,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 90m,
+                            Price = 93m,
                             ProductId = 16,
                             WidthCm = 260
                         },
@@ -54610,7 +54586,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 86,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 102m,
+                            Price = 105m,
                             ProductId = 16,
                             WidthCm = 310
                         },
@@ -54619,7 +54595,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 87,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 117m,
+                            Price = 121m,
                             ProductId = 16,
                             WidthCm = 360
                         },
@@ -54628,7 +54604,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 88,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 131m,
+                            Price = 135m,
                             ProductId = 16,
                             WidthCm = 410
                         },
@@ -54637,7 +54613,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 89,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 142m,
+                            Price = 147m,
                             ProductId = 16,
                             WidthCm = 460
                         },
@@ -54646,7 +54622,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 90,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 159m,
+                            Price = 164m,
                             ProductId = 16,
                             WidthCm = 510
                         },
@@ -54655,7 +54631,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 91,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 178m,
+                            Price = 184m,
                             ProductId = 16,
                             WidthCm = 560
                         },
@@ -54664,7 +54640,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 92,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 188m,
+                            Price = 194m,
                             ProductId = 16,
                             WidthCm = 610
                         },
@@ -54673,7 +54649,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 93,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 208m,
+                            Price = 215m,
                             ProductId = 16,
                             WidthCm = 660
                         },
@@ -54682,7 +54658,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 94,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 223m,
+                            Price = 230m,
                             ProductId = 16,
                             WidthCm = 710
                         },
@@ -54691,7 +54667,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 95,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 168m,
+                            Price = 173m,
                             ProductId = 17,
                             WidthCm = 510
                         },
@@ -54700,7 +54676,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 96,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 198m,
+                            Price = 204m,
                             ProductId = 17,
                             WidthCm = 610
                         },
@@ -54709,7 +54685,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 97,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 226m,
+                            Price = 233m,
                             ProductId = 17,
                             WidthCm = 710
                         },
@@ -54718,7 +54694,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 98,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 255m,
+                            Price = 263m,
                             ProductId = 17,
                             WidthCm = 810
                         },
@@ -54727,7 +54703,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 99,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 276m,
+                            Price = 285m,
                             ProductId = 17,
                             WidthCm = 910
                         },
@@ -54736,7 +54712,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 100,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 313m,
+                            Price = 323m,
                             ProductId = 17,
                             WidthCm = 1010
                         },
@@ -54745,7 +54721,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 101,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 345m,
+                            Price = 356m,
                             ProductId = 17,
                             WidthCm = 1110
                         },
@@ -54754,7 +54730,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 102,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 371m,
+                            Price = 382m,
                             ProductId = 17,
                             WidthCm = 1210
                         },
@@ -54763,7 +54739,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 103,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 404m,
+                            Price = 416m,
                             ProductId = 17,
                             WidthCm = 1310
                         },
@@ -54772,7 +54748,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 104,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 435m,
+                            Price = 448m,
                             ProductId = 17,
                             WidthCm = 1400
                         },
@@ -54781,7 +54757,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 105,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 61m,
+                            Price = 63m,
                             ProductId = 23,
                             WidthCm = 150
                         },
@@ -54790,7 +54766,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 106,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 66m,
+                            Price = 68m,
                             ProductId = 23,
                             WidthCm = 175
                         },
@@ -54799,7 +54775,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 107,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 72m,
+                            Price = 75m,
                             ProductId = 23,
                             WidthCm = 200
                         },
@@ -54808,7 +54784,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 108,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 83m,
+                            Price = 86m,
                             ProductId = 23,
                             WidthCm = 225
                         },
@@ -54817,7 +54793,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 109,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 87m,
+                            Price = 90m,
                             ProductId = 23,
                             WidthCm = 250
                         },
@@ -54826,7 +54802,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 110,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 101m,
+                            Price = 104m,
                             ProductId = 23,
                             WidthCm = 300
                         },
@@ -54835,7 +54811,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 111,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 110m,
+                            Price = 114m,
                             ProductId = 23,
                             WidthCm = 350
                         },
@@ -54844,7 +54820,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 112,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 63m,
+                            Price = 65m,
                             ProductId = 24,
                             WidthCm = 160
                         },
@@ -54853,7 +54829,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 113,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 70m,
+                            Price = 73m,
                             ProductId = 24,
                             WidthCm = 185
                         },
@@ -54862,7 +54838,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 114,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 76m,
+                            Price = 79m,
                             ProductId = 24,
                             WidthCm = 210
                         },
@@ -54871,7 +54847,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 115,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 83m,
+                            Price = 86m,
                             ProductId = 24,
                             WidthCm = 235
                         },
@@ -54880,7 +54856,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 116,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 90m,
+                            Price = 93m,
                             ProductId = 24,
                             WidthCm = 260
                         },
@@ -54889,7 +54865,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 117,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 102m,
+                            Price = 105m,
                             ProductId = 24,
                             WidthCm = 310
                         },
@@ -54898,7 +54874,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 118,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 117m,
+                            Price = 121m,
                             ProductId = 24,
                             WidthCm = 360
                         },
@@ -54907,7 +54883,7 @@ namespace AwningsAPI.Migrations
                             WallSealingProfileId = 119,
                             CreatedBy = "System",
                             DateCreated = new DateTime(2026, 12, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Price = 131m,
+                            Price = 135m,
                             ProductId = 24,
                             WidthCm = 410
                         },
